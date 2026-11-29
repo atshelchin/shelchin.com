@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 03:59",
+ "updated": "2026-11-29 15:23",
  "languages": [
   {
    "key": "zh",
@@ -681,6 +681,58 @@
  ],
  "items": [
   {
+   "title": "The importance of understanding what the fuck is going on",
+   "link": "https://blog.jsbarretto.com/post/understanding",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-11-29",
+   "day": "Nov 29",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1795902096
+  },
+  {
+   "title": "Show HN: I made a tiny live replica of SFO",
+   "link": "https://tinysfo.com/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-11-29",
+   "day": "Nov 29",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1795897177
+  },
+  {
+   "title": "Gmail \"Send as\" ends January 2027",
+   "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-11-29",
+   "day": "Nov 29",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1795896457
+  },
+  {
+   "title": "Moratorium",
+   "link": "https://cs.stanford.edu/~knuth/moratorium.html",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-11-29",
+   "day": "Nov 29",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1795888382
+  },
+  {
    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
    "author": "Simon Willison",
@@ -707,7 +759,7 @@
    "ts": 1795881638
   },
   {
-   "title": "Silently degrading the model's capabilities IS sabotage",
+   "title": "Silently degrading the model's capabilities is sabotage",
    "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
    "author": "Hacker News",
    "source": "Hacker News 300+",
@@ -731,6 +783,19 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1795868378
+  },
+  {
+   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+   "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-11-28",
+   "day": "Nov 28",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1795867024
   },
   {
    "title": "Audible removes download option for purchased audiobooks",
@@ -759,7 +824,7 @@
    "ts": 1795866146
   },
   {
-   "title": "Claude Code sabotage: preliminary benchmarking",
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
    "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
    "author": "Hacker News",
    "source": "Hacker News 300+",
@@ -770,6 +835,19 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1795862260
+  },
+  {
+   "title": "datasette-charts-pie 0.1a0",
+   "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-11-28",
+   "day": "Nov 28",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1795847303
   },
   {
    "title": "冰岛游记——说走就走一瀑再布的抹茶味冰与火之歌",
@@ -798,7 +876,7 @@
    "ts": 1795842848
   },
   {
-   "title": "Knuth: Moratorium on Error Reports",
+   "title": "Moratorium",
    "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
    "author": "Hacker News",
    "source": "Hacker News 300+",
@@ -1097,32 +1175,6 @@
    "ts": 1795761874
   },
   {
-   "title": "Buy Nothing Day – Friday November 27th 2026",
-   "link": "https://www.buynothingday.co.uk/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-27",
-   "day": "Nov 27",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795758762
-  },
-  {
-   "title": "The need for a formally verifiable mainstream programming language",
-   "link": "https://blainehansen.me/post/mainstream-verifiable-language/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-27",
-   "day": "Nov 27",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795756926
-  },
-  {
    "title": "Woomool",
    "link": "https://www.producthunt.com/products/woomool",
    "author": "Product Hunt",
@@ -1147,19 +1199,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1795749475
-  },
-  {
-   "title": "Hard Drive pricing has gotten bad",
-   "link": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-27",
-   "day": "Nov 27",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795742029
   },
   {
    "title": "datasette-mcp 0.4",
@@ -1199,32 +1238,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1795735049
-  },
-  {
-   "title": "AI made self-hosting fun again",
-   "link": "https://janlukas.blog/posts/ai-self-hosting",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-27",
-   "day": "Nov 27",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795729665
-  },
-  {
-   "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
-   "link": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-27",
-   "day": "Nov 27",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795727285
   },
   {
    "title": "Ploid",
@@ -1331,19 +1344,6 @@
    "ts": 1795683670
   },
   {
-   "title": "Claude-Mem Cloud Sync",
-   "link": "https://www.producthunt.com/products/claude-mem",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-11-26",
-   "day": "Nov 26",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795679898
-  },
-  {
    "title": "slay",
    "link": "https://www.producthunt.com/products/slay-3",
    "author": "Product Hunt",
@@ -1435,6 +1435,32 @@
    "ts": 1795651200
   },
   {
+   "title": "SuperLoupe",
+   "link": "https://www.producthunt.com/products/superloupe",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-11-26",
+   "day": "Nov 26",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1795650890
+  },
+  {
+   "title": "Doodle",
+   "link": "https://www.producthunt.com/products/doodle-5",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-11-26",
+   "day": "Nov 26",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1795650763
+  },
+  {
    "title": "Quoting Scott Aaronson",
    "link": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
    "author": "Simon Willison",
@@ -1448,19 +1474,6 @@
    "ts": 1795649192
   },
   {
-   "title": "WhipDesk",
-   "link": "https://www.producthunt.com/products/whipdesk",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-11-26",
-   "day": "Nov 26",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795643056
-  },
-  {
    "title": "多轮对话的只追加上下文拼装：DeepSeek 96.2% KV Cache 命中与分层记忆设计",
    "link": "https://innei.in/posts/tech/append-only-context-kv-cache-memory-design",
    "author": "Innei",
@@ -1472,6 +1485,19 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1795638818
+  },
+  {
+   "title": "Remora",
+   "link": "https://www.producthunt.com/products/remora-6",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-11-26",
+   "day": "Nov 26",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1795631330
   },
   {
    "title": "datasette-charts 0.3a0",
@@ -1565,32 +1591,6 @@
    "ts": 1795626047
   },
   {
-   "title": "Flurra",
-   "link": "https://www.producthunt.com/products/flurra",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-11-26",
-   "day": "Nov 26",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795624470
-  },
-  {
-   "title": "Transept AI",
-   "link": "https://www.producthunt.com/products/transept-ai",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-11-26",
-   "day": "Nov 26",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795624455
-  },
-  {
    "title": "Why do decoupling capacitors make it worse?",
    "link": "https://www.youtube.com/watch?v=Tyx6Hwu-OU0",
    "author": "Ben Eater",
@@ -1641,19 +1641,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1795610591
-  },
-  {
-   "title": "NEXUS",
-   "link": "https://www.producthunt.com/products/nexus-42",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-11-25",
-   "day": "Nov 25",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795610473
   },
   {
    "title": "InfraThrone DevOps Park",
@@ -1734,6 +1721,19 @@
    "ts": 1795593365
   },
   {
+   "title": "Spark AI",
+   "link": "https://www.producthunt.com/products/spark-ai-7",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-11-25",
+   "day": "Nov 25",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1795591840
+  },
+  {
    "title": "说点什么",
    "link": "https://blog.est.im/2026/stdin-22",
    "author": "Est",
@@ -1745,6 +1745,19 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1795588200
+  },
+  {
+   "title": "airoom",
+   "link": "https://www.producthunt.com/products/airoom",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-11-25",
+   "day": "Nov 25",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1795569716
   },
   {
    "title": "Three LLM inflection points in twelve months",
@@ -2499,19 +2512,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1794942014
-  },
-  {
-   "title": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
-   "link": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-11-18",
-   "day": "Nov 18",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1794934113
   },
   {
    "title": "This algorithm changed how I think about compression | Compression & Intelligence, part 3",
@@ -6558,10 +6558,10 @@
   },
   {
    "title": "PySonar2 如何帮助 AI 节省 Token",
-   "link": "https://smallyu.net/2026/08/03/PySonar2%E5%A6%82%E4%BD%95%E5%B8%AE%E5%8A%A9AI%E8%8A%82%E7%9C%81Token/",
+   "link": "https://b.smallyu.net/2026/08/03/PySonar2%E5%A6%82%E4%BD%95%E5%B8%AE%E5%8A%A9AI%E8%8A%82%E7%9C%81Token/",
    "author": "smallyu",
-   "source": "smallyu's Blog",
-   "feed": "smallyu-net-atom-xml",
+   "source": "smallyu's Blog (B-side)",
+   "feed": "b-smallyu-net-atom-xml",
    "lang": "zh",
    "date": "2026-08-03",
    "day": "Aug 3",
@@ -11471,19 +11471,6 @@
    "ts": 1756377981
   },
   {
-   "title": "我再次拒绝一份工作的原委",
-   "link": "https://b.smallyu.net/2025/08/26/%E6%88%91%E5%86%8D%E6%AC%A1%E6%8B%92%E7%BB%9D%E4%B8%80%E4%BB%BD%E5%B7%A5%E4%BD%9C%E7%9A%84%E5%8E%9F%E5%A7%94/",
-   "author": "smallyu",
-   "source": "smallyu's Blog (B-side)",
-   "feed": "b-smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2025-08-26",
-   "day": "Aug 26",
-   "ym": "2025-08",
-   "ym_label": "August 2025",
-   "ts": 1756205306
-  },
-  {
    "title": "Give Your Spouse the Gift of a Couple's Email Domain",
    "link": "https://mtlynch.io/couples-email-domain/",
    "author": "Michael Lynch",
@@ -11729,6 +11716,19 @@
    "ym": "2025-08",
    "ym_label": "August 2025",
    "ts": 1754137020
+  },
+  {
+   "title": "对 Psyche Network 项目的分析",
+   "link": "https://smallyu.net/2025/08/01/%E5%AF%B9Psyche-Network%E9%A1%B9%E7%9B%AE%E7%9A%84%E5%88%86%E6%9E%90/",
+   "author": "smallyu",
+   "source": "smallyu's Blog",
+   "feed": "smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2025-08-01",
+   "day": "Aug 1",
+   "ym": "2025-08",
+   "ym_label": "August 2025",
+   "ts": 1754030001
   },
   {
    "title": "RailsConf workshop recording and Ruby Friends v1.2",
