@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 16:17",
+ "updated": "2026-12-01 09:59",
  "languages": [
   {
    "key": "zh",
@@ -681,6 +681,253 @@
  ],
  "items": [
   {
+   "title": "The biggest launch in gaming history has one major flaw...",
+   "link": "https://www.youtube.com/watch?v=Me_NU5PI8Vk",
+   "author": "Fireship",
+   "source": "Fireship",
+   "feed": "youtube-fireship",
+   "lang": "en",
+   "date": "2026-12-01",
+   "day": "Dec 1",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796070891
+  },
+  {
+   "title": "Week Progress",
+   "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-01",
+   "day": "Dec 1",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796068647
+  },
+  {
+   "title": "CrowdGPT – A Collaboratively Trained AI",
+   "link": "https://www.crowdgpt.net/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-01",
+   "day": "Dec 1",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796068081
+  },
+  {
+   "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+   "link": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-01",
+   "day": "Dec 1",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796066122
+  },
+  {
+   "title": "Programming With Only One Instruction",
+   "link": "https://www.youtube.com/watch?v=7O6z0xicnBU",
+   "author": "Core Dumped",
+   "source": "Core Dumped",
+   "feed": "youtube-core-dumped",
+   "lang": "en",
+   "date": "2026-12-01",
+   "day": "Dec 1",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796065214
+  },
+  {
+   "title": "A 5090 has more transistors than existed on the planet in 1972",
+   "link": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-01",
+   "day": "Dec 1",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796063295
+  },
+  {
+   "title": "Cryptanalytic result from Anthropic: paper title leaked",
+   "link": "https://twitter.com/justalexoki/status/2127397764250456277",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-11-30",
+   "day": "Nov 30",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1796053296
+  },
+  {
+   "title": "昨天我过生日",
+   "link": "https://www.skyue.com/26113023.html",
+   "author": "SKYue",
+   "source": "SKYue",
+   "feed": "www-skyue-com-feed",
+   "lang": "zh",
+   "date": "2026-11-30",
+   "day": "Nov 30",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1796051640
+  },
+  {
+   "title": "Jensen Huang's Return Is a Disgrace to the Tech Industry",
+   "link": "https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-11-30",
+   "day": "Nov 30",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1796050402
+  },
+  {
+   "title": "So You Just Cut A Deep Sea Internet Cable",
+   "link": "https://www.youtube.com/watch?v=IiccMHqXxVo",
+   "author": "Cleo Abram",
+   "source": "Cleo Abram",
+   "feed": "youtube-cleo-abram",
+   "lang": "en",
+   "date": "2026-11-30",
+   "day": "Nov 30",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1796046978
+  },
+  {
+   "title": "We Must Pace the Frontier, Part 2",
+   "link": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-11-30",
+   "day": "Nov 30",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1796045752
+  },
+  {
+   "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+   "link": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-11-30",
+   "day": "Nov 30",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1796044532
+  },
+  {
+   "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+   "link": "https://weights-as-code.pages.dev/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-11-30",
+   "day": "Nov 30",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1796043619
+  },
+  {
+   "title": "Ethereum’s New Defense Against Smart Contract Exploits",
+   "link": "https://www.youtube.com/watch?v=ivjKcrht9wk",
+   "author": "Bankless",
+   "source": "Bankless",
+   "feed": "youtube-bankless",
+   "lang": "en",
+   "date": "2026-11-30",
+   "day": "Nov 30",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1796042416
+  },
+  {
+   "title": "做自己的第一位客户：一人公司的数据治理公开实践",
+   "link": "https://ourai.ws/posts/launching-build-in-public-experiment-as-soho-professional/",
+   "author": "Ou Lei",
+   "source": "Ou Lei",
+   "feed": "ourai-ws-atom-xml",
+   "lang": "zh",
+   "date": "2026-11-30",
+   "day": "Nov 30",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1796042015
+  },
+  {
+   "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+   "link": "https://github.com/QuixiAI/nvdriver",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-11-30",
+   "day": "Nov 30",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1796041487
+  },
+  {
+   "title": "Roc version 0.1.0, eight years in the making",
+   "link": "https://rtfeldman.com/roc-0.1.0",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-11-30",
+   "day": "Nov 30",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1796040941
+  },
+  {
+   "title": "People report Claude sabotages any ML-related projects/tasks",
+   "link": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-11-30",
+   "day": "Nov 30",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1796040568
+  },
+  {
+   "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+   "link": "https://news.ycombinator.com/item?id=50697631",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-11-30",
+   "day": "Nov 30",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1796030921
+  },
+  {
    "title": "被遺忘的時代，與那些為生活遮風避雨的房子",
    "link": "https://taiwan.chtsai.org/2026/11/30/bei_yiwang_de_shidai/",
    "author": "Chih-Hao Tsai",
@@ -692,6 +939,19 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1796018053
+  },
+  {
+   "title": "Sudoku's Hidden Rule",
+   "link": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-11-30",
+   "day": "Nov 30",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1796010588
   },
   {
    "title": "Parallel AI for Google Ads",
@@ -746,6 +1006,19 @@
    "ts": 1795996689
   },
   {
+   "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+   "link": "https://health.clevelandclinic.org/ozempic-babies",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-11-30",
+   "day": "Nov 30",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1795995762
+  },
+  {
    "title": "Claude and I found a dwarf planet candidate",
    "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
    "author": "Hacker News",
@@ -757,6 +1030,32 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1795995577
+  },
+  {
+   "title": "Self-hosted software development factory",
+   "link": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-11-30",
+   "day": "Nov 30",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1795995379
+  },
+  {
+   "title": "Post-quantum encryption adoption",
+   "link": "https://radar.cloudflare.com/post-quantum",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-11-30",
+   "day": "Nov 30",
+   "ym": "2026-11",
+   "ym_label": "November 2026",
+   "ts": 1795995108
   },
   {
    "title": "Banned from Google?",
@@ -954,19 +1253,6 @@
    "ts": 1795972955
   },
   {
-   "title": "If you want failover to work well, use it often",
-   "link": "https://bencane.com/posts/2026-11-25-failover-often/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-30",
-   "day": "Nov 30",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795971774
-  },
-  {
    "title": "Meet the moment",
    "link": "https://justinjackson.ca/meet-the-moment",
    "author": "Justin Jackson",
@@ -978,19 +1264,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1795970823
-  },
-  {
-   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
-   "link": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-30",
-   "day": "Nov 30",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795969467
   },
   {
    "title": "Adject 3.0",
@@ -1006,58 +1279,6 @@
    "ts": 1795967257
   },
   {
-   "title": "Google account banned due to Gemini usage?",
-   "link": "https://twitter.com/complex_maths/status/2126864616538165581",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-29",
-   "day": "Nov 29",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795960867
-  },
-  {
-   "title": "Your family should have a shared two-factor authentication code",
-   "link": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-29",
-   "day": "Nov 29",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795957320
-  },
-  {
-   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
-   "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-29",
-   "day": "Nov 29",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795949191
-  },
-  {
-   "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
-   "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-29",
-   "day": "Nov 29",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795941703
-  },
-  {
    "title": "Scholar Search by Context.dev",
    "link": "https://www.producthunt.com/products/context-dev",
    "author": "Product Hunt",
@@ -1069,71 +1290,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1795924663
-  },
-  {
-   "title": "Attention Kmart shoppers – music played over the store PA",
-   "link": "https://www.attentionshoppers.net/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-29",
-   "day": "Nov 29",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795919063
-  },
-  {
-   "title": "PocketBase has moved off GitHub",
-   "link": "https://github.com/pocketbase/pocketbase/issues/7872",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-29",
-   "day": "Nov 29",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795903935
-  },
-  {
-   "title": "The importance of understanding what is going on",
-   "link": "https://blog.jsbarretto.com/post/understanding",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-29",
-   "day": "Nov 29",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795902096
-  },
-  {
-   "title": "Show HN: I made a tiny live replica of SFO",
-   "link": "https://tinysfo.com/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-29",
-   "day": "Nov 29",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795897177
-  },
-  {
-   "title": "Gmail \"Send as\" ends January 2027",
-   "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-29",
-   "day": "Nov 29",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795896457
   },
   {
    "title": "Yalqen Browser",
@@ -1162,19 +1318,6 @@
    "ts": 1795895016
   },
   {
-   "title": "Moratorium",
-   "link": "https://cs.stanford.edu/~knuth/moratorium.html",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-29",
-   "day": "Nov 29",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795888382
-  },
-  {
    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
    "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
    "author": "Simon Willison",
@@ -1201,19 +1344,6 @@
    "ts": 1795881638
   },
   {
-   "title": "Silently degrading the model's capabilities is sabotage",
-   "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-28",
-   "day": "Nov 28",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795881354
-  },
-  {
    "title": "我的 AI 外包实战：用数字员工做项目的一人公司",
    "link": "https://ourai.ws/posts/summary-of-ai-native-software-outsourcing-project-experience/",
    "author": "Ou Lei",
@@ -1225,45 +1355,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1795868378
-  },
-  {
-   "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-   "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-28",
-   "day": "Nov 28",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795867024
-  },
-  {
-   "title": "Audible removes download option for purchased audiobooks",
-   "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-28",
-   "day": "Nov 28",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795866687
-  },
-  {
-   "title": "Farewell",
-   "link": "https://github.com/p-e-w/heretic/issues/601",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-11-28",
-   "day": "Nov 28",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795866146
   },
   {
    "title": "Pulldog",
@@ -2553,19 +2644,6 @@
    "ts": 1795021799
   },
   {
-   "title": "Quoting Daniel Stenberg",
-   "link": "https://simonwillison.net/2026/Nov/18/daniel-stenberg/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-11-18",
-   "day": "Nov 18",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795017507
-  },
-  {
    "title": "黄仁勋会不会回归 如奥特曼故事？",
    "link": "http://weiwuhui.com/11122.html",
    "author": "Wei Wuhui",
@@ -2592,7 +2670,7 @@
    "ts": 1794942014
   },
   {
-   "title": "This algorithm changed how I think about compression | Compression & Intelligence, part 3",
+   "title": "This algorithm changed how I think about compression | Compression is Intelligence, part 3",
    "link": "https://www.youtube.com/watch?v=qbsb9DpdZ6s",
    "author": "3Blue1Brown",
    "source": "3Blue1Brown",
@@ -4048,19 +4126,6 @@
    "ts": 1792853867
   },
   {
-   "title": "Black October! What Is Happening to the Internet?",
-   "link": "https://www.youtube.com/watch?v=b51mx9usZYc",
-   "author": "Bankless",
-   "source": "Bankless",
-   "feed": "youtube-bankless",
-   "lang": "en",
-   "date": "2026-10-24",
-   "day": "Oct 24",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1792849529
-  },
-  {
    "title": "去哭下一家丨一周语文（2643）",
    "link": "https://www.huangjiwei.com/blog/?p=12761",
    "author": "Huang Jiwei",
@@ -4150,19 +4215,6 @@
    "ym": "2026-10",
    "ym_label": "October 2026",
    "ts": 1792684800
-  },
-  {
-   "title": "The last real programmers are dying out...",
-   "link": "https://www.youtube.com/watch?v=zv6B6PQOuHE",
-   "author": "Fireship",
-   "source": "Fireship",
-   "feed": "youtube-fireship",
-   "lang": "en",
-   "date": "2026-10-22",
-   "day": "Oct 22",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1792681771
   },
   {
    "title": "你不知道的客户端开发：AI 时代下的选型、原生与借力",
@@ -5242,19 +5294,6 @@
    "ym": "2026-09",
    "ym_label": "September 2026",
    "ts": 1790265600
-  },
-  {
-   "title": "iOS版Feedglot正式上架App Store",
-   "link": "https://www.skyue.com/26092422.html",
-   "author": "SKYue",
-   "source": "SKYue",
-   "feed": "www-skyue-com-feed",
-   "lang": "zh",
-   "date": "2026-09-24",
-   "day": "Sep 24",
-   "ym": "2026-09",
-   "ym_label": "September 2026",
-   "ts": 1790260500
   },
   {
    "title": "The world's most extreme places, explained",
@@ -6960,7 +6999,7 @@
    "ts": 1784203184
   },
   {
-   "title": "Cross-entropy: Compression ratios as loss functions | Compression & Intelligence, part 2",
+   "title": "Cross-entropy: Compression ratios as loss functions | Compression is Intelligence, part 2",
    "link": "https://www.youtube.com/watch?v=GlYgs6v2YfU",
    "author": "3Blue1Brown",
    "source": "3Blue1Brown",
@@ -7533,10 +7572,10 @@
   },
   {
    "title": "AI Agent 看板",
-   "link": "https://smallyu.net/2026/06/18/AI-Agent%E7%9C%8B%E6%9D%BF/",
+   "link": "https://b.smallyu.net/2026/06/18/AI-Agent%E7%9C%8B%E6%9D%BF/",
    "author": "smallyu",
-   "source": "smallyu's Blog",
-   "feed": "smallyu-net-atom-xml",
+   "source": "smallyu's Blog (B-side)",
+   "feed": "b-smallyu-net-atom-xml",
    "lang": "zh",
    "date": "2026-06-18",
    "day": "Jun 18",
@@ -7727,7 +7766,7 @@
    "ts": 1780842475
   },
   {
-   "title": "How to invent entropy | Compression & Intelligence, part 1",
+   "title": "How to invent entropy | Compression is Intelligence, part 1",
    "link": "https://www.youtube.com/watch?v=l6DKRf-fAAM",
    "author": "3Blue1Brown",
    "source": "3Blue1Brown",
@@ -7793,10 +7832,10 @@
   },
   {
    "title": "被 AI 工具裹挟的程序员",
-   "link": "https://smallyu.net/2026/06/04/%E8%A2%ABAI%E5%B7%A5%E5%85%B7%E8%A3%B9%E6%8C%9F%E7%9A%84%E7%A8%8B%E5%BA%8F%E5%91%98/",
+   "link": "https://b.smallyu.net/2026/06/04/%E8%A2%ABAI%E5%B7%A5%E5%85%B7%E8%A3%B9%E6%8C%9F%E7%9A%84%E7%A8%8B%E5%BA%8F%E5%91%98/",
    "author": "smallyu",
-   "source": "smallyu's Blog",
-   "feed": "smallyu-net-atom-xml",
+   "source": "smallyu's Blog (B-side)",
+   "feed": "b-smallyu-net-atom-xml",
    "lang": "zh",
    "date": "2026-06-04",
    "day": "Jun 4",
@@ -9573,19 +9612,6 @@
    "ts": 1771506003
   },
   {
-   "title": "明确使命愿景，夯实银湖创联发展根基",
-   "link": "https://ourai.ws/posts/the-core-framework-of-yinhu-freedom-community/",
-   "author": "Ou Lei",
-   "source": "Ou Lei",
-   "feed": "ourai-ws-atom-xml",
-   "lang": "zh",
-   "date": "2026-02-16",
-   "day": "Feb 16",
-   "ym": "2026-02",
-   "ym_label": "February 2026",
-   "ts": 1771229519
-  },
-  {
    "title": "AI 到底会怎样取代我们的工作",
    "link": "https://www.raychase.net/8155",
    "author": "Sihuo",
@@ -10002,19 +10028,6 @@
    "ts": 1768917652
   },
   {
-   "title": "The Craziest Experiment Humans Have Ever Built",
-   "link": "https://www.youtube.com/watch?v=kr3iXUcNt2g",
-   "author": "Cleo Abram",
-   "source": "Cleo Abram",
-   "feed": "youtube-cleo-abram",
-   "lang": "en",
-   "date": "2026-01-20",
-   "day": "Jan 20",
-   "ym": "2026-01",
-   "ym_label": "January 2026",
-   "ts": 1768912387
-  },
-  {
    "title": "Don’t Give Up… Your Assumptions",
    "link": "https://thebootstrappedfounder.com/dont-give-up-your-assumptions/",
    "author": "Arvid Kahl",
@@ -10247,19 +10260,6 @@
    "ym": "2025-12",
    "ym_label": "December 2025",
    "ts": 1766934945
-  },
-  {
-   "title": "Why Python Is Removing The GIL",
-   "link": "https://www.youtube.com/watch?v=UXwoAKB-SvE",
-   "author": "Core Dumped",
-   "source": "Core Dumped",
-   "feed": "youtube-core-dumped",
-   "lang": "en",
-   "date": "2025-12-27",
-   "day": "Dec 27",
-   "ym": "2025-12",
-   "ym_label": "December 2025",
-   "ts": 1766844051
   },
   {
    "title": "The Dead Internet Theory: Are We Building Machines That Only Talk to Other Machines?",
@@ -10912,19 +10912,6 @@
    "ts": 1760832000
   },
   {
-   "title": "最近一年的工作回顾",
-   "link": "https://b.smallyu.net/2025/10/18/%E6%9C%80%E8%BF%91%E4%B8%80%E5%B9%B4%E7%9A%84%E5%B7%A5%E4%BD%9C%E5%9B%9E%E9%A1%BE/",
-   "author": "smallyu",
-   "source": "smallyu's Blog (B-side)",
-   "feed": "b-smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2025-10-18",
-   "day": "Oct 18",
-   "ym": "2025-10",
-   "ym_label": "October 2025",
-   "ts": 1760786260
-  },
-  {
    "title": "The Missing Piece in Your Validation Strategy",
    "link": "https://thebootstrappedfounder.com/the-missing-piece-in-your-validation-strategy/",
    "author": "Arvid Kahl",
@@ -11118,19 +11105,6 @@
    "ym": "2025-09",
    "ym_label": "September 2025",
    "ts": 1758876587
-  },
-  {
-   "title": "我从王垠的计算机科学课学到了什么（三个月版）",
-   "link": "https://b.smallyu.net/2025/09/24/%E6%88%91%E4%BB%8E%E7%8E%8B%E5%9E%A0%E7%9A%84%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6%E8%AF%BE%E5%AD%A6%E5%88%B0%E4%BA%86%E4%BB%80%E4%B9%883/",
-   "author": "smallyu",
-   "source": "smallyu's Blog (B-side)",
-   "feed": "b-smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2025-09-24",
-   "day": "Sep 24",
-   "ym": "2025-09",
-   "ym_label": "September 2025",
-   "ts": 1758687132
   },
   {
    "title": "The importance of full-stack openness and verifiability",
@@ -11926,6 +11900,19 @@
    "ts": 1751934600
   },
   {
+   "title": "我从王垠的计算机科学视频班学到了什么",
+   "link": "https://smallyu.net/2025/07/08/%E6%88%91%E4%BB%8E%E7%8E%8B%E5%9E%A0%E7%9A%84%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%A7%91%E5%AD%A6%E8%A7%86%E9%A2%91%E7%8F%AD%E5%AD%A6%E5%88%B0%E4%BA%86%E4%BB%80%E4%B9%88/",
+   "author": "smallyu",
+   "source": "smallyu's Blog",
+   "feed": "smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2025-07-08",
+   "day": "Jul 8",
+   "ym": "2025-07",
+   "ym_label": "July 2025",
+   "ts": 1751915322
+  },
+  {
    "title": "Why I used to prefer permissive licenses and now favor copyleft",
    "link": "https://vitalik.ca/general/2025/07/07/copyleft.html",
    "author": "Vitalik Buterin",
@@ -11950,6 +11937,19 @@
    "ym": "2025-07",
    "ym_label": "July 2025",
    "ts": 1751846400
+  },
+  {
+   "title": "区块链技术面试题（2025年版）",
+   "link": "https://smallyu.net/2025/07/06/%E5%8C%BA%E5%9D%97%E9%93%BE%E6%8A%80%E6%9C%AF%E9%9D%A2%E8%AF%95%E9%A2%98%EF%BC%882025%E5%B9%B4%E7%89%88%EF%BC%89/",
+   "author": "smallyu",
+   "source": "smallyu's Blog",
+   "feed": "smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2025-07-06",
+   "day": "Jul 6",
+   "ym": "2025-07",
+   "ym_label": "July 2025",
+   "ts": 1751798283
   },
   {
    "title": "Why nobody is following you (yet)",
