@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 04:27",
+ "updated": "2026-12-06 15:28",
  "languages": [
   {
    "key": "zh",
@@ -681,6 +681,84 @@
  ],
  "items": [
   {
+   "title": "A Spring Borrowed from the Future",
+   "link": "https://www.pekingnology.com/p/a-spring-borrowed-from-the-future",
+   "author": "Zichen Wang",
+   "source": "Zichen Wang · Pekingnology",
+   "feed": "www-pekingnology-com-feed",
+   "lang": "en",
+   "date": "2026-12-06",
+   "day": "Dec 6",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796533466
+  },
+  {
+   "title": "黄仁勋：我从不搞末位淘汰",
+   "link": "https://blog.est.im/2026/stdin-24",
+   "author": "Est",
+   "source": "Est's Blog",
+   "feed": "feeds-feedburner-com-initiative",
+   "lang": "zh",
+   "date": "2026-12-06",
+   "day": "Dec 6",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796531400
+  },
+  {
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-06",
+   "day": "Dec 6",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796515054
+  },
+  {
+   "title": "datasette-llm 0.2a0",
+   "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-06",
+   "day": "Dec 6",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796512372
+  },
+  {
+   "title": "RSS Still Works",
+   "link": "https://toolbox.rss.here.now/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-06",
+   "day": "Dec 6",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796506639
+  },
+  {
+   "title": "Anthropic is not living up to its ideals",
+   "link": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-06",
+   "day": "Dec 6",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796503381
+  },
+  {
    "title": "Quoting Joint statement from OpenAI and Anthropic",
    "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
    "author": "Simon Willison",
@@ -705,6 +783,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796491351
+  },
+  {
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "link": "https://mistral.ai/products/vibe/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-05",
+   "day": "Dec 5",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796485116
   },
   {
    "title": "2026年11月拾遗",
@@ -733,7 +824,7 @@
    "ts": 1796481993
   },
   {
-   "title": "The Animal Who Built These Islands is Dying",
+   "title": "The REAL reason the ocean is rising",
    "link": "https://www.youtube.com/watch?v=i92uBelzEZc",
    "author": "Johnny Harris",
    "source": "Johnny Harris",
@@ -1045,6 +1136,19 @@
    "ts": 1796398875
   },
   {
+   "title": "Owls in Towels",
+   "link": "https://owlsintowels.org/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-04",
+   "day": "Dec 4",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796396121
+  },
+  {
    "title": "Lineage",
    "link": "https://www.producthunt.com/products/lineage-4",
    "author": "Product Hunt",
@@ -1069,58 +1173,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796395043
-  },
-  {
-   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-   "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-04",
-   "day": "Dec 4",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796391338
-  },
-  {
-   "title": "Why aren't we working less?",
-   "link": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-04",
-   "day": "Dec 4",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796390518
-  },
-  {
-   "title": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
-   "link": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-04",
-   "day": "Dec 4",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796387872
-  },
-  {
-   "title": "Got PQC?",
-   "link": "https://www.gotpqc.com",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-04",
-   "day": "Dec 4",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796385020
   },
   {
    "title": "Can AI Break Crypto?",
@@ -1305,19 +1357,6 @@
    "ts": 1796338831
   },
   {
-   "title": "Duospot",
-   "link": "https://www.producthunt.com/products/duospot",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-04",
-   "day": "Dec 4",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796331816
-  },
-  {
    "title": "Deeta",
    "link": "https://www.producthunt.com/products/deeta",
    "author": "Product Hunt",
@@ -1344,6 +1383,19 @@
    "ts": 1796324697
   },
   {
+   "title": "Capies",
+   "link": "https://www.producthunt.com/products/capies",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-04",
+   "day": "Dec 4",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796321379
+  },
+  {
    "title": "MAI Transcribe 2.5",
    "link": "https://www.producthunt.com/products/mai-image-2-3",
    "author": "Product Hunt",
@@ -1368,6 +1420,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796317200
+  },
+  {
+   "title": "Ripply Notes",
+   "link": "https://www.producthunt.com/products/ripply-notes",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-04",
+   "day": "Dec 4",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796317143
   },
   {
    "title": "Notchy",
@@ -1448,19 +1513,6 @@
    "ts": 1796308091
   },
   {
-   "title": "Stuck Hunt",
-   "link": "https://www.producthunt.com/products/stuck-hunt",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-03",
-   "day": "Dec 3",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796306239
-  },
-  {
    "title": "Daymoon",
    "link": "https://www.producthunt.com/products/daymoon",
    "author": "Product Hunt",
@@ -1524,19 +1576,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796274401
-  },
-  {
-   "title": "Laravel Go",
-   "link": "https://www.producthunt.com/products/laravel-framework",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-03",
-   "day": "Dec 3",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796273452
   },
   {
    "title": "没有数据勿谈智能：揭秘我的数据底座",
@@ -1888,6 +1927,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796083472
+  },
+  {
+   "title": "Excalideo",
+   "link": "https://www.producthunt.com/products/excalideo",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-01",
+   "day": "Dec 1",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796082474
   },
   {
    "title": "The biggest launch in gaming history has one major flaw...",
@@ -2423,19 +2475,6 @@
    "ts": 1795638818
   },
   {
-   "title": "datasette-charts 0.3a0",
-   "link": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-11-26",
-   "day": "Nov 26",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795630610
-  },
-  {
    "title": "How to Make Small Talk in German (for Beginners)",
    "link": "https://www.youtube.com/watch?v=Pb7N0IAGHvk",
    "author": "Easy German",
@@ -2525,19 +2564,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1795588200
-  },
-  {
-   "title": "Three LLM inflection points in twelve months",
-   "link": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-11-25",
-   "day": "Nov 25",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795561327
   },
   {
    "title": "The strongest objections to RSI",
@@ -4542,19 +4568,6 @@
    "ts": 1792504811
   },
   {
-   "title": "Henry Huiyao Wang: US-China AI talks must ensure safety of both tech and business",
-   "link": "https://www.pekingnology.com/p/henry-huiyao-wang-us-china-ai-talks",
-   "author": "Zichen Wang",
-   "source": "Zichen Wang · Pekingnology",
-   "feed": "www-pekingnology-com-feed",
-   "lang": "en",
-   "date": "2026-10-20",
-   "day": "Oct 20",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1792498173
-  },
-  {
    "title": "NotebookLM's Video Overview System Prompt: The Full Creation Workflow",
    "link": "https://baoyu.io/blog/2026-10-20/notebooklm-video-overview-system-prompt",
    "author": "Baoyu",
@@ -5465,8 +5478,8 @@
    "ts": 1790251394
   },
   {
-   "title": "聪明 Agent 四套路 和 人肉学习",
-   "link": "https://blog.est.im/2026/stdin-18",
+   "title": "Register Token以及对变形金刚AI的四大批判",
+   "link": "https://blog.est.im/2026/stdin-19",
    "author": "Est",
    "source": "Est's Blog",
    "feed": "feeds-feedburner-com-initiative",
@@ -5478,8 +5491,8 @@
    "ts": 1790166060
   },
   {
-   "title": "Register Token以及对变形金刚AI的四大批判",
-   "link": "https://blog.est.im/2026/stdin-19",
+   "title": "聪明 Agent 四套路 和 人肉学习",
+   "link": "https://blog.est.im/2026/stdin-18",
    "author": "Est",
    "source": "Est's Blog",
    "feed": "feeds-feedburner-com-initiative",
@@ -6126,19 +6139,6 @@
    "ym": "2026-08",
    "ym_label": "August 2026",
    "ts": 1788152400
-  },
-  {
-   "title": "The httpx 1.0 situation",
-   "link": "https://blog.est.im/2026/stdout-35",
-   "author": "Est",
-   "source": "Est's Blog",
-   "feed": "feeds-feedburner-com-initiative",
-   "lang": "zh",
-   "date": "2026-08-31",
-   "day": "Aug 31",
-   "ym": "2026-08",
-   "ym_label": "August 2026",
-   "ts": 1788147300
   },
   {
    "title": "AI 原生思维——像训练大模型一样训练自己",
