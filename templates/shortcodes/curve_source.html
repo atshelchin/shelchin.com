@@ -1,0 +1,8 @@
+{% set source = load_data(path="static/ts/elliptic-curve.ts", format="plain") %}
+{% set code = "```typescript
+" ~ source ~ "
+```" %}
+<details class="curve-source">
+<summary>查看 TypeScript 源码</summary>
+{{ code | markdown | safe }}
+</details>

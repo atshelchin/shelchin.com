@@ -1,0 +1,19 @@
+<div id="curve-demo" class="curve-demo">
+  <p>所有计算都在浏览器本地完成。此演示仅适用于本文的自定义曲线，请勿输入真实钱包私钥。</p>
+  <label for="curve-private">私钥（十进制，或 0x 开头的十六进制）</label>
+  <textarea id="curve-private" rows="2" spellcheck="false">0x7ffffffffffffffffffffffffffffffb</textarea>
+  <button type="button" id="curve-to-public">私钥 → 公钥</button>
+  <label for="curve-public">压缩公钥（34 字节十六进制）</label>
+  <textarea id="curve-public" rows="2" spellcheck="false">0211e96105d98b150c377f1e2a2fa9d00b1e4bc8b9d15517378c6d5d0752c0851014</textarea>
+  <button type="button" id="curve-to-private">公钥 → 私钥</button>
+  <p id="curve-status" role="status" aria-live="polite"></p>
+</div>
+<style>
+.curve-demo { padding: 1.2rem; border: 1px solid currentColor; border-radius: .5rem; }
+.curve-demo label { display: block; margin: 1rem 0 .4rem; font-weight: bold; }
+.curve-demo textarea { box-sizing: border-box; display: block; width: 100%; padding: .6rem; font-family: monospace; overflow-wrap: anywhere; }
+.curve-demo button { margin-top: .6rem; padding: .5rem .9rem; cursor: pointer; }
+.curve-demo button:disabled { cursor: wait; }
+.curve-demo #curve-status { min-height: 1.5em; margin-bottom: 0; }
+</style>
+<script type="module" src="{{ get_url(path='js/elliptic-curve-demo.js') }}"></script>
