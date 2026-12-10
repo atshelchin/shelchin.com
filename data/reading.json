@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 10:59",
+ "updated": "2026-12-11 06:37",
  "languages": [
   {
    "key": "zh",
@@ -203,7 +203,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "blog-devtang-com-atom-xml",
@@ -225,7 +225,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "weiwuhui-com-feed",
@@ -357,7 +357,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "masilotti-com-feed-xml",
@@ -368,7 +368,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "news-tonydinh-com-feed",
@@ -478,7 +478,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "catcoding-me-atom-xml",
@@ -511,7 +511,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 20,
-   "ok": false
+   "ok": true
   },
   {
    "id": "www-producthunt-com-feed",
@@ -681,6 +681,227 @@
  ],
  "items": [
   {
+   "title": "Worst. Car Rental. Ever.",
+   "link": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-11",
+   "day": "Dec 11",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796931876
+  },
+  {
+   "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+   "link": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-11",
+   "day": "Dec 11",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796929905
+  },
+  {
+   "title": "Gemini Transcribe 1",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-11",
+   "day": "Dec 11",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796923054
+  },
+  {
+   "title": "How to Stand Out as a Creator in the Age of AI (2027) | 158",
+   "link": "https://nathanbarry.com/how-to-stand-out-as-a-creator-in-the-age-of-ai-2027-158/",
+   "author": "Nathan Barry",
+   "source": "Nathan Barry",
+   "feed": "nathanbarry-com-feed",
+   "lang": "en",
+   "date": "2026-12-11",
+   "day": "Dec 11",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796922000
+  },
+  {
+   "title": "Qwen-SVG",
+   "link": "https://github.com/QwenLM/Qwen-SVG",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796907021
+  },
+  {
+   "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+   "link": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796904695
+  },
+  {
+   "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+   "link": "https://maccus.fr/en/theta-danish-social-network/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796901294
+  },
+  {
+   "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+   "link": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796897433
+  },
+  {
+   "title": "TakTakBeam",
+   "link": "https://www.producthunt.com/products/taktakbeam",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796888336
+  },
+  {
+   "title": "Quoting Claude Model 4",
+   "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796888115
+  },
+  {
+   "title": "AI Search Console by Writesonic",
+   "link": "https://www.producthunt.com/products/writesonic-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796882487
+  },
+  {
+   "title": "Run iOS 27 as an App on Android",
+   "link": "https://github.com/tiann/iDroid",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796877550
+  },
+  {
+   "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+   "link": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796876675
+  },
+  {
+   "title": "Programmable Tooltip for Mac",
+   "link": "https://www.producthunt.com/products/programmable-tooltip-for-mac",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796870507
+  },
+  {
+   "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+   "link": "https://github.com/facebookresearch/universal-brain",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796870375
+  },
+  {
+   "title": "PSF Fundraiser campaign for 2026",
+   "link": "https://simonwillison.net/2026/Dec/10/donate/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796866760
+  },
+  {
+   "title": "小路",
+   "link": "https://blog.est.im/2026/stderr-36",
+   "author": "Est",
+   "source": "Est's Blog",
+   "feed": "feeds-feedburner-com-initiative",
+   "lang": "zh",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796866020
+  },
+  {
    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
    "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
    "author": "Simon Willison",
@@ -720,6 +941,19 @@
    "ts": 1796856593
   },
   {
+   "title": "Dicta",
+   "link": "https://www.producthunt.com/products/dicta-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796855809
+  },
+  {
    "title": "Anthropic's mathematician is hiding his work from OpenAI...",
    "link": "https://www.youtube.com/watch?v=UiZvk0CbId4",
    "author": "Fireship",
@@ -733,7 +967,124 @@
    "ts": 1796854931
   },
   {
-   "title": "Easy German Vlog: A Trip to Greifswald",
+   "title": "camelRun by camelAI",
+   "link": "https://www.producthunt.com/products/camelai",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796852857
+  },
+  {
+   "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+   "link": "https://olo-desktop.com/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796851784
+  },
+  {
+   "title": "After Oakland installed classroom air purifiers, kids missed less school",
+   "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796851005
+  },
+  {
+   "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+   "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796850735
+  },
+  {
+   "title": ".NET Framework flaw lets unauthenticated attackers run code",
+   "link": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796850184
+  },
+  {
+   "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+   "link": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796846107
+  },
+  {
+   "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+   "link": "https://twitter.com/i/trending/2130681329087906197",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796841830
+  },
+  {
+   "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+   "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796840652
+  },
+  {
+   "title": "The internet needs new locks. Don't let NSA pick them",
+   "link": "https://soghoian.net/blog/internet-needs-new-locks/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796840207
+  },
+  {
+   "title": "A Daytrip to Greifswald in Slow German",
    "link": "https://www.youtube.com/watch?v=xwR7OV-obJ8",
    "author": "Easy German",
    "source": "Easy German",
@@ -744,6 +1095,149 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796839230
+  },
+  {
+   "title": "Tavus PAL Portal",
+   "link": "https://www.producthunt.com/products/tavus",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796839112
+  },
+  {
+   "title": "Gemini Minis",
+   "link": "https://www.producthunt.com/products/g-suite-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796838068
+  },
+  {
+   "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+   "link": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796837944
+  },
+  {
+   "title": "Paranormal Activity Monitor",
+   "link": "https://www.producthunt.com/products/paranormal-activity-monitor",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796836117
+  },
+  {
+   "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+   "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796835707
+  },
+  {
+   "title": "Ideogram 4.6 Dev",
+   "link": "https://www.producthunt.com/products/ideogram",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796835687
+  },
+  {
+   "title": "Encore",
+   "link": "https://www.producthunt.com/products/encore-3",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796834146
+  },
+  {
+   "title": "SendMQ",
+   "link": "https://www.producthunt.com/products/sendmq",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796832605
+  },
+  {
+   "title": "baton",
+   "link": "https://www.producthunt.com/products/baton-10",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-09",
+   "day": "Dec 9",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796826817
+  },
+  {
+   "title": "Recap",
+   "link": "https://www.producthunt.com/products/recap-10",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-09",
+   "day": "Dec 9",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796825521
+  },
+  {
+   "title": "Laminary",
+   "link": "https://www.producthunt.com/products/laminary",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-09",
+   "day": "Dec 9",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796825328
   },
   {
    "title": "Bitcoin's Next Steps: New Signatures, Frozen Coins & Bigger Blocks?",
@@ -757,6 +1251,58 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796815809
+  },
+  {
+   "title": "Dotmail by OpenAI",
+   "link": "https://www.producthunt.com/products/openai",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-09",
+   "day": "Dec 9",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796812295
+  },
+  {
+   "title": "MiniMax Code",
+   "link": "https://www.producthunt.com/products/minimax",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-09",
+   "day": "Dec 9",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796808663
+  },
+  {
+   "title": "Crew Chief",
+   "link": "https://www.producthunt.com/products/crew-chief-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-09",
+   "day": "Dec 9",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796800297
+  },
+  {
+   "title": "Nothing Ear (note)",
+   "link": "https://www.producthunt.com/products/nothing-phone-3",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-09",
+   "day": "Dec 9",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796799611
   },
   {
    "title": "datasette 1.0a48",
@@ -785,17 +1331,30 @@
    "ts": 1796788889
   },
   {
-   "title": "Anneal – Formal verification for Rust programs in Lean 4",
-   "link": "https://github.com/google/anneal",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
+   "title": "Global Weather Data",
+   "link": "https://www.producthunt.com/products/global-weather-data",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
    "lang": "en",
    "date": "2026-12-09",
    "day": "Dec 9",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1796787024
+   "ts": 1796786700
+  },
+  {
+   "title": "Bond",
+   "link": "https://www.producthunt.com/products/bond-12",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-09",
+   "day": "Dec 9",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796785250
   },
   {
    "title": "The Datasette JSON API (Datasette Advent Day 8)",
@@ -809,6 +1368,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796774308
+  },
+  {
+   "title": "PocketRoll 35",
+   "link": "https://www.producthunt.com/products/pocketroll-35",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-09",
+   "day": "Dec 9",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796771610
   },
   {
    "title": "Earshot: speech to text that stays on your device",
@@ -837,71 +1409,6 @@
    "ts": 1796764187
   },
   {
-   "title": "After the Lead Detonation in Iowa",
-   "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-09",
-   "day": "Dec 9",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796763512
-  },
-  {
-   "title": "ForeverLink",
-   "link": "https://www.producthunt.com/products/foreverlink",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-09",
-   "day": "Dec 9",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796762777
-  },
-  {
-   "title": "Solid",
-   "link": "https://www.producthunt.com/products/solid-3",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-09",
-   "day": "Dec 9",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796761488
-  },
-  {
-   "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-   "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-09",
-   "day": "Dec 9",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796759850
-  },
-  {
-   "title": "Vega",
-   "link": "https://www.nianticspatial.com/blog/vega",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-09",
-   "day": "Dec 9",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796757550
-  },
-  {
    "title": "Quoting Anthropic",
    "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
    "author": "Simon Willison",
@@ -915,8 +1422,8 @@
    "ts": 1796757445
   },
   {
-   "title": "E-ROE Website Check-up",
-   "link": "https://www.producthunt.com/products/e-roe-website-check-up",
+   "title": "AI Race 2026",
+   "link": "https://www.producthunt.com/products/arena-5",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -925,20 +1432,7 @@
    "day": "Dec 9",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1796756171
-  },
-  {
-   "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-   "link": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-09",
-   "day": "Dec 9",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796753367
+   "ts": 1796754712
   },
   {
    "title": "Z.ai founder Tang Jie on China's path to AGI with Large Language Models",
@@ -954,8 +1448,8 @@
    "ts": 1796752859
   },
   {
-   "title": "Termi",
-   "link": "https://www.producthunt.com/products/termi-3",
+   "title": "Ink",
+   "link": "https://www.producthunt.com/products/ink-9",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -964,20 +1458,7 @@
    "day": "Dec 9",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1796752272
-  },
-  {
-   "title": "Frank Miller has died",
-   "link": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-09",
-   "day": "Dec 9",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796750128
+   "ts": 1796752240
   },
   {
    "title": "Nano Banana 3",
@@ -993,45 +1474,6 @@
    "ts": 1796749490
   },
   {
-   "title": "Nano Banana 3",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-09",
-   "day": "Dec 9",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796749435
-  },
-  {
-   "title": "State of AI, 2026",
-   "link": "https://openrouter.ai/state-of-ai/2026",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-09",
-   "day": "Dec 9",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796749216
-  },
-  {
-   "title": "The EU is sneaking Chat Control through the backdoor",
-   "link": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-09",
-   "day": "Dec 9",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796749181
-  },
-  {
    "title": "Gramec",
    "link": "https://www.producthunt.com/products/gramec",
    "author": "Product Hunt",
@@ -1043,19 +1485,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796746478
-  },
-  {
-   "title": "Record number of downloads and donations for LibreOffice",
-   "link": "https://blog.documentfoundation.org/blog/2026/12/07/record-number-of-downloads-and-donations-for-libreoffice/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-09",
-   "day": "Dec 9",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796746291
   },
   {
    "title": "Career Visibility Report by Trove",
@@ -1071,19 +1500,6 @@
    "ts": 1796743441
   },
   {
-   "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-   "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796741333
-  },
-  {
    "title": "这次比特币回撤，才开始理解 “定投”",
    "link": "https://smallyu.net/2026/12/08/%E8%BF%99%E6%AC%A1%E6%AF%94%E7%89%B9%E5%B8%81%E5%9B%9E%E6%92%A4%EF%BC%8C%E6%89%8D%E5%BC%80%E5%A7%8B%E7%90%86%E8%A7%A3%E2%80%9C%E5%AE%9A%E6%8A%95%E2%80%9D/",
    "author": "smallyu",
@@ -1095,32 +1511,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796741107
-  },
-  {
-   "title": "Ask HN: I'm burned out",
-   "link": "https://news.ycombinator.com/item?id=50808749",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796739902
-  },
-  {
-   "title": "Invenio",
-   "link": "https://www.producthunt.com/products/invenio",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796739500
   },
   {
    "title": "Bitcoin Competes With AI. Pearl Is Betting on It.",
@@ -1136,71 +1526,6 @@
    "ts": 1796734808
   },
   {
-   "title": "Security Update Regarding HashiCorp CI Systems",
-   "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796734635
-  },
-  {
-   "title": "Doan",
-   "link": "https://www.producthunt.com/products/doan",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796734002
-  },
-  {
-   "title": "powerlifter.tech",
-   "link": "https://www.producthunt.com/products/powerlifter-tech",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796730741
-  },
-  {
-   "title": "Local LLM development is here?",
-   "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796730209
-  },
-  {
-   "title": "AirAss",
-   "link": "https://www.producthunt.com/products/airass",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796725303
-  },
-  {
    "title": "Unison",
    "link": "https://www.producthunt.com/products/unison-3",
    "author": "Product Hunt",
@@ -1212,32 +1537,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796720097
-  },
-  {
-   "title": "Tell HN: Ten years ago I asked HN for help",
-   "link": "https://news.ycombinator.com/item?id=50805617",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796717854
-  },
-  {
-   "title": "Typist",
-   "link": "https://www.producthunt.com/products/typist-3",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796702192
   },
   {
    "title": "datasette 0.65.7",
@@ -1266,34 +1565,8 @@
    "ts": 1796695796
   },
   {
-   "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-   "link": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796694188
-  },
-  {
-   "title": "Finding a zero-day RCE in Zoom's custom video codec",
-   "link": "https://mrbruh.com/zoom/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796693575
-  },
-  {
-   "title": "Fencer Intel",
-   "link": "https://www.producthunt.com/products/fencer-intel",
+   "title": "Sky by SKYLARK",
+   "link": "https://www.producthunt.com/products/sky-by-skylark",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1302,20 +1575,7 @@
    "day": "Dec 8",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1796689450
-  },
-  {
-   "title": "Little Snitch 7",
-   "link": "https://www.producthunt.com/products/launchbar-6",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796688221
+   "ts": 1796690822
   },
   {
    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
@@ -1329,19 +1589,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796687852
-  },
-  {
-   "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-   "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796686446
   },
   {
    "title": "自媒体「百日连更挑战」落败",
@@ -1370,32 +1617,6 @@
    "ts": 1796680016
   },
   {
-   "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
-   "link": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796678441
-  },
-  {
-   "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-   "link": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796677586
-  },
-  {
    "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
    "link": "https://www.youtube.com/watch?v=ICptdNWO4S0",
    "author": "Fireship",
@@ -1407,58 +1628,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796674877
-  },
-  {
-   "title": "Rowel",
-   "link": "https://www.producthunt.com/products/rowel",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796672828
-  },
-  {
-   "title": "GrowDesk",
-   "link": "https://www.producthunt.com/products/growdesk",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796670696
-  },
-  {
-   "title": "hivemon",
-   "link": "https://www.producthunt.com/products/hivemon",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796667211
-  },
-  {
-   "title": "agent-bridge",
-   "link": "https://www.producthunt.com/products/agent-bridge-3",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796664039
   },
   {
    "title": "Stealth is so much weirder than I thought...",
@@ -1485,58 +1654,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796658040
-  },
-  {
-   "title": "Cohere Transcribe 2",
-   "link": "https://www.producthunt.com/products/cohere-2",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-07",
-   "day": "Dec 7",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796654222
-  },
-  {
-   "title": "Lockwave",
-   "link": "https://www.producthunt.com/products/lockwave",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-07",
-   "day": "Dec 7",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796653898
-  },
-  {
-   "title": "MailManager",
-   "link": "https://www.producthunt.com/products/mailmanager",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-07",
-   "day": "Dec 7",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796649386
-  },
-  {
-   "title": "StatsRaven",
-   "link": "https://www.producthunt.com/products/statsraven",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-07",
-   "day": "Dec 7",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796645321
   },
   {
    "title": "FTX Nearly Killed Backpack. Now the CFTC Approved It First",
@@ -1617,19 +1734,6 @@
    "ts": 1796601600
   },
   {
-   "title": "Player Roots",
-   "link": "https://www.producthunt.com/products/player-roots",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-07",
-   "day": "Dec 7",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796599225
-  },
-  {
    "title": "Sodium Ion Batteries are Here. Now What?",
    "link": "https://www.youtube.com/watch?v=fqZ9olqIEwM",
    "author": "Asianometry",
@@ -1695,32 +1799,6 @@
    "ts": 1796570100
   },
   {
-   "title": "Motionmallow",
-   "link": "https://www.producthunt.com/products/motionmallow",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-06",
-   "day": "Dec 6",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796562780
-  },
-  {
-   "title": "Amnify",
-   "link": "https://www.producthunt.com/products/amnify",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-06",
-   "day": "Dec 6",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796551773
-  },
-  {
    "title": "年末个人理财 checklist",
    "link": "https://blog.douchi.space/personal-finance-year-end-checklist/?utm_source=rss",
    "author": "Jiaoyan Douchi",
@@ -1732,19 +1810,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796545200
-  },
-  {
-   "title": "Nekomi",
-   "link": "https://www.producthunt.com/products/nekomi",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-06",
-   "day": "Dec 6",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796538578
   },
   {
    "title": "A Spring Borrowed from the Future",
@@ -1812,19 +1877,6 @@
    "ts": 1796494433
   },
   {
-   "title": "ReleaseBase",
-   "link": "https://www.producthunt.com/products/releasebase-2",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-05",
-   "day": "Dec 5",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796483331
-  },
-  {
    "title": "2026年11月拾遗",
    "link": "https://www.skyue.com/26120523.html",
    "author": "SKYue",
@@ -1890,7 +1942,7 @@
    "ts": 1796451258
   },
   {
-   "title": "不禁花丨一周语文（2649）",
+   "title": "不经花丨一周语文（2649）",
    "link": "https://www.huangjiwei.com/blog/?p=12791",
    "author": "Huang Jiwei",
    "source": "Huang Jiwei",
@@ -2203,7 +2255,7 @@
   },
   {
    "title": "超越 Coding Agent：重新构建一个持续运转的 Loop 软件工厂",
-   "link": "http://www.phodal.com/blog/software-factory-beyond-coding-agent/",
+   "link": "https://www.phodal.com/blog/software-factory-beyond-coding-agent/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
@@ -2265,32 +2317,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796169541
-  },
-  {
-   "title": "datasette 1.0a46",
-   "link": "https://simonwillison.net/2026/Dec/1/datasette-2/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-02",
-   "day": "Dec 2",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796166490
-  },
-  {
-   "title": "ty 1.0",
-   "link": "https://simonwillison.net/2026/Dec/1/ty/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-02",
-   "day": "Dec 2",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796161989
   },
   {
    "title": "Something Is Very Wrong Inside Neptune",
@@ -4322,7 +4348,7 @@
   },
   {
    "title": "开坑！从 AI Coding 到 AI4S：新开源项目 Pero 的一次探索",
-   "link": "http://www.phodal.com/blog/pero-ai4s/",
+   "link": "https://www.phodal.com/blog/pero-ai4s/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
@@ -5335,19 +5361,6 @@
    "ts": 1790870401
   },
   {
-   "title": "How to Build an Unforgettable Personal Brand | Chris Do | 148",
-   "link": "https://nathanbarry.com/how-to-build-an-unforgettable-personal-brand-chris-do-148/",
-   "author": "Nathan Barry",
-   "source": "Nathan Barry",
-   "feed": "nathanbarry-com-feed",
-   "lang": "en",
-   "date": "2026-10-02",
-   "day": "Oct 2",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1790870400
-  },
-  {
    "title": "Re-Developing Perspective",
    "link": "http://david-smith.org/blog/2026/10/01/re-developing-perspective/",
    "author": "David Smith",
@@ -5775,19 +5788,6 @@
    "ym": "2026-09",
    "ym_label": "September 2026",
    "ts": 1789736417
-  },
-  {
-   "title": "Doherty 多尔蒂阈值",
-   "link": "https://blog.est.im/2026/stderr-29",
-   "author": "Est",
-   "source": "Est's Blog",
-   "feed": "feeds-feedburner-com-initiative",
-   "lang": "zh",
-   "date": "2026-09-18",
-   "day": "Sep 18",
-   "ym": "2026-09",
-   "ym_label": "September 2026",
-   "ts": 1789719300
   },
   {
    "title": "OpenAI researcher on agent swarms & recursive self-improvement",
@@ -6246,7 +6246,7 @@
   },
   {
    "title": "从生成动画到可编程产物：在 Harness 中构建 Lottie 创作运行时",
-   "link": "http://www.phodal.com/blog/agentic-programming-artifact/",
+   "link": "https://www.phodal.com/blog/agentic-programming-artifact/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
@@ -6428,7 +6428,7 @@
   },
   {
    "title": "面向人机交互设计 Harness：构建以产物为中心的 Agent Loop",
-   "link": "http://www.phodal.com/blog/artifact-centered-agent-harness/",
+   "link": "https://www.phodal.com/blog/artifact-centered-agent-harness/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
@@ -6545,7 +6545,7 @@
   },
   {
    "title": "从可编程到表现力：构建更好的 Agent 运行时重塑用户体验",
-   "link": "http://www.phodal.com/blog/from-programmability-to-expressiveness/",
+   "link": "https://www.phodal.com/blog/from-programmability-to-expressiveness/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
@@ -6584,7 +6584,7 @@
   },
   {
    "title": "Harness Inspector：让 Agent 交付过程可观察、可检查、可追溯",
-   "link": "http://www.phodal.com/blog/harness-inspector/",
+   "link": "https://www.phodal.com/blog/harness-inspector/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
@@ -6662,7 +6662,7 @@
   },
   {
    "title": "Agent 插件如何走向工程化：Better Harness 的五个实践",
-   "link": "http://www.phodal.com/blog/agent-plugin-engineering/",
+   "link": "https://www.phodal.com/blog/agent-plugin-engineering/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
@@ -6805,7 +6805,7 @@
   },
   {
    "title": "从 AGENTS.md 开始：构建 Agent 友好项目的五个步骤",
-   "link": "http://www.phodal.com/blog/building-agent-friendly-projects/",
+   "link": "https://www.phodal.com/blog/building-agent-friendly-projects/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
@@ -7091,7 +7091,7 @@
   },
   {
    "title": "设计流动摩擦：AI 原生团队的核心能力",
-   "link": "http://www.phodal.com/blog/ai-native-team-flow/",
+   "link": "https://www.phodal.com/blog/ai-native-team-flow/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
@@ -7494,7 +7494,7 @@
   },
   {
    "title": "Piece：将 Coding Agent 的局部构建反馈提速 10x",
-   "link": "http://www.phodal.com/blog/piece-agentic-build-system/",
+   "link": "https://www.phodal.com/blog/piece-agentic-build-system/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
@@ -7806,7 +7806,7 @@
   },
   {
    "title": "验证工程：从 Vibe 硬件编程 Loop 到自迭代验证",
-   "link": "http://www.phodal.com/blog/verify-engineering/",
+   "link": "https://www.phodal.com/blog/verify-engineering/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
@@ -8079,7 +8079,7 @@
   },
   {
    "title": "长程验证：AI Agent 长任务的收敛机制",
-   "link": "http://www.phodal.com/blog/long-running-agent-verification/",
+   "link": "https://www.phodal.com/blog/long-running-agent-verification/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
@@ -8196,7 +8196,7 @@
   },
   {
    "title": "从复杂编辑器到 Agent 工作台：Office 的 Cursor 时刻",
-   "link": "http://www.phodal.com/blog/office-cursor-moment/",
+   "link": "https://www.phodal.com/blog/office-cursor-moment/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
@@ -8326,7 +8326,7 @@
   },
   {
    "title": "注意力 Harness：多 Agent 时代如何守住人的注意力",
-   "link": "http://www.phodal.com/blog/attention-harness/",
+   "link": "https://www.phodal.com/blog/attention-harness/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
@@ -8482,7 +8482,7 @@
   },
   {
    "title": "Agent 应该如何解决繁杂任务：从 /goal 到长时间运行",
-   "link": "http://www.phodal.com/blog/from-loop-to-goal/",
+   "link": "https://www.phodal.com/blog/from-loop-to-goal/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
@@ -8872,7 +8872,7 @@
   },
   {
    "title": "任务自适应 Harness：从 Trace 到多 Coding Agent 的协作记忆",
-   "link": "http://www.phodal.com/blog/task-adaptive-harness/",
+   "link": "https://www.phodal.com/blog/task-adaptive-harness/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
@@ -8911,7 +8911,7 @@
   },
   {
    "title": "从写清 Spec 到看懂功能：在 Session 历史中使用 Routa 重建需求全景",
-   "link": "http://www.phodal.com/blog/routa-feature-explorer/",
+   "link": "https://www.phodal.com/blog/routa-feature-explorer/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
@@ -9002,7 +9002,7 @@
   },
   {
    "title": "Routa 桌面版发布：内建 Harness 工程的 AI Coding 研发协作工作台",
-   "link": "http://www.phodal.com/blog/routa-harness-engineering-builtin-platform/",
+   "link": "https://www.phodal.com/blog/routa-harness-engineering-builtin-platform/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
@@ -9015,7 +9015,7 @@
   },
   {
    "title": "Harness Monitor：当多个 Agent 同时写代码时，如何看住质量",
-   "link": "http://www.phodal.com/blog/harness-engineering-monitor/",
+   "link": "https://www.phodal.com/blog/harness-engineering-monitor/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
@@ -9080,7 +9080,7 @@
   },
   {
    "title": "Gate First：为你的 Agent Team 构建 Harness 防御体系",
-   "link": "http://www.phodal.com/blog/harness-engineering-gate-first/",
+   "link": "https://www.phodal.com/blog/harness-engineering-gate-first/",
    "author": "Phodal",
    "source": "Phodal",
    "feed": "www-phodal-com-blog-feeds-rss",
