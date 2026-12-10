@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 19:16",
+ "updated": "2026-12-10 10:59",
  "languages": [
   {
    "key": "zh",
@@ -203,7 +203,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "blog-devtang-com-atom-xml",
@@ -225,7 +225,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "weiwuhui-com-feed",
@@ -357,7 +357,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "masilotti-com-feed-xml",
@@ -368,7 +368,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "news-tonydinh-com-feed",
@@ -478,7 +478,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "catcoding-me-atom-xml",
@@ -511,7 +511,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 20,
-   "ok": true
+   "ok": false
   },
   {
    "id": "www-producthunt-com-feed",
@@ -681,6 +681,84 @@
  ],
  "items": [
   {
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+   "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796860587
+  },
+  {
+   "title": "datasette-llama-server-mac 1.1.1a0",
+   "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796857134
+  },
+  {
+   "title": "datasette-llama-server 0.1a0",
+   "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796856593
+  },
+  {
+   "title": "Anthropic's mathematician is hiding his work from OpenAI...",
+   "link": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+   "author": "Fireship",
+   "source": "Fireship",
+   "feed": "youtube-fireship",
+   "lang": "en",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796854931
+  },
+  {
+   "title": "Easy German Vlog: A Trip to Greifswald",
+   "link": "https://www.youtube.com/watch?v=xwR7OV-obJ8",
+   "author": "Easy German",
+   "source": "Easy German",
+   "feed": "youtube-easy-german",
+   "lang": "de",
+   "date": "2026-12-10",
+   "day": "Dec 10",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796839230
+  },
+  {
+   "title": "Bitcoin's Next Steps: New Signatures, Frozen Coins & Bigger Blocks?",
+   "link": "https://www.youtube.com/watch?v=oJcENOj6a4o",
+   "author": "Bankless",
+   "source": "Bankless",
+   "feed": "youtube-bankless",
+   "lang": "en",
+   "date": "2026-12-09",
+   "day": "Dec 9",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796815809
+  },
+  {
    "title": "datasette 1.0a48",
    "link": "https://simonwillison.net/2026/Dec/9/datasette/",
    "author": "Simon Willison",
@@ -746,7 +824,7 @@
    "ts": 1796769480
   },
   {
-   "title": "Canva Cora",
+   "title": "Cora by Canva",
    "link": "https://www.producthunt.com/products/canva",
    "author": "Product Hunt",
    "source": "Product Hunt",
@@ -1318,19 +1396,6 @@
    "ts": 1796677586
   },
   {
-   "title": "Callhome by Casco",
-   "link": "https://www.producthunt.com/products/callhome-by-casco",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796675143
-  },
-  {
    "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
    "link": "https://www.youtube.com/watch?v=ICptdNWO4S0",
    "author": "Fireship",
@@ -1370,19 +1435,6 @@
    "ts": 1796670696
   },
   {
-   "title": "HappyWan",
-   "link": "https://www.producthunt.com/products/happywan-4",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796668563
-  },
-  {
    "title": "hivemon",
    "link": "https://www.producthunt.com/products/hivemon",
    "author": "Product Hunt",
@@ -1394,19 +1446,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796667211
-  },
-  {
-   "title": "Weave Code Max",
-   "link": "https://www.producthunt.com/products/weave",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796665846
   },
   {
    "title": "agent-bridge",
@@ -1446,6 +1485,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796658040
+  },
+  {
+   "title": "Cohere Transcribe 2",
+   "link": "https://www.producthunt.com/products/cohere-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-07",
+   "day": "Dec 7",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796654222
   },
   {
    "title": "Lockwave",
@@ -1537,6 +1589,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796621598
+  },
+  {
+   "title": "Datasette release notes to Markdown",
+   "link": "https://simonwillison.net/2026/Dec/7/datasette-release-notes/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-07",
+   "day": "Dec 7",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796610156
   },
   {
    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
@@ -1669,6 +1734,19 @@
    "ts": 1796545200
   },
   {
+   "title": "Nekomi",
+   "link": "https://www.producthunt.com/products/nekomi",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-06",
+   "day": "Dec 6",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796538578
+  },
+  {
    "title": "A Spring Borrowed from the Future",
    "link": "https://www.pekingnology.com/p/a-spring-borrowed-from-the-future",
    "author": "Zichen Wang",
@@ -1732,6 +1810,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796494433
+  },
+  {
+   "title": "ReleaseBase",
+   "link": "https://www.producthunt.com/products/releasebase-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-05",
+   "day": "Dec 5",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796483331
   },
   {
    "title": "2026年11月拾遗",
@@ -2202,32 +2293,6 @@
    "ts": 1796161989
   },
   {
-   "title": "AT Protocol: The Spaces Public Beta is Now Live",
-   "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-02",
-   "day": "Dec 2",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796158134
-  },
-  {
-   "title": "Quoting Josh Dunsterville",
-   "link": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-02",
-   "day": "Dec 2",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796141418
-  },
-  {
    "title": "Something Is Very Wrong Inside Neptune",
    "link": "https://www.youtube.com/watch?v=or7HNFrK3Lg",
    "author": "Kurzgesagt – In a Nutshell",
@@ -2267,19 +2332,6 @@
    "ts": 1796089080
   },
   {
-   "title": "datasette 1.0a45",
-   "link": "https://simonwillison.net/2026/Dec/1/datasette/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-01",
-   "day": "Dec 1",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796083472
-  },
-  {
    "title": "The biggest launch in gaming history has one major flaw...",
    "link": "https://www.youtube.com/watch?v=Me_NU5PI8Vk",
    "author": "Fireship",
@@ -2291,19 +2343,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796070891
-  },
-  {
-   "title": "Week Progress",
-   "link": "https://simonwillison.net/2026/Nov/30/week-progress/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-01",
-   "day": "Dec 1",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796068647
   },
   {
    "title": "The CPU Architecture With a Single Instruction",
@@ -3996,19 +4035,6 @@
    "ts": 1793772000
   },
   {
-   "title": "The worst week in cybersecurity history... so far",
-   "link": "https://www.youtube.com/watch?v=k2ruCf_z75I",
-   "author": "Fireship",
-   "source": "Fireship",
-   "feed": "youtube-fireship",
-   "lang": "en",
-   "date": "2026-11-04",
-   "day": "Nov 4",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1793735230
-  },
-  {
    "title": "The Race to Build the Private Ethereum",
    "link": "https://www.youtube.com/watch?v=UszyU_XrX9o",
    "author": "Bankless",
@@ -4046,19 +4072,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1793638936
-  },
-  {
-   "title": "The Complete Zcash Roadmap",
-   "link": "https://www.youtube.com/watch?v=7VxYu8IZxZQ",
-   "author": "Bankless",
-   "source": "Bankless",
-   "feed": "youtube-bankless",
-   "lang": "en",
-   "date": "2026-11-02",
-   "day": "Nov 2",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1793620522
   },
   {
    "title": "古装短剧的品质到底处在什么位置",
@@ -4969,19 +4982,6 @@
    "ym": "2026-10",
    "ym_label": "October 2026",
    "ts": 1791759638
-  },
-  {
-   "title": "We Asked Native Speakers About Their Experience with German Learners",
-   "link": "https://www.youtube.com/watch?v=RbtIMGCizu0",
-   "author": "Easy German",
-   "source": "Easy German",
-   "feed": "youtube-easy-german",
-   "lang": "de",
-   "date": "2026-10-12",
-   "day": "Oct 12",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1791738032
   },
   {
    "title": "浏览器点2下就能让小爱音箱播放http音乐！",
