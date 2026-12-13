@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 17:31",
+ "updated": "2026-12-13 12:23",
  "languages": [
   {
    "key": "zh",
@@ -203,7 +203,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "blog-devtang-com-atom-xml",
@@ -225,7 +225,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "weiwuhui-com-feed",
@@ -357,7 +357,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "masilotti-com-feed-xml",
@@ -368,7 +368,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "news-tonydinh-com-feed",
@@ -478,7 +478,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "catcoding-me-atom-xml",
@@ -681,6 +681,123 @@
  ],
  "items": [
   {
+   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-13",
+   "day": "Dec 13",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797119693
+  },
+  {
+   "title": "datasette-auth-atproto 0.1",
+   "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-13",
+   "day": "Dec 13",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797118539
+  },
+  {
+   "title": "I found re-used images in Alzheimer's papers",
+   "link": "https://science.caseyhandmer.com/alzheimers/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-13",
+   "day": "Dec 13",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797111888
+  },
+  {
+   "title": "The abc conjecture [pdf]",
+   "link": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-13",
+   "day": "Dec 13",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797099074
+  },
+  {
+   "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+   "link": "https://github.com/McFredward/TableTop-Beamer",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-13",
+   "day": "Dec 13",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797094970
+  },
+  {
+   "title": "生命的选择 - 读《遥远的救世主》",
+   "link": "https://blog.devtang.com/2026/12/12/life-choice-distant-savior/",
+   "author": "Tang Qiao",
+   "source": "Tang Qiao",
+   "feed": "blog-devtang-com-atom-xml",
+   "lang": "zh",
+   "date": "2026-12-12",
+   "day": "Dec 12",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797090720
+  },
+  {
+   "title": "Xi Jinping singles out three problems in China’s platform economy",
+   "link": "https://www.pekingnology.com/p/xi-jinping-singles-out-three-problems",
+   "author": "Zichen Wang",
+   "source": "Zichen Wang · Pekingnology",
+   "feed": "www-pekingnology-com-feed",
+   "lang": "en",
+   "date": "2026-12-12",
+   "day": "Dec 12",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797082885
+  },
+  {
+   "title": "最好，或者最后",
+   "link": "https://innei.in/notes/223",
+   "author": "Innei",
+   "source": "Innei",
+   "feed": "innei-in-feed",
+   "lang": "zh",
+   "date": "2026-12-12",
+   "day": "Dec 12",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797079599
+  },
+  {
+   "title": "Apple Store subscription trial sign-ups",
+   "link": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-12",
+   "day": "Dec 12",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797070456
+  },
+  {
    "title": "POKO",
    "link": "https://www.producthunt.com/products/poko",
    "author": "Product Hunt",
@@ -692,6 +809,32 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797059734
+  },
+  {
+   "title": "Search smuggling: AI rigs its research to prove its point",
+   "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-12",
+   "day": "Dec 12",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797055761
+  },
+  {
+   "title": "Notes on the TRACE Act",
+   "link": "https://neilmacintyre.com/posts/trace-act/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-12",
+   "day": "Dec 12",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797052614
   },
   {
    "title": "一种微减肥丨一周语文（2650）",
@@ -707,6 +850,19 @@
    "ts": 1797052454
   },
   {
+   "title": "How Diplomats See the World",
+   "link": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-12",
+   "day": "Dec 12",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797037744
+  },
+  {
    "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
    "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
    "author": "Simon Willison",
@@ -718,6 +874,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797033155
+  },
+  {
+   "title": "Cosmopolitan v5.0",
+   "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-12",
+   "day": "Dec 12",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797030641
   },
   {
    "title": "GPT-6.3 Astra",
@@ -902,6 +1071,19 @@
    "ts": 1797005562
   },
   {
+   "title": "Ask HN: Technical books for learning AI?",
+   "link": "https://news.ycombinator.com/item?id=50854831",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-11",
+   "day": "Dec 11",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797004635
+  },
+  {
    "title": "Stop the STOP CSAM Act",
    "link": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
    "author": "Hacker News",
@@ -941,8 +1123,8 @@
    "ts": 1797003801
   },
   {
-   "title": "HashiCorp hasn't updated about the breach since 44 hours",
-   "link": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+   "title": "Radius",
+   "link": "https://earendil.com/posts/radius/",
    "author": "Hacker News",
    "source": "Hacker News 300+",
    "feed": "hnrss-org-newest",
@@ -951,46 +1133,7 @@
    "day": "Dec 11",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1796996643
-  },
-  {
-   "title": "A Statement from Cryptography Researchers",
-   "link": "https://cryptography-letter.ai",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-11",
-   "day": "Dec 11",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796994814
-  },
-  {
-   "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-   "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-11",
-   "day": "Dec 11",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796992085
-  },
-  {
-   "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-   "link": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-11",
-   "day": "Dec 11",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796991408
+   "ts": 1797001048
   },
   {
    "title": "Can Bitcoin Survive the Age of AI?",
@@ -1006,19 +1149,6 @@
    "ts": 1796988615
   },
   {
-   "title": "OpenFace – A permanent archive for open-source AI models",
-   "link": "https://openface.co/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-11",
-   "day": "Dec 11",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796979421
-  },
-  {
    "title": "Unpatched critical vulnerabilities in orjson",
    "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
    "author": "Simon Willison",
@@ -1030,19 +1160,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796977819
-  },
-  {
-   "title": "Compromising Global Passport, Visa and Immigration Systems",
-   "link": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-11",
-   "day": "Dec 11",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796977023
   },
   {
    "title": "Lumo Code",
@@ -1058,17 +1175,17 @@
    "ts": 1796973011
   },
   {
-   "title": "Is your son an open source AI hacker?",
-   "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
+   "title": "Pane",
+   "link": "https://www.producthunt.com/products/pane-3",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
    "lang": "en",
    "date": "2026-12-11",
    "day": "Dec 11",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1796965221
+   "ts": 1796965993
   },
   {
    "title": "Superintendent",
@@ -1082,32 +1199,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796958753
-  },
-  {
-   "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-   "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-11",
-   "day": "Dec 11",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796956794
-  },
-  {
-   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-   "link": "https://twitter.com/echinaceous/status/2130878499208724658",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-11",
-   "day": "Dec 11",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796954315
   },
   {
    "title": "Weaver",
@@ -1188,19 +1279,6 @@
    "ts": 1796943606
   },
   {
-   "title": "Bring back netbooks please",
-   "link": "https://jetgirl.art/bring-back-netbooks-please/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-11",
-   "day": "Dec 11",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796935723
-  },
-  {
    "title": "Brandfetch for ChatGPT",
    "link": "https://www.producthunt.com/products/brandfetch",
    "author": "Product Hunt",
@@ -1212,19 +1290,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796934233
-  },
-  {
-   "title": "Vibe Kids",
-   "link": "https://www.producthunt.com/products/vibe-kids",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-11",
-   "day": "Dec 11",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796934221
   },
   {
    "title": "Exa 3.1",
@@ -2122,32 +2187,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796428486
-  },
-  {
-   "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-   "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-05",
-   "day": "Dec 5",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796427250
-  },
-  {
-   "title": "November sponsors-only newsletter",
-   "link": "https://simonwillison.net/2026/Dec/4/november/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-05",
-   "day": "Dec 5",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796410132
   },
   {
    "title": "I tried Amazon's new open-weight model... can it beat China?",
@@ -4269,19 +4308,6 @@
    "ts": 1793491200
   },
   {
-   "title": "Who’s Afraid of “ByteDance Time”?",
-   "link": "https://www.pekingnology.com/p/whos-afraid-of-bytedance-time",
-   "author": "Zichen Wang",
-   "source": "Zichen Wang · Pekingnology",
-   "feed": "www-pekingnology-com-feed",
-   "lang": "en",
-   "date": "2026-11-01",
-   "day": "Nov 1",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1793473317
-  },
-  {
    "title": "AI 开始让我们忘记什么是软件工程",
    "link": "https://b.smallyu.net/2026/10/31/AI%E5%BC%80%E5%A7%8B%E8%AE%A9%E6%88%91%E4%BB%AC%E5%BF%98%E8%AE%B0%E4%BB%80%E4%B9%88%E6%98%AF%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/",
    "author": "smallyu",
@@ -5216,19 +5242,6 @@
    "ym": "2026-10",
    "ym_label": "October 2026",
    "ts": 1791270000
-  },
-  {
-   "title": "雨のち晴れ",
-   "link": "https://innei.in/notes/220",
-   "author": "Innei",
-   "source": "Innei",
-   "feed": "innei-in-feed",
-   "lang": "zh",
-   "date": "2026-10-06",
-   "day": "Oct 6",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1791226289
   },
   {
    "title": "AI Just Crossed the Terrifying Line - Now What?",
@@ -8206,19 +8219,6 @@
    "ym": "2026-05",
    "ym_label": "May 2026",
    "ts": 1779589800
-  },
-  {
-   "title": "北京四环骑行一日游：69 公里 6 小时",
-   "link": "https://blog.devtang.com/2026/05/24/beijing-fourth-ring-cycling/",
-   "author": "Tang Qiao",
-   "source": "Tang Qiao",
-   "feed": "blog-devtang-com-atom-xml",
-   "lang": "zh",
-   "date": "2026-05-24",
-   "day": "May 24",
-   "ym": "2026-05",
-   "ym_label": "May 2026",
-   "ts": 1779588000
   },
   {
    "title": "The Real Story Behind the Mormon Church",
