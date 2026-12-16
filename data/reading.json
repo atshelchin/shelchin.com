@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 16:32",
+ "updated": "2026-12-17 05:01",
  "languages": [
   {
    "key": "zh",
@@ -203,7 +203,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "blog-devtang-com-atom-xml",
@@ -225,7 +225,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "weiwuhui-com-feed",
@@ -357,7 +357,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "masilotti-com-feed-xml",
@@ -368,7 +368,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "news-tonydinh-com-feed",
@@ -478,7 +478,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "catcoding-me-atom-xml",
@@ -681,6 +681,175 @@
  ],
  "items": [
   {
+   "title": "The End of Anna's Archive",
+   "link": "https://annas-archive.gl/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797447520
+  },
+  {
+   "title": "Allstate has been attacked almost continuously by AI tools",
+   "link": "https://www.allstate.com/serviceupdate",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797438123
+  },
+  {
+   "title": "Gemini Titanium",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797437008
+  },
+  {
+   "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+   "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797436499
+  },
+  {
+   "title": "让AI写代码，有时候还得拦着它",
+   "link": "https://www.skyue.com/26121623.html",
+   "author": "SKYue",
+   "source": "SKYue",
+   "feed": "www-skyue-com-feed",
+   "lang": "zh",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797435300
+  },
+  {
+   "title": "Opensky – Open-source alternative to OpenAI Skydive",
+   "link": "https://github.com/saadkamal/opensky",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797434346
+  },
+  {
+   "title": "Micron and Apple expand partnership with American-made memory",
+   "link": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797431354
+  },
+  {
+   "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+   "link": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797424014
+  },
+  {
+   "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+   "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797418952
+  },
+  {
+   "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+   "link": "https://cloud-lab-lovis.vercel.app",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797416061
+  },
+  {
+   "title": "ByteDance CEO on making enterprise AI a core business",
+   "link": "https://www.pekingnology.com/p/bytedance-ceo-on-making-enterprise",
+   "author": "Zichen Wang",
+   "source": "Zichen Wang · Pekingnology",
+   "feed": "www-pekingnology-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797415225
+  },
+  {
+   "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+   "link": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797412188
+  },
+  {
+   "title": "Clypy Teams",
+   "link": "https://www.producthunt.com/products/clypy",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797402019
+  },
+  {
    "title": "datasette 1.0a49",
    "link": "https://simonwillison.net/2026/Dec/16/datasette/",
    "author": "Simon Willison",
@@ -705,6 +874,58 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797397667
+  },
+  {
+   "title": "I figured out how to handle cell phones in my classroom",
+   "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797396840
+  },
+  {
+   "title": "Opendive",
+   "link": "https://www.producthunt.com/products/opendive-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797396159
+  },
+  {
+   "title": "Nemotron 3.5 Decision",
+   "link": "https://www.producthunt.com/products/nvidia",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797395943
+  },
+  {
+   "title": "AI attack tools are making margin calls on tech debt",
+   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797391599
   },
   {
    "title": "Willow Notetaker",
@@ -772,19 +993,6 @@
    "ts": 1797378847
   },
   {
-   "title": "Crustdata",
-   "link": "https://www.producthunt.com/products/crustdata-2",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797377815
-  },
-  {
    "title": "datasette-agent-sandbox-sprites 0.1a0",
    "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
    "author": "Simon Willison",
@@ -837,6 +1045,19 @@
    "ts": 1797372440
   },
   {
+   "title": "AI was cheap until we couldn't work without it",
+   "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797371854
+  },
+  {
    "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
    "link": "https://www.health100.com/phr_privacy_policy",
    "author": "Hacker News",
@@ -850,7 +1071,7 @@
    "ts": 1797367724
   },
   {
-   "title": "OpenPilot 1.0",
+   "title": "openpilot 1.0",
    "link": "https://blog.comma.ai/openpilot1.0/",
    "author": "Hacker News",
    "source": "Hacker News 300+",
@@ -915,19 +1136,6 @@
    "ts": 1797350320
   },
   {
-   "title": "Ask HN: How do I stop getting dumber",
-   "link": "https://news.ycombinator.com/item?id=50906074",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797348374
-  },
-  {
    "title": "Validere",
    "link": "https://www.producthunt.com/products/validere",
    "author": "Product Hunt",
@@ -952,19 +1160,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797346807
-  },
-  {
-   "title": "Go Contributions in the LLM Era",
-   "link": "https://go.dev/blog/llm-era",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797346427
   },
   {
    "title": "Cra",
@@ -1006,17 +1201,17 @@
    "ts": 1797339274
   },
   {
-   "title": "Principles of Loop Engineering",
-   "link": "https://jonathannen.com/principles-of-loop-engineering/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
+   "title": "Nuv1",
+   "link": "https://www.producthunt.com/products/nuv1",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
    "lang": "en",
    "date": "2026-12-15",
    "day": "Dec 15",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797334541
+   "ts": 1797321217
   },
   {
    "title": "Sakana Code",
@@ -1030,19 +1225,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797317273
-  },
-  {
-   "title": "Stack Overflow for Agents",
-   "link": "https://www.producthunt.com/products/stack-overflow",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797316116
   },
   {
    "title": "Kea by Heard Labs",
@@ -1097,19 +1279,6 @@
    "ts": 1797297940
   },
   {
-   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-   "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797295310
-  },
-  {
    "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
    "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
    "author": "Simon Willison",
@@ -1149,8 +1318,8 @@
    "ts": 1797288118
   },
   {
-   "title": "Rook-1",
-   "link": "https://www.producthunt.com/products/staysecure-2",
+   "title": "HeatmapSEO",
+   "link": "https://www.producthunt.com/products/heatmapseo",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1159,33 +1328,7 @@
    "day": "Dec 15",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797283247
-  },
-  {
-   "title": "Unauthorized access to the information system of France's Ministry of Finance",
-   "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797282753
-  },
-  {
-   "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-   "link": "https://github.com/ds-kimi/keytremor",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797281001
+   "ts": 1797283094
   },
   {
    "title": "Skydive in ChatGPT",
@@ -1201,6 +1344,32 @@
    "ts": 1797280295
   },
   {
+   "title": "Tabbit",
+   "link": "https://www.producthunt.com/products/tabbit-3",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-15",
+   "day": "Dec 15",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797279454
+  },
+  {
+   "title": "GoSearch GoAI Proactive Intelligence",
+   "link": "https://www.producthunt.com/products/gosearch",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-15",
+   "day": "Dec 15",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797278855
+  },
+  {
    "title": "Cloudflare Clef 2",
    "link": "https://www.producthunt.com/products/cloudflare",
    "author": "Product Hunt",
@@ -1214,43 +1383,17 @@
    "ts": 1797278620
   },
   {
-   "title": "Technical Review at Oxide",
-   "link": "https://rfd.shared.oxide.computer/rfd/0801",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
+   "title": "VILOG",
+   "link": "https://www.producthunt.com/products/vilog",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
    "lang": "en",
    "date": "2026-12-15",
    "day": "Dec 15",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797276333
-  },
-  {
-   "title": "I got hacked and now treat local security with more care",
-   "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797275690
-  },
-  {
-   "title": "Skydive",
-   "link": "https://openai.com/index/meet-skydive/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797274964
+   "ts": 1797277974
   },
   {
    "title": "Krisp Voice Isolation API",
@@ -1264,71 +1407,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797273247
-  },
-  {
-   "title": "Permission received from Arm to keep running this site",
-   "link": "https://arm.jonpalmisc.com/?date=20261214",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797272929
-  },
-  {
-   "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-   "link": "https://twitter.com/paulg/status/2132515722815316160",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797272733
-  },
-  {
-   "title": "No home",
-   "link": "https://ethanmarcotte.com/wrote/no-home/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797272113
-  },
-  {
-   "title": "I cut GTA Online loading times by 70% (2021)",
-   "link": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797271233
-  },
-  {
-   "title": "postmote",
-   "link": "https://www.producthunt.com/products/postmote",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797270727
   },
   {
    "title": "Tempo",
@@ -1370,19 +1448,6 @@
    "ts": 1797270263
   },
   {
-   "title": "AgentJam",
-   "link": "https://www.producthunt.com/products/agentjam",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797268422
-  },
-  {
    "title": "viewtower.ai",
    "link": "https://www.producthunt.com/products/viewtower-ai",
    "author": "Product Hunt",
@@ -1420,19 +1485,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797258330
-  },
-  {
-   "title": "RSCode",
-   "link": "https://www.producthunt.com/products/rscode",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-14",
-   "day": "Dec 14",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797250622
   },
   {
    "title": "Zots",
@@ -1513,20 +1565,7 @@
    "ts": 1797200211
   },
   {
-   "title": "Graphide CI",
-   "link": "https://www.producthunt.com/products/graphide-ci",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-14",
-   "day": "Dec 14",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797194226
-  },
-  {
-   "title": "Learn German From The Streets of Munich",
+   "title": "Munich, What Are You Doing Today?",
    "link": "https://www.youtube.com/watch?v=sw1QmNncWz4",
    "author": "Easy German",
    "source": "Easy German",
@@ -1630,7 +1669,7 @@
    "ts": 1797118539
   },
   {
-   "title": "CapTable by Lovie",
+   "title": "Cap Table by Lovie",
    "link": "https://www.producthunt.com/products/captable-by-lovie",
    "author": "Product Hunt",
    "source": "Product Hunt",
@@ -1706,19 +1745,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797079599
-  },
-  {
-   "title": "Freesolo Gym",
-   "link": "https://www.producthunt.com/products/freesolo-gym",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-12",
-   "day": "Dec 12",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797072826
   },
   {
    "title": "一种微减肥丨一周语文（2650）",
@@ -4217,19 +4243,6 @@
    "ts": 1793888160
   },
   {
-   "title": "When papers become currency: a Chinese debate about trust in science",
-   "link": "https://www.pekingnology.com/p/when-papers-become-currency-a-chinese",
-   "author": "Zichen Wang",
-   "source": "Zichen Wang · Pekingnology",
-   "feed": "www-pekingnology-com-feed",
-   "lang": "en",
-   "date": "2026-11-05",
-   "day": "Nov 5",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1793870461
-  },
-  {
    "title": "Everything You Need to Know About the German Drivers License",
    "link": "https://www.youtube.com/watch?v=aiFJ11GY7sE",
    "author": "Easy German",
@@ -4943,19 +4956,6 @@
    "ym": "2026-10",
    "ym_label": "October 2026",
    "ts": 1792339200
-  },
-  {
-   "title": "2026W42：桂博园和良渚遗址公园",
-   "link": "https://www.skyue.com/26101822.html",
-   "author": "SKYue",
-   "source": "SKYue",
-   "feed": "www-skyue-com-feed",
-   "lang": "zh",
-   "date": "2026-10-18",
-   "day": "Oct 18",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1792334580
   },
   {
    "title": "Setting the time on my breadboard clock: Breadboard clock part 5",
