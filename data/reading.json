@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 20:59",
+ "updated": "2026-12-18 06:02",
  "languages": [
   {
    "key": "zh",
@@ -681,6 +681,45 @@
  ],
  "items": [
   {
+   "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+   "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797542061
+  },
+  {
+   "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+   "link": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+   "author": "AI Explained",
+   "source": "AI Explained",
+   "feed": "youtube-ai-explained",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797532747
+  },
+  {
+   "title": "Big New Announcement with Dario Amodei (EXCLUSIVE)",
+   "link": "https://www.youtube.com/watch?v=GZ5yON9Bhpk",
+   "author": "Cleo Abram",
+   "source": "Cleo Abram",
+   "feed": "youtube-cleo-abram",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797527352
+  },
+  {
    "title": "Gemini Live 1 & Gemini Live Duplex 1",
    "link": "https://www.producthunt.com/products/google",
    "author": "Product Hunt",
@@ -744,6 +783,32 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797469475
+  },
+  {
+   "title": "datasette-enrichments-re2 0.2a0",
+   "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797469321
+  },
+  {
+   "title": "re2-pyodide v1.1.20261208",
+   "link": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797468162
   },
   {
    "title": "Datasette Enrichments (Datasette Advent Day 16)",
@@ -1072,7 +1137,7 @@
   },
   {
    "title": "Gemini Decision 2",
-   "link": "https://www.producthunt.com/products/gemini-decision-2",
+   "link": "https://www.producthunt.com/products/gemini-6",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1201,19 +1266,6 @@
    "ts": 1797402873
   },
   {
-   "title": "Clypy Teams",
-   "link": "https://www.producthunt.com/products/clypy",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797402019
-  },
-  {
    "title": "datasette 1.0a49",
    "link": "https://simonwillison.net/2026/Dec/16/datasette/",
    "author": "Simon Willison",
@@ -1225,6 +1277,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797399037
+  },
+  {
+   "title": "Insta360 Toast",
+   "link": "https://www.producthunt.com/products/insta-360",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797397667
   },
   {
    "title": "I figured out how to handle cell phones in my classroom",
@@ -1253,6 +1318,19 @@
    "ts": 1797396159
   },
   {
+   "title": "Nemotron 3.5 Decision",
+   "link": "https://www.producthunt.com/products/nvidia",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797395943
+  },
+  {
    "title": "AI attack tools are making margin calls on tech debt",
    "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
    "author": "Hacker News",
@@ -1277,6 +1355,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797391372
+  },
+  {
+   "title": "Willow Notetaker",
+   "link": "https://www.producthunt.com/products/willow-voice",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797390725
   },
   {
    "title": "聊聊 AI 时代里创作型职业的变革",
@@ -1396,19 +1487,6 @@
    "ts": 1797350320
   },
   {
-   "title": "Validere",
-   "link": "https://www.producthunt.com/products/validere",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797346887
-  },
-  {
    "title": "The Most Terrifying Virus on Earth",
    "link": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
    "author": "Kurzgesagt – In a Nutshell",
@@ -1472,6 +1550,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797343306
+  },
+  {
+   "title": "Geekflare Crawl API",
+   "link": "https://www.producthunt.com/products/geekflare-api",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-15",
+   "day": "Dec 15",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797339274
   },
   {
    "title": "Bug Scouts",
@@ -1589,32 +1680,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797270263
-  },
-  {
-   "title": "viewtower.ai",
-   "link": "https://www.producthunt.com/products/viewtower-ai",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797264816
-  },
-  {
-   "title": "Loosn",
-   "link": "https://www.producthunt.com/products/loosn",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-14",
-   "day": "Dec 14",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797262497
   },
   {
    "title": "Why DeFi Vaults Might Finally Work",
@@ -1981,19 +2046,6 @@
    "ts": 1796943606
   },
   {
-   "title": "How to Stand Out as a Creator in the Age of AI (2027) | 158",
-   "link": "https://nathanbarry.com/how-to-stand-out-as-a-creator-in-the-age-of-ai-2027-158/",
-   "author": "Nathan Barry",
-   "source": "Nathan Barry",
-   "feed": "nathanbarry-com-feed",
-   "lang": "en",
-   "date": "2026-12-11",
-   "day": "Dec 11",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796922000
-  },
-  {
    "title": "Quoting Claude Model 4",
    "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
    "author": "Simon Willison",
@@ -2059,19 +2111,6 @@
    "ts": 1796857134
   },
   {
-   "title": "datasette-llama-server 0.1a0",
-   "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-10",
-   "day": "Dec 10",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796856593
-  },
-  {
    "title": "Anthropic's mathematician is hiding his work from OpenAI...",
    "link": "https://www.youtube.com/watch?v=UiZvk0CbId4",
    "author": "Fireship",
@@ -2109,32 +2148,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796815809
-  },
-  {
-   "title": "datasette 1.0a48",
-   "link": "https://simonwillison.net/2026/Dec/9/datasette/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-09",
-   "day": "Dec 9",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796795568
-  },
-  {
-   "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-   "link": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-09",
-   "day": "Dec 9",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796788889
   },
   {
    "title": "Z.ai founder Tang Jie on China's path to AGI with Large Language Models",
@@ -2512,19 +2525,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796338831
-  },
-  {
-   "title": "How to Start a Podcast that Blows Up in 2027 (Full Masterclass) | 157",
-   "link": "https://nathanbarry.com/how-to-start-a-podcast-that-blows-up-in-2027-full-masterclass-157/",
-   "author": "Nathan Barry",
-   "source": "Nathan Barry",
-   "feed": "nathanbarry-com-feed",
-   "lang": "en",
-   "date": "2026-12-04",
-   "day": "Dec 4",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796317200
   },
   {
    "title": "角落裡的一元",
@@ -3006,19 +3006,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1795738230
-  },
-  {
-   "title": "How to ACTUALLY Launch a Book in 2027 (No Audience Needed) | 156",
-   "link": "https://nathanbarry.com/how-to-actually-launch-a-book-in-2027-no-audience-needed-156/",
-   "author": "Nathan Barry",
-   "source": "Nathan Barry",
-   "feed": "nathanbarry-com-feed",
-   "lang": "en",
-   "date": "2026-11-27",
-   "day": "Nov 27",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795712400
   },
   {
    "title": "The AI Bubble Is Deflating. How Low Can Bitcoin Go?",
@@ -3541,19 +3528,6 @@
    "ts": 1795110033
   },
   {
-   "title": "Forget Online Communities, Do This In 2027 To Make $500K/Year | 155",
-   "link": "https://nathanbarry.com/forget-online-communities-do-this-in-2027-to-make-500k-year-155/",
-   "author": "Nathan Barry",
-   "source": "Nathan Barry",
-   "feed": "nathanbarry-com-feed",
-   "lang": "en",
-   "date": "2026-11-20",
-   "day": "Nov 20",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795107600
-  },
-  {
    "title": "This Crazy Experiment Just Won A Nobel Prize",
    "link": "https://www.youtube.com/watch?v=kRpahwRFWZA",
    "author": "Cleo Abram",
@@ -3905,19 +3879,6 @@
    "ts": 1794504840
   },
   {
-   "title": "If I Wanted to 10x My Revenue in 2027, I’d Do This | 154",
-   "link": "https://nathanbarry.com/if-i-wanted-to-10x-my-revenue-in-2027-id-do-this-154/",
-   "author": "Nathan Barry",
-   "source": "Nathan Barry",
-   "feed": "nathanbarry-com-feed",
-   "lang": "en",
-   "date": "2026-11-13",
-   "day": "Nov 13",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1794502800
-  },
-  {
    "title": "第 5 轮做视频课的练习题",
    "link": "https://b.smallyu.net/2026/11/12/%E7%AC%AC5%E8%BD%AE%E5%81%9A%E8%A7%86%E9%A2%91%E8%AF%BE%E7%9A%84%E7%BB%83%E4%B9%A0%E9%A2%98/",
    "author": "smallyu",
@@ -4215,19 +4176,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1793912450
-  },
-  {
-   "title": "How to Grow and Monetize a Newsletter in 2027 (Full Strategy) | 153",
-   "link": "https://nathanbarry.com/how-to-grow-and-monetize-a-newsletter-in-2027-full-strategy-153/",
-   "author": "Nathan Barry",
-   "source": "Nathan Barry",
-   "feed": "nathanbarry-com-feed",
-   "lang": "en",
-   "date": "2026-11-06",
-   "day": "Nov 6",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1793898000
   },
   {
    "title": "Feedglot支持Agent调用了",
@@ -4581,19 +4529,6 @@
    "ts": 1793292684
   },
   {
-   "title": "The Newsletter Is Dead. Here’s How To Survive AI Agents | 152",
-   "link": "https://nathanbarry.com/the-newsletter-is-dead-heres-how-to-survive-ai-agents-152/",
-   "author": "Nathan Barry",
-   "source": "Nathan Barry",
-   "feed": "nathanbarry-com-feed",
-   "lang": "en",
-   "date": "2026-10-30",
-   "day": "Oct 30",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1793289600
-  },
-  {
    "title": "《工资外收入：不要再单次、廉价地出卖你的时间》书摘",
    "link": "https://www.ixiqin.com/2026/10/29/gongziwaishouru-booknote/",
    "author": "Bai Huancheng",
@@ -4867,19 +4802,6 @@
    "ts": 1792684807
   },
   {
-   "title": "Why Community Beats Followers (And How to Build One) | 151",
-   "link": "https://nathanbarry.com/why-community-beats-followers-and-how-to-build-one-151/",
-   "author": "Nathan Barry",
-   "source": "Nathan Barry",
-   "feed": "nathanbarry-com-feed",
-   "lang": "en",
-   "date": "2026-10-23",
-   "day": "Oct 23",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1792684800
-  },
-  {
    "title": "你不知道的客户端开发：AI 时代下的选型、原生与借力",
    "link": "https://tw93.fun/2026-10-22/desktop.html",
    "author": "Tw93",
@@ -5049,19 +4971,6 @@
    "ts": 1792105203
   },
   {
-   "title": "AI Can’t Copy This: Why Every Creator Needs an Origin Story in 2026 | 150",
-   "link": "https://nathanbarry.com/ai-cant-copy-this-why-every-creator-needs-an-origin-story-in-2026-150/",
-   "author": "Nathan Barry",
-   "source": "Nathan Barry",
-   "feed": "nathanbarry-com-feed",
-   "lang": "en",
-   "date": "2026-10-16",
-   "day": "Oct 16",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1792080000
-  },
-  {
    "title": "The REAL reason China built so much",
    "link": "https://www.youtube.com/watch?v=axRhjqd-rus",
    "author": "Johnny Harris",
@@ -5229,19 +5138,6 @@
    "ym": "2026-10",
    "ym_label": "October 2026",
    "ts": 1791477677
-  },
-  {
-   "title": "The #1 Way to Grow Your Audience in 2026 | 149",
-   "link": "https://nathanbarry.com/the-1-way-to-grow-your-audience-in-2026-149/",
-   "author": "Nathan Barry",
-   "source": "Nathan Barry",
-   "feed": "nathanbarry-com-feed",
-   "lang": "en",
-   "date": "2026-10-09",
-   "day": "Oct 9",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1791475200
   },
   {
    "title": "What I've been working on all year",
@@ -7857,19 +7753,6 @@
    "ts": 1781450325
   },
   {
-   "title": "Claude Fable Blocked - 11 Quiet Details on What’s Next",
-   "link": "https://www.youtube.com/watch?v=Qj71N0tBzRo",
-   "author": "AI Explained",
-   "source": "AI Explained",
-   "feed": "youtube-ai-explained",
-   "lang": "en",
-   "date": "2026-06-14",
-   "day": "Jun 14",
-   "ym": "2026-06",
-   "ym_label": "June 2026",
-   "ts": 1781448747
-  },
-  {
    "title": "验证工程：从 Vibe 硬件编程 Loop 到自迭代验证",
    "link": "http://www.phodal.com/blog/verify-engineering/",
    "author": "Phodal",
@@ -8845,6 +8728,19 @@
    "ts": 1777392000
   },
   {
+   "title": "$9.8M Paid in Profit Sharing: How Kit’s Compensation Model Works",
+   "link": "https://nathanbarry.com/kits-compensation-model/",
+   "author": "Nathan Barry",
+   "source": "Nathan Barry",
+   "feed": "nathanbarry-com-feed",
+   "lang": "en",
+   "date": "2026-04-28",
+   "day": "Apr 28",
+   "ym": "2026-04",
+   "ym_label": "April 2026",
+   "ts": 1777388400
+  },
+  {
    "title": "什么是 “俗”",
    "link": "https://crazy.smallyu.net/2026/04/25/%E4%BB%80%E4%B9%88%E6%98%AF%E4%BF%97/",
    "author": "smallyu",
@@ -9818,19 +9714,6 @@
    "ym": "2026-02",
    "ym_label": "February 2026",
    "ts": 1770336000
-  },
-  {
-   "title": "Why This Olympic Sport Bothers Physicists",
-   "link": "https://www.youtube.com/watch?v=p60I9LNHNxg",
-   "author": "Cleo Abram",
-   "source": "Cleo Abram",
-   "feed": "youtube-cleo-abram",
-   "lang": "en",
-   "date": "2026-02-05",
-   "day": "Feb 5",
-   "ym": "2026-02",
-   "ym_label": "February 2026",
-   "ts": 1770300081
   },
   {
    "title": "远程 web3 工作溢价的原因",
@@ -11042,6 +10925,19 @@
    "ts": 1758672000
   },
   {
+   "title": "Single-Axis Fallacy",
+   "link": "https://nathanbarry.com/single-axis-fallacy/",
+   "author": "Nathan Barry",
+   "source": "Nathan Barry",
+   "feed": "nathanbarry-com-feed",
+   "lang": "en",
+   "date": "2025-09-23",
+   "day": "Sep 23",
+   "ym": "2025-09",
+   "ym_label": "September 2025",
+   "ts": 1758639640
+  },
+  {
    "title": "RISC-V from Scratch: Building a Virtual Machine",
    "link": "http://catcoding.me/p/riscv-vm/",
    "author": "Yukang",
@@ -11950,6 +11846,19 @@
    "ym": "2025-07",
    "ym_label": "July 2025",
    "ts": 1751414400
+  },
+  {
+   "title": "The Audience Shortcut: How the Right People Paying Attention Changes Everything",
+   "link": "https://nathanbarry.com/audience-shortcut/",
+   "author": "Nathan Barry",
+   "source": "Nathan Barry",
+   "feed": "nathanbarry-com-feed",
+   "lang": "en",
+   "date": "2025-07-01",
+   "day": "Jul 1",
+   "ym": "2025-07",
+   "ym_label": "July 2025",
+   "ts": 1751377505
   },
   {
    "title": "Finding Inspiration",
@@ -12992,6 +12901,19 @@
    "ts": 1737326880
   },
   {
+   "title": "2024 Review — The year my dreams came true",
+   "link": "https://nathanbarry.com/2024-review/",
+   "author": "Nathan Barry",
+   "source": "Nathan Barry",
+   "feed": "nathanbarry-com-feed",
+   "lang": "en",
+   "date": "2025-01-15",
+   "day": "Jan 15",
+   "ym": "2025-01",
+   "ym_label": "January 2025",
+   "ts": 1736870459
+  },
+  {
    "title": "if got, want: A Simple Way to Write Better Go Tests",
    "link": "https://mtlynch.io/if-got-want-improve-go-tests/",
    "author": "Michael Lynch",
@@ -13473,6 +13395,19 @@
    "ts": 1707091200
   },
   {
+   "title": "2023 Review — The year I learned to fly",
+   "link": "https://nathanbarry.com/2023-review/",
+   "author": "Nathan Barry",
+   "source": "Nathan Barry",
+   "feed": "nathanbarry-com-feed",
+   "lang": "en",
+   "date": "2024-01-17",
+   "day": "Jan 17",
+   "ym": "2024-01",
+   "ym_label": "January 2024",
+   "ts": 1705423501
+  },
+  {
    "title": "2023 父亲写的散文诗",
    "link": "http://freemind.pluskid.org/misc/2023-summary",
    "author": "Chiyuan Zhang",
@@ -13707,6 +13642,19 @@
    "ts": 1685318400
   },
   {
+   "title": "Creator Flywheels – The Operating System for Your Business",
+   "link": "https://nathanbarry.com/creator-flywheels/",
+   "author": "Nathan Barry",
+   "source": "Nathan Barry",
+   "feed": "nathanbarry-com-feed",
+   "lang": "en",
+   "date": "2023-05-09",
+   "day": "May 9",
+   "ym": "2023-05",
+   "ym_label": "May 2023",
+   "ts": 1683640812
+  },
+  {
    "title": "Apr 2023: I sold Black Magic",
    "link": "https://news.tonydinh.com/p/apr-2023-i-sold-black-magic",
    "author": "Tony Dinh",
@@ -13718,6 +13666,19 @@
    "ym": "2023-05",
    "ym_label": "May 2023",
    "ts": 1683616014
+  },
+  {
+   "title": "How to Host a Mastermind Retreat",
+   "link": "https://nathanbarry.com/how-to-host-a-mastermind-retreat/",
+   "author": "Nathan Barry",
+   "source": "Nathan Barry",
+   "feed": "nathanbarry-com-feed",
+   "lang": "en",
+   "date": "2023-05-02",
+   "day": "May 2",
+   "ym": "2023-05",
+   "ym_label": "May 2023",
+   "ts": 1683036057
   },
   {
    "title": "Making $22K in 7 days: the story",
@@ -13809,6 +13770,19 @@
    "ym": "2023-02",
    "ym_label": "February 2023",
    "ts": 1675987200
+  },
+  {
+   "title": "2022 Review — A year of growth and managing stress",
+   "link": "https://nathanbarry.com/2022-review/",
+   "author": "Nathan Barry",
+   "source": "Nathan Barry",
+   "feed": "nathanbarry-com-feed",
+   "lang": "en",
+   "date": "2023-01-31",
+   "day": "Jan 31",
+   "ym": "2023-01",
+   "ym_label": "January 2023",
+   "ts": 1675126479
   },
   {
    "title": "The Transformer Family Version 2.0",
@@ -14019,6 +13993,19 @@
    "ts": 1650060630
   },
   {
+   "title": "How we grew a local newsletter to 10,000 subscribers",
+   "link": "https://nathanbarry.com/local/",
+   "author": "Nathan Barry",
+   "source": "Nathan Barry",
+   "feed": "nathanbarry-com-feed",
+   "lang": "en",
+   "date": "2022-03-23",
+   "day": "Mar 23",
+   "ym": "2022-03",
+   "ym_label": "March 2022",
+   "ts": 1647971261
+  },
+  {
    "title": "Learning with not Enough Data Part 2: Active Learning",
    "link": "https://lilianweng.github.io/posts/2022-02-20-active-learning/",
    "author": "Lilian Weng",
@@ -14030,6 +14017,19 @@
    "ym": "2022-02",
    "ym_label": "February 2022",
    "ts": 1645315200
+  },
+  {
+   "title": "2021 Review",
+   "link": "https://nathanbarry.com/2021-review/",
+   "author": "Nathan Barry",
+   "source": "Nathan Barry",
+   "feed": "nathanbarry-com-feed",
+   "lang": "en",
+   "date": "2022-02-07",
+   "day": "Feb 7",
+   "ym": "2022-02",
+   "ym_label": "February 2022",
+   "ts": 1644249196
   },
   {
    "title": "My Fourth Year as a Bootstrapped Founder",
