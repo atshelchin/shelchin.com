@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 05:01",
+ "updated": "2026-12-17 13:49",
  "languages": [
   {
    "key": "zh",
@@ -533,7 +533,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-veritasium",
@@ -588,7 +588,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-dwarkesh-patel",
@@ -665,7 +665,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-easy-german",
@@ -681,7 +681,124 @@
  ],
  "items": [
   {
-   "title": "The End of Anna's Archive",
+   "title": "Datasette Enrichments (Datasette Advent Day 16)",
+   "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797465255
+  },
+  {
+   "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+   "link": "https://news.ycombinator.com/item?id=50927980",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797464686
+  },
+  {
+   "title": "I don't want your goddamn Claude output",
+   "link": "https://news.ycombinator.com/item?id=50927814",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797463720
+  },
+  {
+   "title": "This solution defies* expectations",
+   "link": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+   "author": "3Blue1Brown",
+   "source": "3Blue1Brown",
+   "feed": "youtube-3blue1brown",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797461515
+  },
+  {
+   "title": "datasette-enrichments 0.7a0",
+   "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797460660
+  },
+  {
+   "title": "xkcd 3338: Internet Friends",
+   "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797459460
+  },
+  {
+   "title": "Jensen's worst month just got even worse...",
+   "link": "https://www.youtube.com/watch?v=gDui2Yjezmo",
+   "author": "Fireship",
+   "source": "Fireship",
+   "feed": "youtube-fireship",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797455700
+  },
+  {
+   "title": "Own Your Phone",
+   "link": "https://www.ownyourphone.org/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797451105
+  },
+  {
+   "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+   "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797448780
+  },
+  {
+   "title": "The end of Anna's Archive",
    "link": "https://annas-archive.gl/",
    "author": "Hacker News",
    "source": "Hacker News 300+",
@@ -692,6 +809,58 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797447520
+  },
+  {
+   "title": "Internet Friends",
+   "link": "https://xkcd.com/3338/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797447227
+  },
+  {
+   "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+   "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797446747
+  },
+  {
+   "title": "California Brown Pelican",
+   "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797438900
+  },
+  {
+   "title": "AI undermines decades of research on effective problem solving",
+   "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797438197
   },
   {
    "title": "Allstate has been attacked almost continuously by AI tools",
@@ -967,19 +1136,6 @@
    "ts": 1797381417
   },
   {
-   "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-   "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797380819
-  },
-  {
    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
    "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
    "author": "Simon Willison",
@@ -1032,58 +1188,6 @@
    "ts": 1797373625
   },
   {
-   "title": "Gemini Decision 2",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797372440
-  },
-  {
-   "title": "AI was cheap until we couldn't work without it",
-   "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797371854
-  },
-  {
-   "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-   "link": "https://www.health100.com/phr_privacy_policy",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797367724
-  },
-  {
-   "title": "openpilot 1.0",
-   "link": "https://blog.comma.ai/openpilot1.0/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797362076
-  },
-  {
    "title": "Google Lyria 4",
    "link": "https://www.producthunt.com/products/google",
    "author": "Product Hunt",
@@ -1095,32 +1199,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797357736
-  },
-  {
-   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-   "link": "https://news.ycombinator.com/item?id=50908326",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797357729
-  },
-  {
-   "title": "Researcher releases iOS zero-day after no response from Apple",
-   "link": "https://github.com/lostfnm/hotd0g",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797350612
   },
   {
    "title": "Ask HN: How do I stop getting dumber",
@@ -1199,32 +1277,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797339274
-  },
-  {
-   "title": "Nuv1",
-   "link": "https://www.producthunt.com/products/nuv1",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797321217
-  },
-  {
-   "title": "Sakana Code",
-   "link": "https://www.producthunt.com/products/sakana-fugu",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797317273
   },
   {
    "title": "Kea by Heard Labs",
@@ -1318,6 +1370,19 @@
    "ts": 1797288118
   },
   {
+   "title": "Rook-1",
+   "link": "https://www.producthunt.com/products/staysecure-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-15",
+   "day": "Dec 15",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797283247
+  },
+  {
    "title": "HeatmapSEO",
    "link": "https://www.producthunt.com/products/heatmapseo",
    "author": "Product Hunt",
@@ -1344,19 +1409,6 @@
    "ts": 1797280295
   },
   {
-   "title": "Tabbit",
-   "link": "https://www.producthunt.com/products/tabbit-3",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797279454
-  },
-  {
    "title": "GoSearch GoAI Proactive Intelligence",
    "link": "https://www.producthunt.com/products/gosearch",
    "author": "Product Hunt",
@@ -1370,19 +1422,6 @@
    "ts": 1797278855
   },
   {
-   "title": "Cloudflare Clef 2",
-   "link": "https://www.producthunt.com/products/cloudflare",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797278620
-  },
-  {
    "title": "VILOG",
    "link": "https://www.producthunt.com/products/vilog",
    "author": "Product Hunt",
@@ -1394,19 +1433,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797277974
-  },
-  {
-   "title": "Krisp Voice Isolation API",
-   "link": "https://www.producthunt.com/products/krisp",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797273247
   },
   {
    "title": "Tempo",
@@ -1448,6 +1474,19 @@
    "ts": 1797270263
   },
   {
+   "title": "AgentJam",
+   "link": "https://www.producthunt.com/products/agentjam",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-15",
+   "day": "Dec 15",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797268422
+  },
+  {
    "title": "viewtower.ai",
    "link": "https://www.producthunt.com/products/viewtower-ai",
    "author": "Product Hunt",
@@ -1485,6 +1524,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797258330
+  },
+  {
+   "title": "RSCode",
+   "link": "https://www.producthunt.com/products/rscode",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-14",
+   "day": "Dec 14",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797250622
   },
   {
    "title": "Zots",
@@ -1747,6 +1799,19 @@
    "ts": 1797079599
   },
   {
+   "title": "Freesolo Gym",
+   "link": "https://www.producthunt.com/products/freesolo-gym",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-12",
+   "day": "Dec 12",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797072826
+  },
+  {
    "title": "一种微减肥丨一周语文（2650）",
    "link": "https://www.huangjiwei.com/blog/?p=12799",
    "author": "Huang Jiwei",
@@ -1797,6 +1862,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797023765
+  },
+  {
+   "title": "Motionmallow",
+   "link": "https://www.producthunt.com/products/motionmallow",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-12",
+   "day": "Dec 12",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797017584
   },
   {
    "title": "The company that guards your secrets just lost its own...",
@@ -2059,45 +2137,6 @@
    "ts": 1796788889
   },
   {
-   "title": "The Datasette JSON API (Datasette Advent Day 8)",
-   "link": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-09",
-   "day": "Dec 9",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796774308
-  },
-  {
-   "title": "Earshot: speech to text that stays on your device",
-   "link": "https://simonwillison.net/2026/Dec/8/earshot/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-09",
-   "day": "Dec 9",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796769480
-  },
-  {
-   "title": "Quoting Anthropic",
-   "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-09",
-   "day": "Dec 9",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796757445
-  },
-  {
    "title": "Z.ai founder Tang Jie on China's path to AGI with Large Language Models",
    "link": "https://www.pekingnology.com/p/zai-founder-tang-jie-on-chinas-path",
    "author": "Zichen Wang",
@@ -2135,19 +2174,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796734808
-  },
-  {
-   "title": "datasette 0.65.7",
-   "link": "https://simonwillison.net/2026/Dec/8/datasette/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-08",
-   "day": "Dec 8",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796700883
   },
   {
    "title": "自媒体「百日连更挑战」落败",
@@ -3942,19 +3968,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1794352296
-  },
-  {
-   "title": "Did Anthropic just save its $1 trillion IPO?",
-   "link": "https://www.youtube.com/watch?v=1FurWDiK9A4",
-   "author": "Fireship",
-   "source": "Fireship",
-   "feed": "youtube-fireship",
-   "lang": "en",
-   "date": "2026-11-11",
-   "day": "Nov 11",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1794334795
   },
   {
    "title": "能夠持續熱愛生活，就是不遺憾的老後",
@@ -11287,19 +11300,6 @@
    "ym": "2025-08",
    "ym_label": "August 2025",
    "ts": 1756472400
-  },
-  {
-   "title": "Simulating and understanding phase change | Guest video by Vilas Winstein",
-   "link": "https://www.youtube.com/watch?v=itRV2jEtV8Q",
-   "author": "3Blue1Brown",
-   "source": "3Blue1Brown",
-   "feed": "youtube-3blue1brown",
-   "lang": "en",
-   "date": "2025-08-28",
-   "day": "Aug 28",
-   "ym": "2025-08",
-   "ym_label": "August 2025",
-   "ts": 1756389647
   },
   {
    "title": "谈谈 AI 编程工具的进化与 Vibe Coding",
