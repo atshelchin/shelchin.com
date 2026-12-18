@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 20:41",
+ "updated": "2026-12-19 05:57",
  "languages": [
   {
    "key": "zh",
@@ -681,6 +681,136 @@
  ],
  "items": [
   {
+   "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+   "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797629460
+  },
+  {
+   "title": "Anna's Archive Torrent Swarm Triage",
+   "link": "https://project-elyx.github.io/ATor/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797617161
+  },
+  {
+   "title": "Computers have 11 years left to learn how to count...",
+   "link": "https://www.youtube.com/watch?v=I0wufgGa6VI",
+   "author": "Fireship",
+   "source": "Fireship",
+   "feed": "youtube-fireship",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797613609
+  },
+  {
+   "title": "《復仇者聯盟：末日崛起》本身就是一場末日災難",
+   "link": "https://taiwan.chtsai.org/2026/12/19/avengers_doomsday/",
+   "author": "Chih-Hao Tsai",
+   "source": "Chih-Hao Tsai",
+   "feed": "taiwan-chtsai-org-feed",
+   "lang": "zh",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797613121
+  },
+  {
+   "title": "Gemini Helium",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797611592
+  },
+  {
+   "title": "Anthropic's Rattle Language",
+   "link": "https://github.com/anthropics/rattle",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797610501
+  },
+  {
+   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797609879
+  },
+  {
+   "title": "Long Live Anna's Archive",
+   "link": "https://murugappan.com/long-live-annas-archive/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797600812
+  },
+  {
+   "title": "Everything Is Shit Now",
+   "link": "https://enshittification.peng.ly/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797596645
+  },
+  {
+   "title": "IP address retention by ISPs approved in Germany",
+   "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797593432
+  },
+  {
    "title": "Even Bitcoin Believers Are Losing Faith",
    "link": "https://www.youtube.com/watch?v=nJi4D35lAtM",
    "author": "Bankless",
@@ -692,6 +822,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797593422
+  },
+  {
+   "title": "Lies, Damned Lies, and AI Benchmarks",
+   "link": "https://hamel.dev/blog/posts/benchmarks/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797583447
   },
   {
    "title": "Quoting Hang Xu",
@@ -850,6 +993,19 @@
    "ts": 1797567070
   },
   {
+   "title": "My first hardware project in Shenzhen",
+   "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797564392
+  },
+  {
    "title": "FindMeProfit",
    "link": "https://www.producthunt.com/products/findmeprofit",
    "author": "Product Hunt",
@@ -965,6 +1121,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797548421
+  },
+  {
+   "title": "Pangram Bounty Claimed",
+   "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797547568
   },
   {
    "title": "Cubicles",
@@ -1214,19 +1383,6 @@
    "ts": 1797523510
   },
   {
-   "title": "Raycast Agents",
-   "link": "https://www.producthunt.com/products/raycast",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797523316
-  },
-  {
    "title": "Hebbian RUA",
    "link": "https://www.producthunt.com/products/hebbian-rua",
    "author": "Product Hunt",
@@ -1266,32 +1422,6 @@
    "ts": 1797517632
   },
   {
-   "title": "Bill C-22's passage is a generational mistake",
-   "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797517492
-  },
-  {
-   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-   "link": "https://news.ycombinator.com/item?id=50936177",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797517481
-  },
-  {
    "title": "Inflow AI",
    "link": "https://www.producthunt.com/products/meridian-16",
    "author": "Product Hunt",
@@ -1318,19 +1448,6 @@
    "ts": 1797511047
   },
   {
-   "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
-   "link": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797509521
-  },
-  {
    "title": "Open Racer Sim",
    "link": "https://www.producthunt.com/products/open-racer-sim",
    "author": "Product Hunt",
@@ -1342,19 +1459,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797505102
-  },
-  {
-   "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-   "link": "https://news.ycombinator.com/item?id=50933107",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797499092
   },
   {
    "title": "Murshid Browser",
@@ -1383,58 +1487,6 @@
    "ts": 1797493027
   },
   {
-   "title": "Gmail \"Send as\" for third-party accounts is staying",
-   "link": "https://support.google.com/mail/answer/17101213?hl=en",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797489756
-  },
-  {
-   "title": "Reflections on xkcd's “Internet Friends”",
-   "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797486927
-  },
-  {
-   "title": "Unshredding the Epstein Files",
-   "link": "https://thijs.net/posts/epstein-files-unshredded",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797482647
-  },
-  {
-   "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-   "link": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797481249
-  },
-  {
    "title": "datasette-enrichments-re2 0.2a0",
    "link": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
    "author": "Simon Willison",
@@ -1459,32 +1511,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797468162
-  },
-  {
-   "title": "Google Search now forcing login after 30 results",
-   "link": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797466660
-  },
-  {
-   "title": "Linux privilege escalation on every kernel from v4.20",
-   "link": "https://seclists.org/oss-sec/2026/q4/1214",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797465872
   },
   {
    "title": "Datasette Enrichments (Datasette Advent Day 16)",
@@ -1550,6 +1576,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797458573
+  },
+  {
+   "title": "Infinomni",
+   "link": "https://www.producthunt.com/products/infinomni",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797458217
   },
   {
    "title": "Jensen's worst month just got even worse...",
@@ -2122,19 +2161,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796945353
-  },
-  {
-   "title": "sqlite-utils 4.3",
-   "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-11",
-   "day": "Dec 11",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796944638
   },
   {
    "title": "The Soviet UNIX Connected a Dying Country",
@@ -3892,19 +3918,6 @@
    "ts": 1794524439
   },
   {
-   "title": "Jensen Huang just pulled out of Nvidia...",
-   "link": "https://www.youtube.com/watch?v=SOwUWPtXQ9I",
-   "author": "Fireship",
-   "source": "Fireship",
-   "feed": "youtube-fireship",
-   "lang": "en",
-   "date": "2026-11-13",
-   "day": "Nov 13",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1794518230
-  },
-  {
    "title": "《OpenClaw时代的OPC：一人公司从0到1方法论》书评",
    "link": "https://yanlinlin.cn/2026/11/13/openclaw-era-opc-review/",
    "author": "Yan Linlin",
@@ -4644,19 +4657,6 @@
    "ym": "2026-10",
    "ym_label": "October 2026",
    "ts": 1793113201
-  },
-  {
-   "title": "愛與幽默：台南最美的風景，都在公車上",
-   "link": "https://taiwan.chtsai.org/2026/10/27/ai_yu_youmo/",
-   "author": "Chih-Hao Tsai",
-   "source": "Chih-Hao Tsai",
-   "feed": "taiwan-chtsai-org-feed",
-   "lang": "zh",
-   "date": "2026-10-27",
-   "day": "Oct 27",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1793094895
   },
   {
    "title": "不要卖二手手机",
