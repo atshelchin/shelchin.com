@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 06:02",
+ "updated": "2026-12-18 13:18",
  "languages": [
   {
    "key": "zh",
@@ -681,6 +681,58 @@
  ],
  "items": [
   {
+   "title": "Quoting Gilad Edelman",
+   "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797553647
+  },
+  {
+   "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+   "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+   "author": "Ruan Yifeng",
+   "source": "Ruan Yifeng's Weblog",
+   "feed": "www-ruanyifeng-com-blog-atom-xml",
+   "lang": "zh",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797552738
+  },
+  {
+   "title": "The Missing Piece Between SRAM and HBM",
+   "link": "https://www.youtube.com/watch?v=pxkCeRGgvqM",
+   "author": "Asianometry",
+   "source": "Asianometry",
+   "feed": "youtube-asianometry",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797548421
+  },
+  {
+   "title": "UK mountains in the Grand Canyon",
+   "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797546739
+  },
+  {
    "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
    "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
    "author": "Simon Willison",
@@ -1279,19 +1331,6 @@
    "ts": 1797399037
   },
   {
-   "title": "Insta360 Toast",
-   "link": "https://www.producthunt.com/products/insta-360",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797397667
-  },
-  {
    "title": "I figured out how to handle cell phones in my classroom",
    "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
    "author": "Hacker News",
@@ -1355,19 +1394,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797391372
-  },
-  {
-   "title": "Willow Notetaker",
-   "link": "https://www.producthunt.com/products/willow-voice",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797390725
   },
   {
    "title": "聊聊 AI 时代里创作型职业的变革",
@@ -1500,19 +1526,6 @@
    "ts": 1797346807
   },
   {
-   "title": "Cra",
-   "link": "https://www.producthunt.com/products/cra",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797346378
-  },
-  {
    "title": "Ateve",
    "link": "https://www.producthunt.com/products/ateve",
    "author": "Product Hunt",
@@ -1550,19 +1563,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797343306
-  },
-  {
-   "title": "Geekflare Crawl API",
-   "link": "https://www.producthunt.com/products/geekflare-api",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797339274
   },
   {
    "title": "Bug Scouts",
@@ -1682,6 +1682,32 @@
    "ts": 1797270263
   },
   {
+   "title": "viewtower.ai",
+   "link": "https://www.producthunt.com/products/viewtower-ai",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-15",
+   "day": "Dec 15",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797264816
+  },
+  {
+   "title": "Loosn",
+   "link": "https://www.producthunt.com/products/loosn",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-14",
+   "day": "Dec 14",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797262497
+  },
+  {
    "title": "Why DeFi Vaults Might Finally Work",
    "link": "https://www.youtube.com/watch?v=nCB_ANxynBo",
    "author": "Bankless",
@@ -1693,6 +1719,32 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797258330
+  },
+  {
+   "title": "Zots",
+   "link": "https://www.producthunt.com/products/zots",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-14",
+   "day": "Dec 14",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797236637
+  },
+  {
+   "title": "Infino for OpenSearch",
+   "link": "https://www.producthunt.com/products/infino-ai",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-14",
+   "day": "Dec 14",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797229840
   },
   {
    "title": "Patreon 六年回顾",
@@ -2083,32 +2135,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796866020
-  },
-  {
-   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-   "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-10",
-   "day": "Dec 10",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796860587
-  },
-  {
-   "title": "datasette-llama-server-mac 1.1.1a0",
-   "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-10",
-   "day": "Dec 10",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796857134
   },
   {
    "title": "Anthropic's mathematician is hiding his work from OpenAI...",
@@ -2993,19 +3019,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1795769460
-  },
-  {
-   "title": "科技爱好者周刊（第 421 期）：AI 的疯狂造富",
-   "link": "http://www.ruanyifeng.com/blog/2026/11/weekly-issue-421.html",
-   "author": "Ruan Yifeng",
-   "source": "Ruan Yifeng's Weblog",
-   "feed": "www-ruanyifeng-com-blog-atom-xml",
-   "lang": "zh",
-   "date": "2026-11-27",
-   "day": "Nov 27",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795738230
   },
   {
    "title": "The AI Bubble Is Deflating. How Low Can Bitcoin Go?",
@@ -4956,19 +4969,6 @@
    "ym": "2026-10",
    "ym_label": "October 2026",
    "ts": 1792155604
-  },
-  {
-   "title": "IGBTs Took Silicon Power to the Next Level",
-   "link": "https://www.youtube.com/watch?v=pGQWq_q1gnM",
-   "author": "Asianometry",
-   "source": "Asianometry",
-   "feed": "youtube-asianometry",
-   "lang": "en",
-   "date": "2026-10-16",
-   "day": "Oct 16",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1792105203
   },
   {
    "title": "The REAL reason China built so much",
