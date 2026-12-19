@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 13:08",
+ "updated": "2026-12-19 20:00",
  "languages": [
   {
    "key": "zh",
@@ -203,7 +203,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "blog-devtang-com-atom-xml",
@@ -225,7 +225,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "weiwuhui-com-feed",
@@ -357,7 +357,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "masilotti-com-feed-xml",
@@ -368,7 +368,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "news-tonydinh-com-feed",
@@ -478,7 +478,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "catcoding-me-atom-xml",
@@ -511,7 +511,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 20,
-   "ok": false
+   "ok": true
   },
   {
    "id": "www-producthunt-com-feed",
@@ -681,6 +681,45 @@
  ],
  "items": [
   {
+   "title": "《沙丘：第三部》：反英雄的最後救贖",
+   "link": "https://taiwan.chtsai.org/2026/12/19/dune_3/",
+   "author": "Chih-Hao Tsai",
+   "source": "Chih-Hao Tsai",
+   "feed": "taiwan-chtsai-org-feed",
+   "lang": "zh",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797678001
+  },
+  {
+   "title": "都会犯的错丨一周语文（2651）",
+   "link": "https://www.huangjiwei.com/blog/?p=12808",
+   "author": "Huang Jiwei",
+   "source": "Huang Jiwei",
+   "feed": "www-huangjiwei-com-blog",
+   "lang": "zh",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797657260
+  },
+  {
+   "title": "Expanding our safeguards on AI research",
+   "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797644719
+  },
+  {
    "title": "职场上的霸凌式提问",
    "link": "https://blog.est.im/2026/stderr-39",
    "author": "Est",
@@ -692,6 +731,45 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797642840
+  },
+  {
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797635844
+  },
+  {
+   "title": "Immich v4.0",
+   "link": "https://immich.app/blog/v4.0.0-release",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797630706
+  },
+  {
+   "title": "GTA VI Now Playable at 30 FPS on Linux",
+   "link": "https://portwatch-vi.xyz/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797630437
   },
   {
    "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
@@ -707,6 +785,45 @@
    "ts": 1797629460
   },
   {
+   "title": "Muse Glimmer 1.5",
+   "link": "https://dev.meta.ai/models/muse-glimmer",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797629094
+  },
+  {
+   "title": "New versions of CockroachDB are going to be closed source",
+   "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797627026
+  },
+  {
+   "title": "Bongo Cat",
+   "link": "https://bongo.cat/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797624409
+  },
+  {
    "title": "datasette-import-from-url 0.1a1",
    "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
    "author": "Simon Willison",
@@ -718,6 +835,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797623911
+  },
+  {
+   "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+   "link": "https://github.com/V3sr/chonk.cpp",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797623838
   },
   {
    "title": "datasette-open-data-search 0.1a0",
@@ -733,6 +863,19 @@
    "ts": 1797623686
   },
   {
+   "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+   "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797618059
+  },
+  {
    "title": "Anna's Archive Torrent Swarm Triage",
    "link": "https://project-elyx.github.io/ATor/",
    "author": "Hacker News",
@@ -744,6 +887,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797617161
+  },
+  {
+   "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+   "link": "https://github.com/emberian/swarmholler",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797617076
   },
   {
    "title": "ijson-pyodide 3.6.0.post1",
@@ -837,6 +993,45 @@
    "ts": 1797608017
   },
   {
+   "title": "HeyGen Identity Vault",
+   "link": "https://www.producthunt.com/products/heygen",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797605582
+  },
+  {
+   "title": "The Future of Libjpeg-Turbo",
+   "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797603512
+  },
+  {
+   "title": "Contabo got pwned. How bad is it? They'd like to know too",
+   "link": "https://chalmovsky.com/posts/contabo",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797603045
+  },
+  {
    "title": "Long Live Anna's Archive",
    "link": "https://murugappan.com/long-live-annas-archive/",
    "author": "Hacker News",
@@ -848,6 +1043,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797600812
+  },
+  {
+   "title": "Ask HN: Should HN have its own /meet page?",
+   "link": "https://news.ycombinator.com/item?id=50950472",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797596718
   },
   {
    "title": "Everything Is Shit Now",
@@ -887,19 +1095,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797593422
-  },
-  {
-   "title": "Lies, Damned Lies, and AI Benchmarks",
-   "link": "https://hamel.dev/blog/posts/benchmarks/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797583447
   },
   {
    "title": "Quoting Hang Xu",
@@ -954,32 +1149,6 @@
    "ts": 1797577813
   },
   {
-   "title": "TinySearch",
-   "link": "https://www.producthunt.com/products/tinysearch",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797572674
-  },
-  {
-   "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-   "link": "https://github.com/jonathanmuller/NoModem",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797572448
-  },
-  {
    "title": "Spitball",
    "link": "https://www.producthunt.com/products/spitball",
    "author": "Product Hunt",
@@ -991,32 +1160,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797570455
-  },
-  {
-   "title": "The Hacker News community in your city",
-   "link": "https://meet.hn",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797569730
-  },
-  {
-   "title": "Gamabl",
-   "link": "https://www.producthunt.com/products/gamabl",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797569625
   },
   {
    "title": "Vaultite",
@@ -1056,19 +1199,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797567070
-  },
-  {
-   "title": "My first hardware project in Shenzhen",
-   "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797564392
   },
   {
    "title": "FindMeProfit",
@@ -1162,19 +1292,6 @@
    "ts": 1797552738
   },
   {
-   "title": "Neural Canvas",
-   "link": "https://www.producthunt.com/products/neural-canvas-3",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797550869
-  },
-  {
    "title": "The Missing Piece Between SRAM and HBM",
    "link": "https://www.youtube.com/watch?v=pxkCeRGgvqM",
    "author": "Asianometry",
@@ -1186,32 +1303,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797548421
-  },
-  {
-   "title": "Pangram Bounty Claimed",
-   "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797547568
-  },
-  {
-   "title": "Cubicles",
-   "link": "https://www.producthunt.com/products/cubicles-lol",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797546920
   },
   {
    "title": "UK mountains in the Grand Canyon",
@@ -1240,45 +1331,6 @@
    "ts": 1797542061
   },
   {
-   "title": "Yakatale",
-   "link": "https://www.producthunt.com/products/yakatale",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797540972
-  },
-  {
-   "title": "Keycloak authentication bypass/account takeover vulnerability",
-   "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797540295
-  },
-  {
-   "title": "Magnolia, a free post-quantum CA operated in Europe",
-   "link": "https://blog.magnolia-ca.eu/hello/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797539457
-  },
-  {
    "title": "Aura",
    "link": "https://www.producthunt.com/products/aura-50",
    "author": "Product Hunt",
@@ -1290,6 +1342,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797537545
+  },
+  {
+   "title": "Perplexity for Engineering",
+   "link": "https://www.producthunt.com/products/perplexity-ai",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797536956
   },
   {
    "title": "stepinside",
@@ -1331,19 +1396,6 @@
    "ts": 1797532747
   },
   {
-   "title": "Mistral 5 Nano and Flash",
-   "link": "https://mistral.ai/news/mistral-5/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797532437
-  },
-  {
    "title": "NanoCorp",
    "link": "https://www.producthunt.com/products/nanocorp",
    "author": "Product Hunt",
@@ -1357,8 +1409,8 @@
    "ts": 1797532286
   },
   {
-   "title": "Termexo Server",
-   "link": "https://www.producthunt.com/products/termexo",
+   "title": "Muse Realtime Voice",
+   "link": "https://www.producthunt.com/products/meta-ai",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1367,20 +1419,7 @@
    "day": "Dec 18",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797529693
-  },
-  {
-   "title": "1Password autofill leaked name, email and partial card numbers",
-   "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797529422
+   "ts": 1797530941
   },
   {
    "title": "Big New Announcement with Dario Amodei (EXCLUSIVE)",
@@ -1396,21 +1435,8 @@
    "ts": 1797527352
   },
   {
-   "title": "Claude Conjectures",
-   "link": "https://www.anthropic.com/conjectures",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797527134
-  },
-  {
-   "title": "Sprocket",
-   "link": "https://www.producthunt.com/products/sprocket-2",
+   "title": "Wring 2.0",
+   "link": "https://www.producthunt.com/products/wring",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1419,33 +1445,7 @@
    "day": "Dec 18",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797526661
-  },
-  {
-   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-   "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797525943
-  },
-  {
-   "title": "Mistral 5 Flash and Nano",
-   "link": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797523510
+   "ts": 1797526357
   },
   {
    "title": "Hebbian RUA",
@@ -1459,19 +1459,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797520621
-  },
-  {
-   "title": "Goodbye Electron: Native desktop and web on Rune",
-   "link": "https://opencode.ai/changelog/v2.6.0",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797519666
   },
   {
    "title": "ulpaso",
@@ -1500,8 +1487,8 @@
    "ts": 1797515293
   },
   {
-   "title": "Bombastra",
-   "link": "https://www.producthunt.com/products/bombastra",
+   "title": "ElevenLabs Voice Changer v2",
+   "link": "https://www.producthunt.com/products/elevenlabs",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1510,20 +1497,7 @@
    "day": "Dec 17",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797511047
-  },
-  {
-   "title": "Open Racer Sim",
-   "link": "https://www.producthunt.com/products/open-racer-sim",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797505102
+   "ts": 1797508231
   },
   {
    "title": "Murshid Browser",
@@ -1630,19 +1604,6 @@
    "ts": 1797459460
   },
   {
-   "title": "Habit Spatial",
-   "link": "https://www.producthunt.com/products/rtrvr-ai",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797458573
-  },
-  {
    "title": "Infinomni",
    "link": "https://www.producthunt.com/products/infinomni",
    "author": "Product Hunt",
@@ -1695,6 +1656,58 @@
    "ts": 1797435300
   },
   {
+   "title": "Tandem for Mac",
+   "link": "https://www.producthunt.com/products/tandem-for-mac",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797431310
+  },
+  {
+   "title": "Agentrail",
+   "link": "https://www.producthunt.com/products/agentrail-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797430036
+  },
+  {
+   "title": "Proto-Mind",
+   "link": "https://www.producthunt.com/products/proto-mind",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797429553
+  },
+  {
+   "title": "FeatureTape",
+   "link": "https://www.producthunt.com/products/featuretape",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797423874
+  },
+  {
    "title": "ByteDance CEO on making enterprise AI a core business",
    "link": "https://www.pekingnology.com/p/bytedance-ceo-on-making-enterprise",
    "author": "Zichen Wang",
@@ -1719,6 +1732,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797399037
+  },
+  {
+   "title": "B8Grid",
+   "link": "https://www.producthunt.com/products/b8grid",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797397029
   },
   {
    "title": "聊聊 AI 时代里创作型职业的变革",
@@ -4165,19 +4191,6 @@
    "ts": 1794149160
   },
   {
-   "title": "一張 TPASS 說走就走！新化半日遊，高雄往返時間全紀錄",
-   "link": "https://taiwan.chtsai.org/2026/11/08/xinhua_banri_you/",
-   "author": "Chih-Hao Tsai",
-   "source": "Chih-Hao Tsai",
-   "feed": "taiwan-chtsai-org-feed",
-   "lang": "zh",
-   "date": "2026-11-08",
-   "day": "Nov 8",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1794148293
-  },
-  {
    "title": "Migrating from React Native to UIKit in 87 Hours: Hollow Out the Data Layer, Then Invert the Host",
    "link": "https://innei.in/posts/tech/react-native-to-uikit-migration",
    "author": "Innei",
@@ -5099,19 +5112,6 @@
    "ym": "2026-10",
    "ym_label": "October 2026",
    "ts": 1791702000
-  },
-  {
-   "title": "我个人非常非常想看丨一周语文（2641）",
-   "link": "https://www.huangjiwei.com/blog/?p=12752",
-   "author": "Huang Jiwei",
-   "source": "Huang Jiwei",
-   "feed": "www-huangjiwei-com-blog",
-   "lang": "zh",
-   "date": "2026-10-10",
-   "day": "Oct 10",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1791609256
   },
   {
    "title": "我的 AI Native iOS 开发验证工作流",
