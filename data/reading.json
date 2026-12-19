@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 05:57",
+ "updated": "2026-12-19 13:08",
  "languages": [
   {
    "key": "zh",
@@ -203,7 +203,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "blog-devtang-com-atom-xml",
@@ -225,7 +225,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "weiwuhui-com-feed",
@@ -357,7 +357,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "masilotti-com-feed-xml",
@@ -368,7 +368,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "news-tonydinh-com-feed",
@@ -478,7 +478,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "catcoding-me-atom-xml",
@@ -511,7 +511,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 20,
-   "ok": true
+   "ok": false
   },
   {
    "id": "www-producthunt-com-feed",
@@ -681,6 +681,19 @@
  ],
  "items": [
   {
+   "title": "职场上的霸凌式提问",
+   "link": "https://blog.est.im/2026/stderr-39",
+   "author": "Est",
+   "source": "Est's Blog",
+   "feed": "feeds-feedburner-com-initiative",
+   "lang": "zh",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797642840
+  },
+  {
    "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
    "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
    "author": "Simon Willison",
@@ -694,6 +707,32 @@
    "ts": 1797629460
   },
   {
+   "title": "datasette-import-from-url 0.1a1",
+   "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797623911
+  },
+  {
+   "title": "datasette-open-data-search 0.1a0",
+   "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797623686
+  },
+  {
    "title": "Anna's Archive Torrent Swarm Triage",
    "link": "https://project-elyx.github.io/ATor/",
    "author": "Hacker News",
@@ -705,6 +744,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797617161
+  },
+  {
+   "title": "ijson-pyodide 3.6.0.post1",
+   "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797615039
   },
   {
    "title": "Computers have 11 years left to learn how to count...",
@@ -770,6 +822,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797609879
+  },
+  {
+   "title": "datasette-unsafe-root-for-all 0.1a0",
+   "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797608017
   },
   {
    "title": "Long Live Anna's Archive",
@@ -2059,32 +2124,6 @@
    "ts": 1797033155
   },
   {
-   "title": "GPT-6.3 Astra",
-   "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-12",
-   "day": "Dec 12",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797028241
-  },
-  {
-   "title": "datasette-graphql 3.2a0",
-   "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-12",
-   "day": "Dec 12",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797023765
-  },
-  {
    "title": "The company that guards your secrets just lost its own...",
    "link": "https://www.youtube.com/watch?v=JQ9DVTD6fGw",
    "author": "Fireship",
@@ -2124,19 +2163,6 @@
    "ts": 1796988615
   },
   {
-   "title": "Unpatched critical vulnerabilities in orjson",
-   "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-11",
-   "day": "Dec 11",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796977819
-  },
-  {
    "title": "科技爱好者周刊（第 423 期）：密码学发生了什么事",
    "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html",
    "author": "Ruan Yifeng",
@@ -2148,19 +2174,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796946900
-  },
-  {
-   "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-   "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-11",
-   "day": "Dec 11",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796945353
   },
   {
    "title": "The Soviet UNIX Connected a Dying Country",
@@ -5372,19 +5385,6 @@
    "ym": "2026-10",
    "ym_label": "October 2026",
    "ts": 1790866200
-  },
-  {
-   "title": "preconnect 走 http3",
-   "link": "https://blog.est.im/2026/stdout-38",
-   "author": "Est",
-   "source": "Est's Blog",
-   "feed": "feeds-feedburner-com-initiative",
-   "lang": "zh",
-   "date": "2026-10-01",
-   "day": "Oct 1",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1790857980
   },
   {
    "title": "I Made a Pen Plotter to Draw Maps of the Moon",
