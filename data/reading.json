@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 01:01",
+ "updated": "2026-12-20 05:16",
  "languages": [
   {
    "key": "zh",
@@ -225,7 +225,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "weiwuhui-com-feed",
@@ -357,7 +357,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "masilotti-com-feed-xml",
@@ -681,6 +681,19 @@
  ],
  "items": [
   {
+   "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+   "link": "https://news.ycombinator.com/item?id=50968353",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-20",
+   "day": "Dec 20",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797704970
+  },
+  {
    "title": "Jin Liqun Weighs Shanghai’s Next Opening in Finance and AI",
    "link": "https://www.pekingnology.com/p/jin-liqun-weighs-shanghais-next-opening",
    "author": "Zichen Wang",
@@ -707,6 +720,19 @@
    "ts": 1797697049
   },
   {
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "link": "https://github.com/the-shop/mitnc",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-20",
+   "day": "Dec 20",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797696891
+  },
+  {
    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
    "link": "https://twitter.com/mark_k/status/2134189805395120497",
    "author": "Hacker News",
@@ -718,6 +744,32 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797689184
+  },
+  {
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797687562
+  },
+  {
+   "title": "The wastefulness of tech",
+   "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797687002
   },
   {
    "title": "This Town is Being Buried Alive",
@@ -1006,19 +1058,6 @@
    "ts": 1797617161
   },
   {
-   "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
-   "link": "https://github.com/emberian/swarmholler",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-19",
-   "day": "Dec 19",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797617076
-  },
-  {
    "title": "ijson-pyodide 3.6.0.post1",
    "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
    "author": "Simon Willison",
@@ -1056,45 +1095,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797613121
-  },
-  {
-   "title": "Gemini Helium",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-19",
-   "day": "Dec 19",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797611592
-  },
-  {
-   "title": "Anthropic's Rattle Language",
-   "link": "https://github.com/anthropics/rattle",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-19",
-   "day": "Dec 19",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797610501
-  },
-  {
-   "title": "GPT‑Live‑1.2 with full-duplex video",
-   "link": "https://openai.com/index/introducing-gpt-live-1-2/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-19",
-   "day": "Dec 19",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797609879
   },
   {
    "title": "datasette-unsafe-root-for-all 0.1a0",
@@ -1149,19 +1149,6 @@
    "ts": 1797581031
   },
   {
-   "title": "Purrsuit",
-   "link": "https://www.producthunt.com/products/purrsuit-2",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797579758
-  },
-  {
    "title": "登味反鸡汤「让自己快乐」",
    "link": "https://blog.est.im/2026/stderr-38",
    "author": "Est",
@@ -1199,19 +1186,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797572674
-  },
-  {
-   "title": "Gamabl",
-   "link": "https://www.producthunt.com/products/gamabl",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797569625
   },
   {
    "title": "Vaultite",
@@ -1355,6 +1329,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797548421
+  },
+  {
+   "title": "Cubicles",
+   "link": "https://www.producthunt.com/products/cubicles-lol",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797546920
   },
   {
    "title": "UK mountains in the Grand Canyon",
@@ -1552,32 +1539,6 @@
    "ts": 1797508231
   },
   {
-   "title": "Open Racer Sim",
-   "link": "https://www.producthunt.com/products/open-racer-sim",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797505102
-  },
-  {
-   "title": "Murshid Browser",
-   "link": "https://www.producthunt.com/products/murshid-browser",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797497224
-  },
-  {
    "title": "OpenQodex",
    "link": "https://www.producthunt.com/products/openqodex",
    "author": "Product Hunt",
@@ -1734,19 +1695,6 @@
    "ts": 1797435300
   },
   {
-   "title": "Tandem for Mac",
-   "link": "https://www.producthunt.com/products/tandem-for-mac",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797431310
-  },
-  {
    "title": "Agentrail",
    "link": "https://www.producthunt.com/products/agentrail-2",
    "author": "Product Hunt",
@@ -1758,6 +1706,45 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797430036
+  },
+  {
+   "title": "Proto-Mind",
+   "link": "https://www.producthunt.com/products/proto-mind",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797429553
+  },
+  {
+   "title": "Gesit",
+   "link": "https://www.producthunt.com/products/gesit",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797427026
+  },
+  {
+   "title": "FeatureTape",
+   "link": "https://www.producthunt.com/products/featuretape",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797423874
   },
   {
    "title": "ByteDance CEO on making enterprise AI a core business",
@@ -1784,6 +1771,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797399037
+  },
+  {
+   "title": "B8Grid",
+   "link": "https://www.producthunt.com/products/b8grid",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797397029
   },
   {
    "title": "聊聊 AI 时代里创作型职业的变革",
@@ -6505,7 +6505,7 @@
    "ts": 1787011200
   },
   {
-   "title": "This is what a total solar eclipse looks like from space",
+   "title": "Why do shadows look so weird during a total solar eclipse?",
    "link": "https://www.youtube.com/watch?v=J1WoNuemKOg",
    "author": "Veritasium",
    "source": "Veritasium",
