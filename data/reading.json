@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 20:00",
+ "updated": "2026-12-20 01:01",
  "languages": [
   {
    "key": "zh",
@@ -681,6 +681,58 @@
  ],
  "items": [
   {
+   "title": "Jin Liqun Weighs Shanghai’s Next Opening in Finance and AI",
+   "link": "https://www.pekingnology.com/p/jin-liqun-weighs-shanghais-next-opening",
+   "author": "Zichen Wang",
+   "source": "Zichen Wang · Pekingnology",
+   "feed": "www-pekingnology-com-feed",
+   "lang": "en",
+   "date": "2026-12-20",
+   "day": "Dec 20",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797697396
+  },
+  {
+   "title": "Mark your calendar: The 13th China and Globalization Forum",
+   "link": "https://www.pekingnology.com/p/mark-your-calendar-the-13th-china",
+   "author": "Zichen Wang",
+   "source": "Zichen Wang · Pekingnology",
+   "feed": "www-pekingnology-com-feed",
+   "lang": "en",
+   "date": "2026-12-20",
+   "day": "Dec 20",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797697049
+  },
+  {
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "link": "https://twitter.com/mark_k/status/2134189805395120497",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797689184
+  },
+  {
+   "title": "This Town is Being Buried Alive",
+   "link": "https://www.youtube.com/watch?v=TH9gLyvOmlA",
+   "author": "Johnny Harris",
+   "source": "Johnny Harris",
+   "feed": "youtube-johnny-harris",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797685315
+  },
+  {
    "title": "《沙丘：第三部》：反英雄的最後救贖",
    "link": "https://taiwan.chtsai.org/2026/12/19/dune_3/",
    "author": "Chih-Hao Tsai",
@@ -692,6 +744,32 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797678001
+  },
+  {
+   "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+   "link": "https://news.ycombinator.com/item?id=50962809",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797667499
+  },
+  {
+   "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+   "link": "https://opendingo.com/research/2026-11-popular-websites",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797657430
   },
   {
    "title": "都会犯的错丨一周语文（2651）",
@@ -707,6 +785,19 @@
    "ts": 1797657260
   },
   {
+   "title": "Ask HN: How can one help improve open models?",
+   "link": "https://news.ycombinator.com/item?id=50960937",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797649638
+  },
+  {
    "title": "Expanding our safeguards on AI research",
    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
    "author": "Hacker News",
@@ -718,6 +809,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797644719
+  },
+  {
+   "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+   "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797643904
   },
   {
    "title": "职场上的霸凌式提问",
@@ -796,6 +900,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797629094
+  },
+  {
+   "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+   "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797627416
   },
   {
    "title": "New versions of CockroachDB are going to be closed source",
@@ -1006,84 +1123,6 @@
    "ts": 1797605582
   },
   {
-   "title": "The Future of Libjpeg-Turbo",
-   "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797603512
-  },
-  {
-   "title": "Contabo got pwned. How bad is it? They'd like to know too",
-   "link": "https://chalmovsky.com/posts/contabo",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797603045
-  },
-  {
-   "title": "Long Live Anna's Archive",
-   "link": "https://murugappan.com/long-live-annas-archive/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797600812
-  },
-  {
-   "title": "Ask HN: Should HN have its own /meet page?",
-   "link": "https://news.ycombinator.com/item?id=50950472",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797596718
-  },
-  {
-   "title": "Everything Is Shit Now",
-   "link": "https://enshittification.peng.ly/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797596645
-  },
-  {
-   "title": "IP address retention by ISPs approved in Germany",
-   "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797593432
-  },
-  {
    "title": "Even Bitcoin Believers Are Losing Faith",
    "link": "https://www.youtube.com/watch?v=nJi4D35lAtM",
    "author": "Bankless",
@@ -1149,8 +1188,8 @@
    "ts": 1797577813
   },
   {
-   "title": "Spitball",
-   "link": "https://www.producthunt.com/products/spitball",
+   "title": "TinySearch",
+   "link": "https://www.producthunt.com/products/tinysearch",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1159,7 +1198,20 @@
    "day": "Dec 18",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797570455
+   "ts": 1797572674
+  },
+  {
+   "title": "Gamabl",
+   "link": "https://www.producthunt.com/products/gamabl",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797569625
   },
   {
    "title": "Vaultite",
@@ -1500,6 +1552,19 @@
    "ts": 1797508231
   },
   {
+   "title": "Open Racer Sim",
+   "link": "https://www.producthunt.com/products/open-racer-sim",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797505102
+  },
+  {
    "title": "Murshid Browser",
    "link": "https://www.producthunt.com/products/murshid-browser",
    "author": "Product Hunt",
@@ -1604,6 +1669,19 @@
    "ts": 1797459460
   },
   {
+   "title": "Habit Spatial",
+   "link": "https://www.producthunt.com/products/rtrvr-ai",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797458573
+  },
+  {
    "title": "Infinomni",
    "link": "https://www.producthunt.com/products/infinomni",
    "author": "Product Hunt",
@@ -1682,32 +1760,6 @@
    "ts": 1797430036
   },
   {
-   "title": "Proto-Mind",
-   "link": "https://www.producthunt.com/products/proto-mind",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797429553
-  },
-  {
-   "title": "FeatureTape",
-   "link": "https://www.producthunt.com/products/featuretape",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797423874
-  },
-  {
    "title": "ByteDance CEO on making enterprise AI a core business",
    "link": "https://www.pekingnology.com/p/bytedance-ceo-on-making-enterprise",
    "author": "Zichen Wang",
@@ -1732,19 +1784,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797399037
-  },
-  {
-   "title": "B8Grid",
-   "link": "https://www.producthunt.com/products/b8grid",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797397029
   },
   {
    "title": "聊聊 AI 时代里创作型职业的变革",
@@ -4048,19 +4087,6 @@
    "ts": 1794322801
   },
   {
-   "title": "Transcript: The 25th Anniversary of China’s Accession to the WTO and the Future of the Global Trading System",
-   "link": "https://www.pekingnology.com/p/transcript-the-25th-anniversary-of",
-   "author": "Zichen Wang",
-   "source": "Zichen Wang · Pekingnology",
-   "feed": "www-pekingnology-com-feed",
-   "lang": "en",
-   "date": "2026-11-10",
-   "day": "Nov 10",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1794245468
-  },
-  {
    "title": "2026 年9/10 月观影总结",
    "link": "https://www.ixiqin.com/2026/11/09/2026-09-movie-log/",
    "author": "Bai Huancheng",
@@ -4124,19 +4150,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1794178832
-  },
-  {
-   "title": "Quo vadis: EU-China trade relations – from de-risking to technical fixes",
-   "link": "https://www.pekingnology.com/p/quo-vadis-eu-china-trade-relations",
-   "author": "Zichen Wang",
-   "source": "Zichen Wang · Pekingnology",
-   "feed": "www-pekingnology-com-feed",
-   "lang": "en",
-   "date": "2026-11-09",
-   "day": "Nov 9",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1794174858
   },
   {
    "title": "My Development Workflow Over Time",
@@ -9532,19 +9545,6 @@
    "ym": "2026-02",
    "ym_label": "February 2026",
    "ts": 1772118726
-  },
-  {
-   "title": "Is Fascism Back?",
-   "link": "https://www.youtube.com/watch?v=GV8KGcFqeLc",
-   "author": "Johnny Harris",
-   "source": "Johnny Harris",
-   "feed": "youtube-johnny-harris",
-   "lang": "en",
-   "date": "2026-02-26",
-   "day": "Feb 26",
-   "ym": "2026-02",
-   "ym_label": "February 2026",
-   "ts": 1772110834
   },
   {
    "title": "“底层人” 对人脉的错误认知",
