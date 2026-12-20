@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 20:11",
+ "updated": "2026-12-21 01:19",
  "languages": [
   {
    "key": "zh",
@@ -681,6 +681,45 @@
  ],
  "items": [
   {
+   "title": "下雪了，围炉煮茶去",
+   "link": "https://www.skyue.com/26122023.html",
+   "author": "SKYue",
+   "source": "SKYue",
+   "feed": "www-skyue-com-feed",
+   "lang": "zh",
+   "date": "2026-12-20",
+   "day": "Dec 20",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797781140
+  },
+  {
+   "title": "Block Anthropic traffic from your websites",
+   "link": "https://github.com/LEXUGE/robotic",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-20",
+   "day": "Dec 20",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797770243
+  },
+  {
+   "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+   "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-20",
+   "day": "Dec 20",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797765195
+  },
+  {
    "title": "Is the EU’s €1.91 billion TikTok fine about more than screen time?",
    "link": "https://www.pekingnology.com/p/is-the-eus-191-billion-tiktok-fine",
    "author": "Zichen Wang",
@@ -692,6 +731,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797761806
+  },
+  {
+   "title": "TypeScript's new Content Mapper API is a big deal",
+   "link": "https://colinhacks.com/essays/typescript-content-mappers",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-20",
+   "day": "Dec 20",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797752929
   },
   {
    "title": "Tarry",
@@ -731,6 +783,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797732993
+  },
+  {
+   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+   "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-20",
+   "day": "Dec 20",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797728355
   },
   {
    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -1006,45 +1071,6 @@
    "ts": 1797651147
   },
   {
-   "title": "Ask HN: How can one help improve open models?",
-   "link": "https://news.ycombinator.com/item?id=50960937",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-19",
-   "day": "Dec 19",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797649638
-  },
-  {
-   "title": "Expanding our safeguards on AI research",
-   "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-19",
-   "day": "Dec 19",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797644719
-  },
-  {
-   "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-   "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-19",
-   "day": "Dec 19",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797643904
-  },
-  {
    "title": "职场上的霸凌式提问",
    "link": "https://blog.est.im/2026/stderr-39",
    "author": "Est",
@@ -1056,19 +1082,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797642840
-  },
-  {
-   "title": "Three bugs in Anthropic's verified Rattle parser",
-   "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-19",
-   "day": "Dec 19",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797635844
   },
   {
    "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
@@ -1253,6 +1266,32 @@
    "ts": 1797577813
   },
   {
+   "title": "Ichi Go",
+   "link": "https://www.producthunt.com/products/ichi-go",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797567296
+  },
+  {
+   "title": "Radiq",
+   "link": "https://www.producthunt.com/products/radiq",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797567070
+  },
+  {
    "title": "FindMeProfit",
    "link": "https://www.producthunt.com/products/findmeprofit",
    "author": "Product Hunt",
@@ -1279,8 +1318,8 @@
    "ts": 1797561706
   },
   {
-   "title": "Revolte 2.0",
-   "link": "https://www.producthunt.com/products/revolte",
+   "title": "Suzu Transcribe",
+   "link": "https://www.producthunt.com/products/suzu-transcribe",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1289,7 +1328,20 @@
    "day": "Dec 18",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797559814
+   "ts": 1797556203
+  },
+  {
+   "title": "tinytoken",
+   "link": "https://www.producthunt.com/products/tinytoken",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797554721
   },
   {
    "title": "Quoting Gilad Edelman",
@@ -1396,19 +1448,6 @@
    "ts": 1797536956
   },
   {
-   "title": "stepinside",
-   "link": "https://www.producthunt.com/products/stepinside",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797535360
-  },
-  {
    "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
    "link": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
    "author": "AI Explained",
@@ -1448,6 +1487,19 @@
    "ts": 1797527352
   },
   {
+   "title": "Sprocket",
+   "link": "https://www.producthunt.com/products/sprocket-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797526661
+  },
+  {
    "title": "Wring 2.0",
    "link": "https://www.producthunt.com/products/wring",
    "author": "Product Hunt",
@@ -1459,32 +1511,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797526357
-  },
-  {
-   "title": "Hebbian RUA",
-   "link": "https://www.producthunt.com/products/hebbian-rua",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797520621
-  },
-  {
-   "title": "ulpaso",
-   "link": "https://www.producthunt.com/products/ulpaso-2",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797517632
   },
   {
    "title": "Inflow AI",
@@ -1511,6 +1537,45 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797508231
+  },
+  {
+   "title": "Open Racer Sim",
+   "link": "https://www.producthunt.com/products/open-racer-sim",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797505102
+  },
+  {
+   "title": "Murshid Browser",
+   "link": "https://www.producthunt.com/products/murshid-browser",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797497224
+  },
+  {
+   "title": "OpenQodex",
+   "link": "https://www.producthunt.com/products/openqodex",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797493027
   },
   {
    "title": "datasette-enrichments-re2 0.2a0",
@@ -1591,6 +1656,19 @@
    "ts": 1797459460
   },
   {
+   "title": "Habit Spatial",
+   "link": "https://www.producthunt.com/products/rtrvr-ai",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797458573
+  },
+  {
    "title": "Infinomni",
    "link": "https://www.producthunt.com/products/infinomni",
    "author": "Product Hunt",
@@ -1656,32 +1734,6 @@
    "ts": 1797430036
   },
   {
-   "title": "Proto-Mind",
-   "link": "https://www.producthunt.com/products/proto-mind",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797429553
-  },
-  {
-   "title": "FeatureTape",
-   "link": "https://www.producthunt.com/products/featuretape",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797423874
-  },
-  {
    "title": "ByteDance CEO on making enterprise AI a core business",
    "link": "https://www.pekingnology.com/p/bytedance-ceo-on-making-enterprise",
    "author": "Zichen Wang",
@@ -1745,19 +1797,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797385913
-  },
-  {
-   "title": "Nabbra",
-   "link": "https://www.producthunt.com/products/nabbra",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797383395
   },
   {
    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
@@ -1864,6 +1903,19 @@
    "ts": 1797343620
   },
   {
+   "title": "Clipwing",
+   "link": "https://www.producthunt.com/products/clipwing",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-15",
+   "day": "Dec 15",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797341373
+  },
+  {
    "title": "Awake",
    "link": "https://www.producthunt.com/products/awake-6",
    "author": "Product Hunt",
@@ -1877,8 +1929,8 @@
    "ts": 1797340068
   },
   {
-   "title": "NotchOne",
-   "link": "https://www.producthunt.com/products/notchone",
+   "title": "Space World ’96",
+   "link": "https://www.producthunt.com/products/space-world-96",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1887,33 +1939,7 @@
    "day": "Dec 15",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797325260
-  },
-  {
-   "title": "Wandeo",
-   "link": "https://www.producthunt.com/products/wandeo",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797302801
-  },
-  {
-   "title": "KADS",
-   "link": "https://www.producthunt.com/products/kads",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797301927
+   "ts": 1797335369
   },
   {
    "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
@@ -1979,19 +2005,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797270263
-  },
-  {
-   "title": "Fish Audio Realtime1-Mini",
-   "link": "https://www.producthunt.com/products/fish-speech",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797267851
   },
   {
    "title": "Why DeFi Vaults Might Finally Work",
@@ -4787,19 +4800,6 @@
    "ym": "2026-10",
    "ym_label": "October 2026",
    "ts": 1792951225
-  },
-  {
-   "title": "2026W43：杂记",
-   "link": "https://www.skyue.com/26102522.html",
-   "author": "SKYue",
-   "source": "SKYue",
-   "feed": "www-skyue-com-feed",
-   "lang": "zh",
-   "date": "2026-10-25",
-   "day": "Oct 25",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1792938840
   },
   {
    "title": "十月未央",
