@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 05:16",
+ "updated": "2026-12-20 12:56",
  "languages": [
   {
    "key": "zh",
@@ -225,7 +225,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "weiwuhui-com-feed",
@@ -357,7 +357,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "masilotti-com-feed-xml",
@@ -511,7 +511,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 20,
-   "ok": true
+   "ok": false
   },
   {
    "id": "www-producthunt-com-feed",
@@ -533,7 +533,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-veritasium",
@@ -544,7 +544,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ben-eater",
@@ -555,7 +555,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-3blue1brown",
@@ -566,7 +566,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-fireship",
@@ -577,7 +577,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-asianometry",
@@ -588,7 +588,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-dwarkesh-patel",
@@ -599,7 +599,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ai-explained",
@@ -610,7 +610,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-sebastian-lague",
@@ -621,7 +621,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-core-dumped",
@@ -632,7 +632,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-johnny-harris",
@@ -654,7 +654,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-bankless",
@@ -665,7 +665,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-easy-german",
@@ -676,10 +676,36 @@
    "lang": "de",
    "lang_name": "German",
    "count": 15,
-   "ok": true
+   "ok": false
   }
  ],
  "items": [
+  {
+   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-20",
+   "day": "Dec 20",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797724561
+  },
+  {
+   "title": "Quoting Maciej Cegłowski",
+   "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-20",
+   "day": "Dec 20",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797717204
+  },
   {
    "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
    "link": "https://news.ycombinator.com/item?id=50968353",
@@ -1188,6 +1214,19 @@
    "ts": 1797572674
   },
   {
+   "title": "Spitball",
+   "link": "https://www.producthunt.com/products/spitball",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797570455
+  },
+  {
    "title": "Vaultite",
    "link": "https://www.producthunt.com/products/vaultite",
    "author": "Product Hunt",
@@ -1199,19 +1238,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797568792
-  },
-  {
-   "title": "Ichi Go",
-   "link": "https://www.producthunt.com/products/ichi-go",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797567296
   },
   {
    "title": "Radiq",
@@ -1316,6 +1342,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797552738
+  },
+  {
+   "title": "Neural Canvas",
+   "link": "https://www.producthunt.com/products/neural-canvas-3",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797550869
   },
   {
    "title": "The Missing Piece Between SRAM and HBM",
@@ -1773,19 +1812,6 @@
    "ts": 1797399037
   },
   {
-   "title": "B8Grid",
-   "link": "https://www.producthunt.com/products/b8grid",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797397029
-  },
-  {
    "title": "聊聊 AI 时代里创作型职业的变革",
    "link": "https://www.raychase.net/8383",
    "author": "Sihuo",
@@ -2098,19 +2124,6 @@
    "ts": 1797119693
   },
   {
-   "title": "datasette-auth-atproto 0.1",
-   "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-13",
-   "day": "Dec 13",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797118539
-  },
-  {
    "title": "生命的选择 - 读《遥远的救世主》",
    "link": "https://blog.devtang.com/2026/12/12/life-choice-distant-savior/",
    "author": "Tang Qiao",
@@ -2174,19 +2187,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797052454
-  },
-  {
-   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-   "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-12",
-   "day": "Dec 12",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797033155
   },
   {
    "title": "The company that guards your secrets just lost its own...",
