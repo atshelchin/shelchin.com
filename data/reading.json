@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 13:36",
+ "updated": "2026-12-21 23:12",
  "languages": [
   {
    "key": "zh",
@@ -203,7 +203,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "blog-devtang-com-atom-xml",
@@ -225,7 +225,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "weiwuhui-com-feed",
@@ -357,7 +357,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "masilotti-com-feed-xml",
@@ -368,7 +368,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "news-tonydinh-com-feed",
@@ -478,7 +478,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "catcoding-me-atom-xml",
@@ -681,6 +681,110 @@
  ],
  "items": [
   {
+   "title": "Could KYC Be Coming to AI Downloads?",
+   "link": "https://www.youtube.com/watch?v=-b3RHD7RGl0",
+   "author": "Bankless",
+   "source": "Bankless",
+   "feed": "youtube-bankless",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797852607
+  },
+  {
+   "title": "To Anthropic: \"Not a great way for paying back what you learned from others\"",
+   "link": "https://twitter.com/arthurmensch/status/2134902728568774739",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797845554
+  },
+  {
+   "title": "人类的未来是 Platonic 主宰的吗？",
+   "link": "https://blog.est.im/2026/stdin-26",
+   "author": "Est",
+   "source": "Est's Blog",
+   "feed": "feeds-feedburner-com-initiative",
+   "lang": "zh",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797843840
+  },
+  {
+   "title": "A1152 Mouse Performance",
+   "link": "https://www.producthunt.com/products/a1152-mouse-performance",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797826795
+  },
+  {
+   "title": "Suno Spin",
+   "link": "https://www.producthunt.com/products/suno",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797825452
+  },
+  {
+   "title": "Readwise Books",
+   "link": "https://www.producthunt.com/products/readwise",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797821587
+  },
+  {
+   "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+   "link": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797818311
+  },
+  {
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797816652
+  },
+  {
    "title": "Anthropic's developer backlash has officially broken a GitHub record",
    "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
    "author": "Hacker News",
@@ -733,6 +837,19 @@
    "ts": 1797807639
   },
   {
+   "title": "Unexpected goal drift during use of an internal model",
+   "link": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797807607
+  },
+  {
    "title": "The Web Component (Datasette Advent Day 20)",
    "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
    "author": "Simon Willison",
@@ -744,6 +861,32 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797807017
+  },
+  {
+   "title": "Cape",
+   "link": "https://www.producthunt.com/products/cape-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797802107
+  },
+  {
+   "title": "WhatsUp",
+   "link": "https://www.producthunt.com/products/whatsup",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797797012
   },
   {
    "title": "I got a live feed of everyone's Gemini chat titles",
@@ -759,6 +902,32 @@
    "ts": 1797796325
   },
   {
+   "title": "Lomra",
+   "link": "https://www.producthunt.com/products/lomra",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797796161
+  },
+  {
+   "title": "Raycast Agents",
+   "link": "https://www.producthunt.com/products/raycast",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797792295
+  },
+  {
    "title": "How to Apply for a German Visa",
    "link": "https://www.youtube.com/watch?v=sair-IRuuFA",
    "author": "Easy German",
@@ -770,6 +939,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797789611
+  },
+  {
+   "title": "Descript Expand Frame & Erase",
+   "link": "https://www.producthunt.com/products/descript",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797789455
   },
   {
    "title": "It's already too late",
@@ -798,6 +980,19 @@
    "ts": 1797781140
   },
   {
+   "title": "Add to Sheets for Chrome",
+   "link": "https://www.producthunt.com/products/add-to-sheets",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-20",
+   "day": "Dec 20",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797779958
+  },
+  {
    "title": "Ask HN: What are your predictions for 2027?",
    "link": "https://news.ycombinator.com/item?id=50977627",
    "author": "Hacker News",
@@ -809,6 +1004,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797779161
+  },
+  {
+   "title": "SEO MCP by Screpy",
+   "link": "https://www.producthunt.com/products/screpy",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-20",
+   "day": "Dec 20",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797776388
   },
   {
    "title": "Block Anthropic traffic from your websites",
@@ -915,6 +1123,19 @@
    "ts": 1797734661
   },
   {
+   "title": "Year of Travel",
+   "link": "https://www.producthunt.com/products/year-of-travel",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-20",
+   "day": "Dec 20",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797733817
+  },
+  {
    "title": "Claudnt: A chatbot that refuses every request",
    "link": "https://www.daniellitt.com/research-preview/",
    "author": "Hacker News",
@@ -993,19 +1214,6 @@
    "ts": 1797707901
   },
   {
-   "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-   "link": "https://news.ycombinator.com/item?id=50968353",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-20",
-   "day": "Dec 20",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797704970
-  },
-  {
    "title": "Jin Liqun Weighs Shanghai’s Next Opening in Finance and AI",
    "link": "https://www.pekingnology.com/p/jin-liqun-weighs-shanghais-next-opening",
    "author": "Zichen Wang",
@@ -1032,43 +1240,17 @@
    "ts": 1797697049
   },
   {
-   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-   "link": "https://github.com/the-shop/mitnc",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-20",
-   "day": "Dec 20",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797696891
-  },
-  {
-   "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
-   "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
+   "title": "AgentWeb",
+   "link": "https://www.producthunt.com/products/agentweb-3",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
    "lang": "en",
    "date": "2026-12-19",
    "day": "Dec 19",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797695913
-  },
-  {
-   "title": "1Password to stop using Linux devices after fake job interview led to breach",
-   "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-19",
-   "day": "Dec 19",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797693345
+   "ts": 1797689711
   },
   {
    "title": "This Town is Being Buried Alive",
@@ -1201,6 +1383,19 @@
    "ts": 1797613121
   },
   {
+   "title": "Gemini Helium",
+   "link": "https://www.producthunt.com/products/google",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-19",
+   "day": "Dec 19",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797610127
+  },
+  {
    "title": "datasette-unsafe-root-for-all 0.1a0",
    "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
    "author": "Simon Willison",
@@ -1305,71 +1500,6 @@
    "ts": 1797577813
   },
   {
-   "title": "TinySearch",
-   "link": "https://www.producthunt.com/products/tinysearch",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797572674
-  },
-  {
-   "title": "Ichi Go",
-   "link": "https://www.producthunt.com/products/ichi-go",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797567296
-  },
-  {
-   "title": "FindMeProfit",
-   "link": "https://www.producthunt.com/products/findmeprofit",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797562991
-  },
-  {
-   "title": "Revolte 2.0",
-   "link": "https://www.producthunt.com/products/revolte",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797559814
-  },
-  {
-   "title": "tinytoken",
-   "link": "https://www.producthunt.com/products/tinytoken",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797554721
-  },
-  {
    "title": "Quoting Gilad Edelman",
    "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
    "author": "Simon Willison",
@@ -1394,19 +1524,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797552738
-  },
-  {
-   "title": "Neural Canvas",
-   "link": "https://www.producthunt.com/products/neural-canvas-3",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797550869
   },
   {
    "title": "The Missing Piece Between SRAM and HBM",
@@ -1487,8 +1604,8 @@
    "ts": 1797536956
   },
   {
-   "title": "Snap by Brila",
-   "link": "https://www.producthunt.com/products/snap-by-brila",
+   "title": "Elyx",
+   "link": "https://www.producthunt.com/products/elyx-2",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1497,7 +1614,7 @@
    "day": "Dec 18",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797534672
+   "ts": 1797534313
   },
   {
    "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
@@ -1552,45 +1669,6 @@
    "ts": 1797526914
   },
   {
-   "title": "Wring 2.0",
-   "link": "https://www.producthunt.com/products/wring",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797526357
-  },
-  {
-   "title": "ulpaso",
-   "link": "https://www.producthunt.com/products/ulpaso-2",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797517632
-  },
-  {
-   "title": "Inflow AI",
-   "link": "https://www.producthunt.com/products/meridian-16",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797515293
-  },
-  {
    "title": "ElevenLabs Voice Changer v2",
    "link": "https://www.producthunt.com/products/elevenlabs",
    "author": "Product Hunt",
@@ -1604,8 +1682,8 @@
    "ts": 1797508231
   },
   {
-   "title": "OpenQodex",
-   "link": "https://www.producthunt.com/products/openqodex",
+   "title": "Lake Browser",
+   "link": "https://www.producthunt.com/products/lake-browser",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1614,7 +1692,7 @@
    "day": "Dec 17",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797493027
+   "ts": 1797484882
   },
   {
    "title": "datasette-enrichments-re2 0.2a0",
@@ -1695,19 +1773,6 @@
    "ts": 1797459460
   },
   {
-   "title": "Infinomni",
-   "link": "https://www.producthunt.com/products/infinomni",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797458217
-  },
-  {
    "title": "Jensen's worst month just got even worse...",
    "link": "https://www.youtube.com/watch?v=gDui2Yjezmo",
    "author": "Fireship",
@@ -1747,45 +1812,6 @@
    "ts": 1797435300
   },
   {
-   "title": "Agentrail",
-   "link": "https://www.producthunt.com/products/agentrail-2",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797430036
-  },
-  {
-   "title": "Proto-Mind",
-   "link": "https://www.producthunt.com/products/proto-mind",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797429553
-  },
-  {
-   "title": "Gesit",
-   "link": "https://www.producthunt.com/products/gesit",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797427026
-  },
-  {
    "title": "ByteDance CEO on making enterprise AI a core business",
    "link": "https://www.pekingnology.com/p/bytedance-ceo-on-making-enterprise",
    "author": "Zichen Wang",
@@ -1797,6 +1823,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797415225
+  },
+  {
+   "title": "OpenWaka",
+   "link": "https://www.producthunt.com/products/openwaka",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797406413
   },
   {
    "title": "Upwind",
@@ -1823,19 +1862,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797399037
-  },
-  {
-   "title": "B8Grid",
-   "link": "https://www.producthunt.com/products/b8grid",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797397029
   },
   {
    "title": "聊聊 AI 时代里创作型职业的变革",
@@ -1916,6 +1942,19 @@
    "ts": 1797363296
   },
   {
+   "title": "Tembo Bots",
+   "link": "https://www.producthunt.com/products/tembo-bots",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797358222
+  },
+  {
    "title": "Ask HN: How do I stop getting dumber",
    "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
    "author": "Simon Willison",
@@ -1955,8 +1994,8 @@
    "ts": 1797343620
   },
   {
-   "title": "Clipwing",
-   "link": "https://www.producthunt.com/products/clipwing",
+   "title": "Boski",
+   "link": "https://www.producthunt.com/products/boski",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1965,20 +2004,7 @@
    "day": "Dec 15",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797341373
-  },
-  {
-   "title": "Awake",
-   "link": "https://www.producthunt.com/products/awake-6",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797340068
+   "ts": 1797343211
   },
   {
    "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
@@ -4074,19 +4100,6 @@
    "ts": 1794480418
   },
   {
-   "title": "Lighter vs. Hyperliquid: Where a Top Trader Sees More Upside",
-   "link": "https://www.youtube.com/watch?v=CM3oXmVoxWo",
-   "author": "Bankless",
-   "source": "Bankless",
-   "feed": "youtube-bankless",
-   "lang": "en",
-   "date": "2026-11-11",
-   "day": "Nov 11",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1794396625
-  },
-  {
    "title": "Fable 5.2: The Self-Improvement Loop Keeps Loopin’ … (plus Gemini Carbon)",
    "link": "https://www.youtube.com/watch?v=583ThJIqQ7k",
    "author": "AI Explained",
@@ -5099,19 +5112,6 @@
    "ym": "2026-10",
    "ym_label": "October 2026",
    "ts": 1791811740
-  },
-  {
-   "title": "浏览器点2下就能让小爱音箱播放http音乐！",
-   "link": "https://blog.est.im/2026/stdout-39",
-   "author": "Est",
-   "source": "Est's Blog",
-   "feed": "feeds-feedburner-com-initiative",
-   "lang": "zh",
-   "date": "2026-10-11",
-   "day": "Oct 11",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1791706440
   },
   {
    "title": "You have to really enjoy what you're working on",
