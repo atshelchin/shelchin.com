@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 05:34",
+ "updated": "2026-12-21 13:36",
  "languages": [
   {
    "key": "zh",
@@ -203,7 +203,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "blog-devtang-com-atom-xml",
@@ -225,7 +225,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "weiwuhui-com-feed",
@@ -357,7 +357,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "masilotti-com-feed-xml",
@@ -368,7 +368,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "news-tonydinh-com-feed",
@@ -478,7 +478,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "catcoding-me-atom-xml",
@@ -681,6 +681,84 @@
  ],
  "items": [
   {
+   "title": "Anthropic's developer backlash has officially broken a GitHub record",
+   "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797814208
+  },
+  {
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "link": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797813677
+  },
+  {
+   "title": "Goodbye, Anthropic",
+   "link": "https://verne.sh/goodbye-anthropic/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797810636
+  },
+  {
+   "title": "Onsens versus Geothermal Energy in Japan",
+   "link": "https://www.youtube.com/watch?v=DOG2lmRNMdA",
+   "author": "Asianometry",
+   "source": "Asianometry",
+   "feed": "youtube-asianometry",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797807639
+  },
+  {
+   "title": "The Web Component (Datasette Advent Day 20)",
+   "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797807017
+  },
+  {
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797796325
+  },
+  {
    "title": "How to Apply for a German Visa",
    "link": "https://www.youtube.com/watch?v=sair-IRuuFA",
    "author": "Easy German",
@@ -718,6 +796,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797781140
+  },
+  {
+   "title": "Ask HN: What are your predictions for 2027?",
+   "link": "https://news.ycombinator.com/item?id=50977627",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-20",
+   "day": "Dec 20",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797779161
   },
   {
    "title": "Block Anthropic traffic from your websites",
@@ -980,58 +1071,6 @@
    "ts": 1797693345
   },
   {
-   "title": "What code looks like when you're blind",
-   "link": "https://quin.fyi/posts/what-code-looks-like.html",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-19",
-   "day": "Dec 19",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797689405
-  },
-  {
-   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-   "link": "https://twitter.com/mark_k/status/2134189805395120497",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-19",
-   "day": "Dec 19",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797689184
-  },
-  {
-   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-19",
-   "day": "Dec 19",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797687562
-  },
-  {
-   "title": "The wastefulness of tech",
-   "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-19",
-   "day": "Dec 19",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797687002
-  },
-  {
    "title": "This Town is Being Buried Alive",
    "link": "https://www.youtube.com/watch?v=TH9gLyvOmlA",
    "author": "Johnny Harris",
@@ -1056,19 +1095,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797678001
-  },
-  {
-   "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-   "link": "https://news.ycombinator.com/item?id=50962809",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-19",
-   "day": "Dec 19",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797667499
   },
   {
    "title": "都会犯的错丨一周语文（2651）",
@@ -1279,8 +1305,8 @@
    "ts": 1797577813
   },
   {
-   "title": "Spitball",
-   "link": "https://www.producthunt.com/products/spitball",
+   "title": "TinySearch",
+   "link": "https://www.producthunt.com/products/tinysearch",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1289,7 +1315,7 @@
    "day": "Dec 18",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797570455
+   "ts": 1797572674
   },
   {
    "title": "Ichi Go",
@@ -1318,8 +1344,8 @@
    "ts": 1797562991
   },
   {
-   "title": "Drift: One Life",
-   "link": "https://www.producthunt.com/products/drift-one-life",
+   "title": "Revolte 2.0",
+   "link": "https://www.producthunt.com/products/revolte",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1328,20 +1354,7 @@
    "day": "Dec 18",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797561706
-  },
-  {
-   "title": "Suzu Transcribe",
-   "link": "https://www.producthunt.com/products/suzu-transcribe",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797556203
+   "ts": 1797559814
   },
   {
    "title": "tinytoken",
@@ -1381,6 +1394,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797552738
+  },
+  {
+   "title": "Neural Canvas",
+   "link": "https://www.producthunt.com/products/neural-canvas-3",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-18",
+   "day": "Dec 18",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797550869
   },
   {
    "title": "The Missing Piece Between SRAM and HBM",
@@ -1487,19 +1513,6 @@
    "ts": 1797532747
   },
   {
-   "title": "NanoCorp",
-   "link": "https://www.producthunt.com/products/nanocorp",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797532286
-  },
-  {
    "title": "Muse Realtime Voice",
    "link": "https://www.producthunt.com/products/meta-ai",
    "author": "Product Hunt",
@@ -1526,8 +1539,8 @@
    "ts": 1797527352
   },
   {
-   "title": "Sprocket",
-   "link": "https://www.producthunt.com/products/sprocket-2",
+   "title": "EmbeddingGemma for Biomedicine",
+   "link": "https://www.producthunt.com/products/google",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1536,7 +1549,7 @@
    "day": "Dec 18",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797526661
+   "ts": 1797526914
   },
   {
    "title": "Wring 2.0",
@@ -1550,6 +1563,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797526357
+  },
+  {
+   "title": "ulpaso",
+   "link": "https://www.producthunt.com/products/ulpaso-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797517632
   },
   {
    "title": "Inflow AI",
@@ -1576,6 +1602,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797508231
+  },
+  {
+   "title": "OpenQodex",
+   "link": "https://www.producthunt.com/products/openqodex",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-17",
+   "day": "Dec 17",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797493027
   },
   {
    "title": "datasette-enrichments-re2 0.2a0",
@@ -1695,19 +1734,6 @@
    "ts": 1797438900
   },
   {
-   "title": "MAO",
-   "link": "https://www.producthunt.com/products/mao-multi-agentic-orchestration-tool",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797437212
-  },
-  {
    "title": "让AI写代码，有时候还得拦着它",
    "link": "https://www.skyue.com/26121623.html",
    "author": "SKYue",
@@ -1732,6 +1758,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797430036
+  },
+  {
+   "title": "Proto-Mind",
+   "link": "https://www.producthunt.com/products/proto-mind",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797429553
   },
   {
    "title": "Gesit",
@@ -1784,6 +1823,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797399037
+  },
+  {
+   "title": "B8Grid",
+   "link": "https://www.producthunt.com/products/b8grid",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-16",
+   "day": "Dec 16",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797397029
   },
   {
    "title": "聊聊 AI 时代里创作型职业的变革",
@@ -1927,32 +1979,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797340068
-  },
-  {
-   "title": "Space World ’96",
-   "link": "https://www.producthunt.com/products/space-world-96",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797335369
-  },
-  {
-   "title": "NotchOne",
-   "link": "https://www.producthunt.com/products/notchone",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-15",
-   "day": "Dec 15",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797325260
   },
   {
    "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
@@ -2148,19 +2174,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797133740
-  },
-  {
-   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-   "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-13",
-   "day": "Dec 13",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797119693
   },
   {
    "title": "生命的选择 - 读《遥远的救世主》",
@@ -4930,19 +4943,6 @@
    "ym": "2026-10",
    "ym_label": "October 2026",
    "ts": 1792432620
-  },
-  {
-   "title": "The Birth & Rise of India's IT Outsourcing Industry",
-   "link": "https://www.youtube.com/watch?v=NYej-KstgTg",
-   "author": "Asianometry",
-   "source": "Asianometry",
-   "feed": "youtube-asianometry",
-   "lang": "en",
-   "date": "2026-10-19",
-   "day": "Oct 19",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1792364426
   },
   {
    "title": "现在，是最适合一人公司的时代",
