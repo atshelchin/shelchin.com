@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 21:45",
+ "updated": "2026-12-24 06:54",
  "languages": [
   {
    "key": "zh",
@@ -681,6 +681,71 @@
  ],
  "items": [
   {
+   "title": "1 Hour of Slow German Conversations for Beginners",
+   "link": "https://www.youtube.com/watch?v=N6nCMvY7br0",
+   "author": "Easy German",
+   "source": "Easy German",
+   "feed": "youtube-easy-german",
+   "lang": "de",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798048825
+  },
+  {
+   "title": "Shellvetica",
+   "link": "https://eieio.games/shellvetica/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798046028
+  },
+  {
+   "title": "GLM-5.4 Weights Released",
+   "link": "https://huggingface.co/zai-org/GLM-5.4",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798036921
+  },
+  {
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798031960
+  },
+  {
+   "title": "Undocumented Hacker News Features",
+   "link": "https://github.com/minimaxir/hacker-news-undocumented",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798031914
+  },
+  {
    "title": "Quoting Boris Cherny",
    "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
    "author": "Simon Willison",
@@ -694,7 +759,20 @@
    "ts": 1798021787
   },
   {
-   "title": "Tell HN: Claude Is Stopping My Everything",
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   "link": "https://news.ycombinator.com/item?id=51020354",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798016265
+  },
+  {
+   "title": "Tell HN: Claude is stopping my everything",
    "link": "https://news.ycombinator.com/item?id=51019938",
    "author": "Hacker News",
    "source": "Hacker News 300+",
@@ -720,6 +798,19 @@
    "ts": 1798011856
   },
   {
+   "title": "Baldur's Gate II",
+   "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798009824
+  },
+  {
    "title": "小诗一首——《⏚》",
    "link": "https://blog.est.im/2026/stdout-46",
    "author": "Est",
@@ -733,6 +824,19 @@
    "ts": 1798009080
   },
   {
+   "title": "Moonshot Kimi 3.2 Flash",
+   "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798007254
+  },
+  {
    "title": "Lelu",
    "link": "https://www.producthunt.com/products/lelu-ai",
    "author": "Product Hunt",
@@ -744,6 +848,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798007015
+  },
+  {
+   "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+   "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798001061
   },
   {
    "title": "Osaurus for iPhone and iPad",
@@ -877,7 +994,7 @@
   },
   {
    "title": "Devin for iPhone and iPad",
-   "link": "https://www.producthunt.com/products/devin-bots",
+   "link": "https://www.producthunt.com/products/devin-by-cognition",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1084,45 +1201,6 @@
    "ts": 1797960092
   },
   {
-   "title": "Tell HN: Upvote interesting stories on /newest",
-   "link": "https://news.ycombinator.com/item?id=51008888",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797956161
-  },
-  {
-   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-   "link": "https://mistral.ai/news/mistral-discovery/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797955089
-  },
-  {
-   "title": "Ask HN: Best book you read in 2026?",
-   "link": "https://news.ycombinator.com/item?id=51008021",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797953093
-  },
-  {
    "title": "Doomsday: What Next, with Marvel Head Kevin Feige",
    "link": "https://www.youtube.com/watch?v=AYJb2HVLPHY",
    "author": "Cleo Abram",
@@ -1136,19 +1214,6 @@
    "ts": 1797948982
   },
   {
-   "title": "Endometriosis: A cancer-like phenomenon",
-   "link": "https://www.intechopen.com/chapters/1241764",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797948505
-  },
-  {
    "title": "Speechless",
    "link": "https://www.producthunt.com/products/speechless-2",
    "author": "Product Hunt",
@@ -1160,19 +1225,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797947116
-  },
-  {
-   "title": "Linux on Apple Silicon M1-M6",
-   "link": "https://aurorasilicon.org/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797946706
   },
   {
    "title": "Cherrypick",
@@ -1201,6 +1253,19 @@
    "ts": 1797944228
   },
   {
+   "title": "Perplexity Search API",
+   "link": "https://www.producthunt.com/products/perplexity-ai",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-22",
+   "day": "Dec 22",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797943221
+  },
+  {
    "title": "Starship Tracker",
    "link": "https://www.producthunt.com/products/starship-tracker",
    "author": "Product Hunt",
@@ -1212,19 +1277,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797940596
-  },
-  {
-   "title": "Bosch launches official heat pump APIs for local and remote access",
-   "link": "https://developer.bosch-homecomfortgroup.com/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797939366
   },
   {
    "title": "MusicXML Singer",
@@ -1240,30 +1292,17 @@
    "ts": 1797933821
   },
   {
-   "title": "Astra refuses to write code",
-   "link": "https://news.ycombinator.com/item?id=51004152",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
+   "title": "Prohostings",
+   "link": "https://www.producthunt.com/products/prohostings",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
    "lang": "en",
    "date": "2026-12-22",
    "day": "Dec 22",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797932786
-  },
-  {
-   "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-   "link": "https://news.ycombinator.com/item?id=51004044",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797932174
+   "ts": 1797924354
   },
   {
    "title": "Playyy",
@@ -1290,32 +1329,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797922512
-  },
-  {
-   "title": "Kimi K3.2 Flash",
-   "link": "https://www.producthunt.com/products/kimi-ai-assistant",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797907754
-  },
-  {
-   "title": "Shell",
-   "link": "https://www.producthunt.com/products/shopify",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797902829
   },
   {
    "title": "The end of an era",
@@ -1396,19 +1409,6 @@
    "ts": 1797883729
   },
   {
-   "title": "LFM3-DFlash2",
-   "link": "https://www.producthunt.com/products/lfm2",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797880193
-  },
-  {
    "title": "Higgsfield Anime Studio",
    "link": "https://www.producthunt.com/products/higgsfield",
    "author": "Product Hunt",
@@ -1446,19 +1446,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797874997
-  },
-  {
-   "title": "ox",
-   "link": "https://www.producthunt.com/products/ox",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797871411
   },
   {
    "title": "Mistral 5",
@@ -1513,8 +1500,8 @@
    "ts": 1797862620
   },
   {
-   "title": "Eleven Lipsync",
-   "link": "https://www.producthunt.com/products/elevenlabs",
+   "title": "T3 Air",
+   "link": "https://www.producthunt.com/products/t3-air",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1523,7 +1510,7 @@
    "day": "Dec 21",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797857921
+   "ts": 1797859075
   },
   {
    "title": "Flytrap",
@@ -1563,6 +1550,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797843840
+  },
+  {
+   "title": "PitchPop",
+   "link": "https://www.producthunt.com/products/pitchpop",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797840563
   },
   {
    "title": "My Year in Sideprojects: 2026",
@@ -1693,6 +1693,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797758514
+  },
+  {
+   "title": "Statefold",
+   "link": "https://www.producthunt.com/products/statefold-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-20",
+   "day": "Dec 20",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797755635
   },
   {
    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -4904,19 +4917,6 @@
    "ym": "2026-10",
    "ym_label": "October 2026",
    "ts": 1792969215
-  },
-  {
-   "title": "Inside Germany’s Unique Apprenticeship System",
-   "link": "https://www.youtube.com/watch?v=-4o4S6M6QcE",
-   "author": "Easy German",
-   "source": "Easy German",
-   "feed": "youtube-easy-german",
-   "lang": "de",
-   "date": "2026-10-26",
-   "day": "Oct 26",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1792951225
   },
   {
    "title": "十月未央",
