@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 13:58",
+ "updated": "2026-12-23 21:45",
  "languages": [
   {
    "key": "zh",
@@ -225,7 +225,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "weiwuhui-com-feed",
@@ -357,7 +357,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "masilotti-com-feed-xml",
@@ -533,7 +533,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-veritasium",
@@ -544,7 +544,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-ben-eater",
@@ -566,7 +566,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-fireship",
@@ -577,7 +577,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-asianometry",
@@ -588,7 +588,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-dwarkesh-patel",
@@ -599,7 +599,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-ai-explained",
@@ -610,7 +610,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-sebastian-lague",
@@ -621,7 +621,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-core-dumped",
@@ -632,7 +632,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-johnny-harris",
@@ -643,7 +643,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-kurzgesagt",
@@ -654,7 +654,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-bankless",
@@ -665,7 +665,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-easy-german",
@@ -676,10 +676,101 @@
    "lang": "de",
    "lang_name": "German",
    "count": 15,
-   "ok": false
+   "ok": true
   }
  ],
  "items": [
+  {
+   "title": "Quoting Boris Cherny",
+   "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798021787
+  },
+  {
+   "title": "Tell HN: Claude Is Stopping My Everything",
+   "link": "https://news.ycombinator.com/item?id=51019938",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798013228
+  },
+  {
+   "title": "Season’s Greetings from CCG",
+   "link": "https://www.pekingnology.com/p/seasons-greetings-from-ccg",
+   "author": "Zichen Wang",
+   "source": "Zichen Wang · Pekingnology",
+   "feed": "www-pekingnology-com-feed",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798011856
+  },
+  {
+   "title": "小诗一首——《⏚》",
+   "link": "https://blog.est.im/2026/stdout-46",
+   "author": "Est",
+   "source": "Est's Blog",
+   "feed": "feeds-feedburner-com-initiative",
+   "lang": "zh",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798009080
+  },
+  {
+   "title": "Lelu",
+   "link": "https://www.producthunt.com/products/lelu-ai",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798007015
+  },
+  {
+   "title": "Osaurus for iPhone and iPad",
+   "link": "https://www.producthunt.com/products/osaurus",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797996363
+  },
+  {
+   "title": "Snugward",
+   "link": "https://www.producthunt.com/products/snugward",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797993666
+  },
   {
    "title": "Clint Eastwood has died",
    "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
@@ -759,6 +850,45 @@
    "ts": 1797983366
   },
   {
+   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "link": "https://mistral.ai/pricing/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797976953
+  },
+  {
+   "title": "Bob",
+   "link": "https://www.producthunt.com/products/bob-6",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797976697
+  },
+  {
+   "title": "Devin for iPhone and iPad",
+   "link": "https://www.producthunt.com/products/devin-bots",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797976692
+  },
+  {
    "title": "The Blood programming language",
    "link": "https://github.com/anomalyco/blood",
    "author": "Hacker News",
@@ -772,7 +902,7 @@
    "ts": 1797971855
   },
   {
-   "title": "OpenRouter Introduces \"Verified ZDR\"",
+   "title": "Verified ZDR",
    "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
    "author": "Hacker News",
    "source": "Hacker News 300+",
@@ -850,6 +980,19 @@
    "ts": 1797967688
   },
   {
+   "title": "Things MCP",
+   "link": "https://www.producthunt.com/products/things",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797965974
+  },
+  {
    "title": "Ask HN: Are you going to stop using Claude at work?",
    "link": "https://news.ycombinator.com/item?id=51010756",
    "author": "Hacker News",
@@ -861,6 +1004,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797963238
+  },
+  {
+   "title": "SpareScope",
+   "link": "https://www.producthunt.com/products/sparescope",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797962696
   },
   {
    "title": "Anthropic is speedrunning the \"trust\" problem",
@@ -887,6 +1043,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797961541
+  },
+  {
+   "title": "Ideogram 4.6 Layerize",
+   "link": "https://www.producthunt.com/products/ideogram",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797961122
   },
   {
    "title": "Shanghai’s War on Cheap Rides",
@@ -980,6 +1149,19 @@
    "ts": 1797948505
   },
   {
+   "title": "Speechless",
+   "link": "https://www.producthunt.com/products/speechless-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-22",
+   "day": "Dec 22",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797947116
+  },
+  {
    "title": "Linux on Apple Silicon M1-M6",
    "link": "https://aurorasilicon.org/",
    "author": "Hacker News",
@@ -993,6 +1175,45 @@
    "ts": 1797946706
   },
   {
+   "title": "Cherrypick",
+   "link": "https://www.producthunt.com/products/cherrypick-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-22",
+   "day": "Dec 22",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797946196
+  },
+  {
+   "title": "HNPeek",
+   "link": "https://www.producthunt.com/products/hnpeek",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-22",
+   "day": "Dec 22",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797944228
+  },
+  {
+   "title": "Starship Tracker",
+   "link": "https://www.producthunt.com/products/starship-tracker",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-22",
+   "day": "Dec 22",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797940596
+  },
+  {
    "title": "Bosch launches official heat pump APIs for local and remote access",
    "link": "https://developer.bosch-homecomfortgroup.com/",
    "author": "Hacker News",
@@ -1004,6 +1225,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797939366
+  },
+  {
+   "title": "MusicXML Singer",
+   "link": "https://www.producthunt.com/products/musicxml-singer",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-22",
+   "day": "Dec 22",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797933821
   },
   {
    "title": "Astra refuses to write code",
@@ -1032,21 +1266,8 @@
    "ts": 1797932174
   },
   {
-   "title": "I'm canceling my Anthropic Max subscription",
-   "link": "https://news.ycombinator.com/item?id=51002983",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797924878
-  },
-  {
-   "title": "Prohostings",
-   "link": "https://www.producthunt.com/products/prohostings",
+   "title": "Playyy",
+   "link": "https://www.producthunt.com/products/playyy",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1055,24 +1276,11 @@
    "day": "Dec 22",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797924354
+   "ts": 1797922896
   },
   {
-   "title": "Ask HN: Where did you move to from Claude Code",
-   "link": "https://news.ycombinator.com/item?id=51002896",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797924088
-  },
-  {
-   "title": "String",
-   "link": "https://www.producthunt.com/products/string-3",
+   "title": "Claude 3D Builds",
+   "link": "https://www.producthunt.com/products/claude",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1081,7 +1289,7 @@
    "day": "Dec 22",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797912485
+   "ts": 1797922512
   },
   {
    "title": "Kimi K3.2 Flash",
@@ -1149,19 +1357,6 @@
    "ts": 1797896859
   },
   {
-   "title": "Muse Network by Meta",
-   "link": "https://www.producthunt.com/products/muse-by-meta",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797887094
-  },
-  {
    "title": "Datasette Files (Datasette Advent Day 21)",
    "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
    "author": "Simon Willison",
@@ -1201,19 +1396,6 @@
    "ts": 1797883729
   },
   {
-   "title": "Suno Studio 2.1",
-   "link": "https://www.producthunt.com/products/suno",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797883181
-  },
-  {
    "title": "LFM3-DFlash2",
    "link": "https://www.producthunt.com/products/lfm2",
    "author": "Product Hunt",
@@ -1225,19 +1407,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797880193
-  },
-  {
-   "title": "Google Antigravity Mobile",
-   "link": "https://www.producthunt.com/products/google-antigravity",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797880122
   },
   {
    "title": "Higgsfield Anime Studio",
@@ -1292,6 +1461,19 @@
    "ts": 1797871411
   },
   {
+   "title": "Mistral 5",
+   "link": "https://www.producthunt.com/products/mistral-7b",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-22",
+   "day": "Dec 22",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797868981
+  },
+  {
    "title": "Matty",
    "link": "https://www.producthunt.com/products/matty-2",
    "author": "Product Hunt",
@@ -1329,19 +1511,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797862620
-  },
-  {
-   "title": "T3 Air",
-   "link": "https://www.producthunt.com/products/t3-air",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-21",
-   "day": "Dec 21",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797859075
   },
   {
    "title": "Eleven Lipsync",
@@ -1383,19 +1552,6 @@
    "ts": 1797852607
   },
   {
-   "title": "Flowhow",
-   "link": "https://www.producthunt.com/products/flowhow",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-21",
-   "day": "Dec 21",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797851619
-  },
-  {
    "title": "人类的未来是 Platonic 主宰的吗？",
    "link": "https://blog.est.im/2026/stdin-26",
    "author": "Est",
@@ -1407,32 +1563,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797843840
-  },
-  {
-   "title": "PitchPop",
-   "link": "https://www.producthunt.com/products/pitchpop",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-21",
-   "day": "Dec 21",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797840563
-  },
-  {
-   "title": "Pointy",
-   "link": "https://www.producthunt.com/products/pointy-3",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-21",
-   "day": "Dec 21",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797837309
   },
   {
    "title": "My Year in Sideprojects: 2026",
@@ -1461,8 +1591,8 @@
    "ts": 1797828900
   },
   {
-   "title": "A1152 Mouse Performance",
-   "link": "https://www.producthunt.com/products/a1152-mouse-performance",
+   "title": "Pulse Browser",
+   "link": "https://www.producthunt.com/products/rescuetime",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1471,7 +1601,20 @@
    "day": "Dec 21",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797826795
+   "ts": 1797822755
+  },
+  {
+   "title": "Browser use Permission Layer for agents",
+   "link": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797808124
   },
   {
    "title": "Onsens versus Geothermal Energy in Japan",
@@ -1500,19 +1643,6 @@
    "ts": 1797807017
   },
   {
-   "title": "Cape",
-   "link": "https://www.producthunt.com/products/cape-2",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-21",
-   "day": "Dec 21",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797802107
-  },
-  {
    "title": "How to Apply for a German Visa",
    "link": "https://www.youtube.com/watch?v=sair-IRuuFA",
    "author": "Easy German",
@@ -1524,19 +1654,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797789611
-  },
-  {
-   "title": "Descript Expand Frame & Erase",
-   "link": "https://www.producthunt.com/products/descript",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-21",
-   "day": "Dec 21",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797789455
   },
   {
    "title": "下雪了，围炉煮茶去",
@@ -1565,8 +1682,8 @@
    "ts": 1797761806
   },
   {
-   "title": "Control: Remote Desktop",
-   "link": "https://www.producthunt.com/products/control-remote-desktop",
+   "title": "TraceX",
+   "link": "https://www.producthunt.com/products/tracex",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1575,20 +1692,7 @@
    "day": "Dec 20",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797744708
-  },
-  {
-   "title": "Year of Travel",
-   "link": "https://www.producthunt.com/products/year-of-travel",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-20",
-   "day": "Dec 20",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797733817
+   "ts": 1797758514
   },
   {
    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -1641,19 +1745,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797697049
-  },
-  {
-   "title": "AgentWeb",
-   "link": "https://www.producthunt.com/products/agentweb-3",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-19",
-   "day": "Dec 19",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797689711
   },
   {
    "title": "Why this Ancient City is Being Buried Alive",
@@ -1786,19 +1877,6 @@
    "ts": 1797613121
   },
   {
-   "title": "Hinode",
-   "link": "https://www.producthunt.com/products/hinode",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797608598
-  },
-  {
    "title": "datasette-unsafe-root-for-all 0.1a0",
    "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
    "author": "Simon Willison",
@@ -1810,19 +1888,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797608017
-  },
-  {
-   "title": "Tidy Pane",
-   "link": "https://www.producthunt.com/products/tidy-pane",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797598664
   },
   {
    "title": "Even Bitcoin Believers Are Losing Faith",
@@ -1864,19 +1929,6 @@
    "ts": 1797579540
   },
   {
-   "title": "Call.md",
-   "link": "https://www.producthunt.com/products/call-md",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797578193
-  },
-  {
    "title": "llm-openai-via-codex 0.1a1",
    "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
    "author": "Simon Willison",
@@ -1888,19 +1940,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797577813
-  },
-  {
-   "title": "Rumio Assets",
-   "link": "https://www.producthunt.com/products/rumio-assets",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797559517
   },
   {
    "title": "Quoting Gilad Edelman",
@@ -2161,19 +2200,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797378847
-  },
-  {
-   "title": "datasette-agent-sandbox-sprites 0.1a0",
-   "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797375494
   },
   {
    "title": "The Most Terrifying Virus on Earth",
@@ -3619,19 +3645,6 @@
    "ts": 1795433419
   },
   {
-   "title": "Hu Bo: Three Major Misunderstandings of China's Claims & Policies in South China Sea",
-   "link": "https://www.pekingnology.com/p/hu-bo-three-major-misunderstandings",
-   "author": "Zichen Wang",
-   "source": "Zichen Wang · Pekingnology",
-   "feed": "www-pekingnology-com-feed",
-   "lang": "en",
-   "date": "2026-11-23",
-   "day": "Nov 23",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795418844
-  },
-  {
    "title": "2026 年我的常用 Mac 软件",
    "link": "https://tw93.fun/2026-11-23/mac-apps.html",
    "author": "Tw93",
@@ -4397,19 +4410,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1793888820
-  },
-  {
-   "title": "一键清理所有高科技水印工具 「蒸矢」for macOS",
-   "link": "https://blog.est.im/2026/stdout-41",
-   "author": "Est",
-   "source": "Est's Blog",
-   "feed": "feeds-feedburner-com-initiative",
-   "lang": "zh",
-   "date": "2026-11-05",
-   "day": "Nov 5",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1793888160
   },
   {
    "title": "Everything You Need to Know About the German Drivers License",
