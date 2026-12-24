@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 21:49",
+ "updated": "2026-12-25 06:51",
  "languages": [
   {
    "key": "zh",
@@ -681,7 +681,85 @@
  ],
  "items": [
   {
-   "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+   "title": "What If ASML Needed Beijing’s Permission to Sell Lithography Machines?",
+   "link": "https://www.pekingnology.com/p/what-if-asml-needed-beijings-permission",
+   "author": "Zichen Wang",
+   "source": "Zichen Wang · Pekingnology",
+   "feed": "www-pekingnology-com-feed",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798146821
+  },
+  {
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "link": "https://github.com/openai/codex/issues/70477",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798142533
+  },
+  {
+   "title": "Tell HN: Merry Christmas",
+   "link": "https://news.ycombinator.com/item?id=51039205",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798127906
+  },
+  {
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798126971
+  },
+  {
+   "title": "OpenAI has banned composing music in Codex",
+   "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798116471
+  },
+  {
+   "title": "Meta Glasses Banned in the Netherlands",
+   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798112746
+  },
+  {
+   "title": "Judge bans Meta glasses in the Netherlands",
    "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
    "author": "Hacker News",
    "source": "Hacker News 300+",
@@ -692,6 +770,32 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798112141
+  },
+  {
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798111989
+  },
+  {
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798111402
   },
   {
    "title": "不完美的改變，勝過「不完美就不對」的偏執",
@@ -811,6 +915,19 @@
    "ts": 1798069867
   },
   {
+   "title": "Paged Out Issue #10 [pdf]",
+   "link": "https://pagedout.institute/download/PagedOut_010.pdf",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798059450
+  },
+  {
    "title": "Ask HN: Books where one page holds what took you years to learn?",
    "link": "https://news.ycombinator.com/item?id=51028704",
    "author": "Hacker News",
@@ -861,6 +978,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798053981
+  },
+  {
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798053465
   },
   {
    "title": "n8n Werk",
@@ -1006,32 +1136,6 @@
    "ts": 1798036921
   },
   {
-   "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
-   "link": "https://yle.fi/a/74-20263893",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798034419
-  },
-  {
-   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-   "link": "https://github.com/erfanzar/inferrex",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798033404
-  },
-  {
    "title": "OpenSurgery",
    "link": "https://www.producthunt.com/products/opensurgery",
    "author": "Product Hunt",
@@ -1043,32 +1147,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798031999
-  },
-  {
-   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-   "link": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798031960
-  },
-  {
-   "title": "Undocumented Hacker News Features",
-   "link": "https://github.com/minimaxir/hacker-news-undocumented",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798031914
   },
   {
    "title": "Quoting Boris Cherny",
@@ -1084,32 +1162,6 @@
    "ts": 1798021787
   },
   {
-   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-   "link": "https://news.ycombinator.com/item?id=51020354",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798016265
-  },
-  {
-   "title": "Tell HN: Claude is stopping my everything",
-   "link": "https://news.ycombinator.com/item?id=51019938",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798013228
-  },
-  {
    "title": "Season’s Greetings from CCG",
    "link": "https://www.pekingnology.com/p/seasons-greetings-from-ccg",
    "author": "Zichen Wang",
@@ -1123,19 +1175,6 @@
    "ts": 1798011856
   },
   {
-   "title": "Baldur's Gate II",
-   "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798009824
-  },
-  {
    "title": "小诗一首——《⏚》",
    "link": "https://blog.est.im/2026/stdout-46",
    "author": "Est",
@@ -1147,19 +1186,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798009080
-  },
-  {
-   "title": "Moonshot Kimi 3.2 Flash",
-   "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798007254
   },
   {
    "title": "Lelu",
@@ -1199,19 +1225,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798003200
-  },
-  {
-   "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-   "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798001061
   },
   {
    "title": "Osaurus for iPhone and iPad",
@@ -1591,8 +1604,8 @@
    "ts": 1797883966
   },
   {
-   "title": "git.gp",
-   "link": "https://www.producthunt.com/products/git-gp",
+   "title": "Suno Studio 2.1",
+   "link": "https://www.producthunt.com/products/suno",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1601,7 +1614,7 @@
    "day": "Dec 22",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797876949
+   "ts": 1797883181
   },
   {
    "title": "The U.S.-China Joint Communiqués Were Not Written in English Alone",
@@ -3539,19 +3552,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1795622405
-  },
-  {
-   "title": "A Chinese Tech Reporter’s Shrug Over the Jensen Huang Saga",
-   "link": "https://www.pekingnology.com/p/a-chinese-tech-reporters-shrug-over",
-   "author": "Zichen Wang",
-   "source": "Zichen Wang · Pekingnology",
-   "feed": "www-pekingnology-com-feed",
-   "lang": "en",
-   "date": "2026-11-25",
-   "day": "Nov 25",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795621466
   },
   {
    "title": "Are Rogue Waves Real?",
