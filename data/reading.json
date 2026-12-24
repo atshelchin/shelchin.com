@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 14:00",
+ "updated": "2026-12-24 21:49",
  "languages": [
   {
    "key": "zh",
@@ -49,7 +49,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 30,
-   "ok": true
+   "ok": false
   },
   {
    "id": "www-ruanyifeng-com-blog-atom-xml",
@@ -533,7 +533,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-veritasium",
@@ -544,7 +544,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-ben-eater",
@@ -566,7 +566,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-fireship",
@@ -577,7 +577,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-asianometry",
@@ -599,7 +599,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-ai-explained",
@@ -610,7 +610,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-sebastian-lague",
@@ -621,7 +621,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-core-dumped",
@@ -632,7 +632,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-johnny-harris",
@@ -643,7 +643,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-kurzgesagt",
@@ -654,7 +654,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-bankless",
@@ -665,7 +665,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-easy-german",
@@ -676,10 +676,101 @@
    "lang": "de",
    "lang_name": "German",
    "count": 15,
-   "ok": false
+   "ok": true
   }
  ],
  "items": [
+  {
+   "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+   "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798112141
+  },
+  {
+   "title": "不完美的改變，勝過「不完美就不對」的偏執",
+   "link": "https://taiwan.chtsai.org/2026/12/24/bu_wanmei_de_gaibian/",
+   "author": "Chih-Hao Tsai",
+   "source": "Chih-Hao Tsai",
+   "feed": "taiwan-chtsai-org-feed",
+   "lang": "zh",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798107366
+  },
+  {
+   "title": "Henry Huiyao Wang: Will 2027 bring US-China mutually assured construction?",
+   "link": "https://www.pekingnology.com/p/henry-huiyao-wang-will-2027-bring",
+   "author": "Zichen Wang",
+   "source": "Zichen Wang · Pekingnology",
+   "feed": "www-pekingnology-com-feed",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798104466
+  },
+  {
+   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+   "link": "https://www.fermionresearch.com/research/neutrino-2/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798092118
+  },
+  {
+   "title": "Skylight",
+   "link": "https://www.producthunt.com/products/skylight-5",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798081834
+  },
+  {
+   "title": "A sonnet for another machine",
+   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798078428
+  },
+  {
+   "title": "PlainReq",
+   "link": "https://www.producthunt.com/products/plainreq",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798076641
+  },
   {
    "title": "Datasette Edit (Datasette Advent Day 23)",
    "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
@@ -707,6 +798,58 @@
    "ts": 1798070012
   },
   {
+   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+   "link": "https://devin.ai/blog/neon-vs-opus",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798069867
+  },
+  {
+   "title": "Ask HN: Books where one page holds what took you years to learn?",
+   "link": "https://news.ycombinator.com/item?id=51028704",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798058958
+  },
+  {
+   "title": "Fastdive",
+   "link": "https://www.producthunt.com/products/fastdive",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798057012
+  },
+  {
+   "title": "Clips Collect",
+   "link": "https://www.producthunt.com/products/clips-collect",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798056160
+  },
+  {
    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
    "link": "https://news.ycombinator.com/item?id=51027707",
    "author": "Hacker News",
@@ -718,6 +861,58 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798053981
+  },
+  {
+   "title": "n8n Werk",
+   "link": "https://www.producthunt.com/products/n8n-io",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798050105
+  },
+  {
+   "title": "Railway Express",
+   "link": "https://www.producthunt.com/products/railway-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798050009
+  },
+  {
+   "title": "Stream My Drone",
+   "link": "https://www.producthunt.com/products/dji-live-bridge",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798049777
+  },
+  {
+   "title": "Flights by The Weather Channel",
+   "link": "https://www.producthunt.com/products/flights-by-the-weather-channel",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798049722
   },
   {
    "title": "1 Hour of Slow German Conversations for Beginners",
@@ -744,6 +939,32 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798048010
+  },
+  {
+   "title": "Roblox Build",
+   "link": "https://www.producthunt.com/products/roblox",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798047863
+  },
+  {
+   "title": "21st",
+   "link": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798047561
   },
   {
    "title": "Shellvetica",
@@ -809,6 +1030,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798033404
+  },
+  {
+   "title": "OpenSurgery",
+   "link": "https://www.producthunt.com/products/opensurgery",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798031999
   },
   {
    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
@@ -941,6 +1175,32 @@
    "ts": 1798007015
   },
   {
+   "title": "ChatGPT Dot for Meetings",
+   "link": "https://www.producthunt.com/products/openai",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798004972
+  },
+  {
+   "title": "Prismfold",
+   "link": "https://www.producthunt.com/products/prismfold",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798003200
+  },
+  {
    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
    "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
    "author": "Hacker News",
@@ -978,32 +1238,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797993666
-  },
-  {
-   "title": "Clint Eastwood has died",
-   "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797990163
-  },
-  {
-   "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-   "link": "https://news.ycombinator.com/item?id=51016411",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797985683
   },
   {
    "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
@@ -1058,19 +1292,6 @@
    "ts": 1797983366
   },
   {
-   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-   "link": "https://mistral.ai/pricing/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797976953
-  },
-  {
    "title": "Bob",
    "link": "https://www.producthunt.com/products/bob-6",
    "author": "Product Hunt",
@@ -1095,32 +1316,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797976692
-  },
-  {
-   "title": "The Blood programming language",
-   "link": "https://github.com/anomalyco/blood",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797971855
-  },
-  {
-   "title": "Verified ZDR",
-   "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797971611
   },
   {
    "title": "Anthropic's best model now comes with a very long naughty list...",
@@ -1331,32 +1526,6 @@
    "ts": 1797922512
   },
   {
-   "title": "String",
-   "link": "https://www.producthunt.com/products/string-3",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797912485
-  },
-  {
-   "title": "Shell",
-   "link": "https://www.producthunt.com/products/shopify",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797902829
-  },
-  {
    "title": "The end of an era",
    "link": "https://www.coryzue.com/writing/the-end-of-an-era/",
    "author": "Cory Zue",
@@ -1422,8 +1591,8 @@
    "ts": 1797883966
   },
   {
-   "title": "Claude Opus 5.6",
-   "link": "https://www.producthunt.com/products/claude",
+   "title": "git.gp",
+   "link": "https://www.producthunt.com/products/git-gp",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1432,33 +1601,7 @@
    "day": "Dec 22",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797883729
-  },
-  {
-   "title": "Google Antigravity Mobile",
-   "link": "https://www.producthunt.com/products/google-antigravity",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797880122
-  },
-  {
-   "title": "tastelab",
-   "link": "https://www.producthunt.com/products/tastelab-2",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797876518
+   "ts": 1797876949
   },
   {
    "title": "The U.S.-China Joint Communiqués Were Not Written in English Alone",
@@ -1474,45 +1617,6 @@
    "ts": 1797874997
   },
   {
-   "title": "ox",
-   "link": "https://www.producthunt.com/products/ox",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797871411
-  },
-  {
-   "title": "Mistral 5",
-   "link": "https://www.producthunt.com/products/mistral-7b",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797868981
-  },
-  {
-   "title": "GPT-Ada",
-   "link": "https://www.producthunt.com/products/openai",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-21",
-   "day": "Dec 21",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797864925
-  },
-  {
    "title": "Year review 2026 回顾",
    "link": "https://blog.est.im/2026/stdout-45",
    "author": "Est",
@@ -1526,19 +1630,6 @@
    "ts": 1797862620
   },
   {
-   "title": "T3 Air",
-   "link": "https://www.producthunt.com/products/t3-air",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-21",
-   "day": "Dec 21",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797859075
-  },
-  {
    "title": "Could Congress End Anonymous Downloads of Open-Weight Models?",
    "link": "https://www.youtube.com/watch?v=-b3RHD7RGl0",
    "author": "Bankless",
@@ -1550,19 +1641,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797852607
-  },
-  {
-   "title": "Flowhow",
-   "link": "https://www.producthunt.com/products/flowhow",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-21",
-   "day": "Dec 21",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797851619
   },
   {
    "title": "人类的未来是 Platonic 主宰的吗？",
@@ -1602,32 +1680,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797828900
-  },
-  {
-   "title": "Pulse Browser",
-   "link": "https://www.producthunt.com/products/rescuetime",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-21",
-   "day": "Dec 21",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797822755
-  },
-  {
-   "title": "Browser use Permission Layer for agents",
-   "link": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-21",
-   "day": "Dec 21",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797808124
   },
   {
    "title": "Onsens versus Geothermal Energy in Japan",
@@ -1693,32 +1745,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797761806
-  },
-  {
-   "title": "TraceX",
-   "link": "https://www.producthunt.com/products/tracex",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-20",
-   "day": "Dec 20",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797758514
-  },
-  {
-   "title": "Statefold",
-   "link": "https://www.producthunt.com/products/statefold-2",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-20",
-   "day": "Dec 20",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797755635
   },
   {
    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
@@ -2814,6 +2840,19 @@
   },
   {
    "title": "白宫的安检有多恶心",
+   "link": "https://b.smallyu.net/2026/12/05/%E7%99%BD%E5%AE%AB%E7%9A%84%E5%AE%89%E6%A3%80%E6%9C%89%E5%A4%9A%E6%81%B6%E5%BF%83/",
+   "author": "smallyu",
+   "source": "smallyu's Blog (B-side)",
+   "feed": "b-smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2026-12-05",
+   "day": "Dec 5",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1796465716
+  },
+  {
+   "title": "白宫的安检有多恶心",
    "link": "https://crazy.smallyu.net/2026/12/05/%E7%99%BD%E5%AE%AB%E7%9A%84%E5%AE%89%E6%A3%80%E6%9C%89%E5%A4%9A%E6%81%B6%E5%BF%83/",
    "author": "smallyu",
    "source": "smallyu's Blog (Unfiltered)",
@@ -3580,19 +3619,6 @@
    "ts": 1795540981
   },
   {
-   "title": "CF40 Research: China’s real estate adjustment may be nearing its end—and its external surplus could stop widening",
-   "link": "https://www.pekingnology.com/p/cf40-research-chinas-real-estate",
-   "author": "Zichen Wang",
-   "source": "Zichen Wang · Pekingnology",
-   "feed": "www-pekingnology-com-feed",
-   "lang": "en",
-   "date": "2026-11-24",
-   "day": "Nov 24",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795534824
-  },
-  {
    "title": "Opus just lost to the last company you'd expect...",
    "link": "https://www.youtube.com/watch?v=jP9yjEDlc4k",
    "author": "Fireship",
@@ -4217,19 +4243,6 @@
    "ts": 1794352296
   },
   {
-   "title": "能夠持續熱愛生活，就是不遺憾的老後",
-   "link": "https://taiwan.chtsai.org/2026/11/10/bu_yihan_de_laohou/",
-   "author": "Chih-Hao Tsai",
-   "source": "Chih-Hao Tsai",
-   "feed": "taiwan-chtsai-org-feed",
-   "lang": "zh",
-   "date": "2026-11-10",
-   "day": "Nov 10",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1794325264
-  },
-  {
    "title": "Dying Is Complicated",
    "link": "https://www.youtube.com/watch?v=fEjvSbI_PT4",
    "author": "Kurzgesagt – In a Nutshell",
@@ -4842,6 +4855,19 @@
   },
   {
    "title": "不要卖二手手机",
+   "link": "https://b.smallyu.net/2026/10/27/%E4%B8%8D%E8%A6%81%E5%8D%96%E4%BA%8C%E6%89%8B%E6%89%8B%E6%9C%BA/",
+   "author": "smallyu",
+   "source": "smallyu's Blog (B-side)",
+   "feed": "b-smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2026-10-27",
+   "day": "Oct 27",
+   "ym": "2026-10",
+   "ym_label": "October 2026",
+   "ts": 1793090442
+  },
+  {
+   "title": "不要卖二手手机",
    "link": "https://crazy.smallyu.net/2026/10/27/%E4%B8%8D%E8%A6%81%E5%8D%96%E4%BA%8C%E6%89%8B%E6%89%8B%E6%9C%BA/",
    "author": "smallyu",
    "source": "smallyu's Blog (Unfiltered)",
@@ -5346,6 +5372,19 @@
    "ym": "2026-10",
    "ym_label": "October 2026",
    "ts": 1791157560
+  },
+  {
+   "title": "穷人生孩子罪孽深重",
+   "link": "https://b.smallyu.net/2026/10/04/%E7%A9%B7%E4%BA%BA%E7%94%9F%E5%AD%A9%E5%AD%90%E7%BD%AA%E5%AD%BD%E6%B7%B1%E9%87%8D/",
+   "author": "smallyu",
+   "source": "smallyu's Blog (B-side)",
+   "feed": "b-smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2026-10-04",
+   "day": "Oct 4",
+   "ym": "2026-10",
+   "ym_label": "October 2026",
+   "ts": 1791123656
   },
   {
    "title": "穷人生孩子罪孽深重",
@@ -6194,6 +6233,19 @@
   },
   {
    "title": "不要买二手手机",
+   "link": "https://b.smallyu.net/2026/09/01/%E4%B8%8D%E8%A6%81%E4%B9%B0%E4%BA%8C%E6%89%8B%E6%89%8B%E6%9C%BA/",
+   "author": "smallyu",
+   "source": "smallyu's Blog (B-side)",
+   "feed": "b-smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2026-09-01",
+   "day": "Sep 1",
+   "ym": "2026-09",
+   "ym_label": "September 2026",
+   "ts": 1788234996
+  },
+  {
+   "title": "不要买二手手机",
    "link": "https://crazy.smallyu.net/2026/09/01/%E4%B8%8D%E8%A6%81%E4%B9%B0%E4%BA%8C%E6%89%8B%E6%89%8B%E6%9C%BA/",
    "author": "smallyu",
    "source": "smallyu's Blog (Unfiltered)",
@@ -6337,6 +6389,19 @@
   },
   {
    "title": "很多女生误以为学习=有价值",
+   "link": "https://b.smallyu.net/2026/08/26/%E5%BE%88%E5%A4%9A%E5%A5%B3%E7%94%9F%E8%AF%AF%E4%BB%A5%E4%B8%BA%E5%AD%A6%E4%B9%A0-%E6%9C%89%E4%BB%B7%E5%80%BC/",
+   "author": "smallyu",
+   "source": "smallyu's Blog (B-side)",
+   "feed": "b-smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2026-08-26",
+   "day": "Aug 26",
+   "ym": "2026-08",
+   "ym_label": "August 2026",
+   "ts": 1787728666
+  },
+  {
+   "title": "很多女生误以为学习=有价值",
    "link": "https://crazy.smallyu.net/2026/08/26/%E5%BE%88%E5%A4%9A%E5%A5%B3%E7%94%9F%E8%AF%AF%E4%BB%A5%E4%B8%BA%E5%AD%A6%E4%B9%A0-%E6%9C%89%E4%BB%B7%E5%80%BC/",
    "author": "smallyu",
    "source": "smallyu's Blog (Unfiltered)",
@@ -6360,6 +6425,19 @@
    "ym": "2026-08",
    "ym_label": "August 2026",
    "ts": 1787547600
+  },
+  {
+   "title": "身家 100 万以下不要娶妻，1000 万以下不要生子",
+   "link": "https://b.smallyu.net/2026/08/24/%E8%BA%AB%E5%AE%B6100%E4%B8%87%E4%BB%A5%E4%B8%8B%E4%B8%8D%E8%A6%81%E7%BB%93%E5%A9%9A%EF%BC%8C1000%E4%B8%87%E4%BB%A5%E4%B8%8B%E4%B8%8D%E8%A6%81%E7%94%9F%E5%AD%90/",
+   "author": "smallyu",
+   "source": "smallyu's Blog (B-side)",
+   "feed": "b-smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2026-08-24",
+   "day": "Aug 24",
+   "ym": "2026-08",
+   "ym_label": "August 2026",
+   "ts": 1787542876
   },
   {
    "title": "身家 100 万以下不要娶妻，1000 万以下不要生子",
@@ -7052,6 +7130,19 @@
   },
   {
    "title": "不要用 hackmd.io",
+   "link": "https://b.smallyu.net/2026/07/21/%E4%B8%8D%E8%A6%81%E7%94%A8hackmd-io/",
+   "author": "smallyu",
+   "source": "smallyu's Blog (B-side)",
+   "feed": "b-smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2026-07-21",
+   "day": "Jul 21",
+   "ym": "2026-07",
+   "ym_label": "July 2026",
+   "ts": 1784631574
+  },
+  {
+   "title": "不要用 hackmd.io",
    "link": "https://crazy.smallyu.net/2026/07/21/%E4%B8%8D%E8%A6%81%E7%94%A8hackmd-io/",
    "author": "smallyu",
    "source": "smallyu's Blog (Unfiltered)",
@@ -7114,6 +7205,19 @@
    "ym": "2026-07",
    "ym_label": "July 2026",
    "ts": 1784340960
+  },
+  {
+   "title": "不要用自动雨伞",
+   "link": "https://b.smallyu.net/2026/07/17/%E4%B8%8D%E8%A6%81%E7%94%A8%E8%87%AA%E5%8A%A8%E9%9B%A8%E4%BC%9E/",
+   "author": "smallyu",
+   "source": "smallyu's Blog (B-side)",
+   "feed": "b-smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2026-07-17",
+   "day": "Jul 17",
+   "ym": "2026-07",
+   "ym_label": "July 2026",
+   "ts": 1784282114
   },
   {
    "title": "不要用自动雨伞",
@@ -7598,6 +7702,19 @@
   },
   {
    "title": "不要 Copy Trading",
+   "link": "https://b.smallyu.net/2026/06/30/%E4%B8%8D%E8%A6%81Copy-Trading/",
+   "author": "smallyu",
+   "source": "smallyu's Blog (B-side)",
+   "feed": "b-smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2026-06-30",
+   "day": "Jun 30",
+   "ym": "2026-06",
+   "ym_label": "June 2026",
+   "ts": 1782803352
+  },
+  {
+   "title": "不要 Copy Trading",
    "link": "https://crazy.smallyu.net/2026/06/30/%E4%B8%8D%E8%A6%81Copy-Trading/",
    "author": "smallyu",
    "source": "smallyu's Blog (Unfiltered)",
@@ -7842,6 +7959,19 @@
    "ym": "2026-06",
    "ym_label": "June 2026",
    "ts": 1781308800
+  },
+  {
+   "title": "不要喝无糖可乐",
+   "link": "https://b.smallyu.net/2026/06/10/%E4%B8%8D%E8%A6%81%E5%96%9D%E6%97%A0%E7%B3%96%E5%8F%AF%E4%B9%90/",
+   "author": "smallyu",
+   "source": "smallyu's Blog (B-side)",
+   "feed": "b-smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2026-06-10",
+   "day": "Jun 10",
+   "ym": "2026-06",
+   "ym_label": "June 2026",
+   "ts": 1781098003
   },
   {
    "title": "不要喝无糖可乐",
@@ -8209,6 +8339,19 @@
   },
   {
    "title": "电影《阿嬷的情书》",
+   "link": "https://b.smallyu.net/2026/05/23/%E7%94%B5%E5%BD%B1%E3%80%8A%E9%98%BF%E5%AC%B7%E7%9A%84%E6%83%85%E4%B9%A6%E3%80%8B/",
+   "author": "smallyu",
+   "source": "smallyu's Blog (B-side)",
+   "feed": "b-smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2026-05-23",
+   "day": "May 23",
+   "ym": "2026-05",
+   "ym_label": "May 2026",
+   "ts": 1779508384
+  },
+  {
+   "title": "电影《阿嬷的情书》",
    "link": "https://crazy.smallyu.net/2026/05/23/%E7%94%B5%E5%BD%B1%E3%80%8A%E9%98%BF%E5%AC%B7%E7%9A%84%E6%83%85%E4%B9%A6%E3%80%8B/",
    "author": "smallyu",
    "source": "smallyu's Blog (Unfiltered)",
@@ -8323,19 +8466,6 @@
    "ym": "2026-05",
    "ym_label": "May 2026",
    "ts": 1778976000
-  },
-  {
-   "title": "为什么买的加密货币一定要去中心化",
-   "link": "https://b.smallyu.net/2026/05/16/%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B9%B0%E7%9A%84%E5%8A%A0%E5%AF%86%E8%B4%A7%E5%B8%81%E4%B8%80%E5%AE%9A%E8%A6%81%E5%8E%BB%E4%B8%AD%E5%BF%83%E5%8C%96/",
-   "author": "smallyu",
-   "source": "smallyu's Blog (B-side)",
-   "feed": "b-smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2026-05-16",
-   "day": "May 16",
-   "ym": "2026-05",
-   "ym_label": "May 2026",
-   "ts": 1778921414
   },
   {
    "title": "创始人手册：打造 AI 原生初创公司",
@@ -9092,19 +9222,6 @@
    "ts": 1775567342
   },
   {
-   "title": "不要用 Claude 的 AI 模型编程",
-   "link": "https://b.smallyu.net/2026/04/07/%E4%B8%8D%E8%A6%81%E7%94%A8Claude%E7%9A%84AI%E6%A8%A1%E5%9E%8B%E7%BC%96%E7%A8%8B/",
-   "author": "smallyu",
-   "source": "smallyu's Blog (B-side)",
-   "feed": "b-smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2026-04-07",
-   "day": "Apr 7",
-   "ym": "2026-04",
-   "ym_label": "April 2026",
-   "ts": 1775563941
-  },
-  {
    "title": "The Increasing Risk of Building in Public",
    "link": "https://thebootstrappedfounder.com/the-increasing-risk-of-building-in-public/",
    "author": "Arvid Kahl",
@@ -9246,19 +9363,6 @@
    "ym": "2026-03",
    "ym_label": "March 2026",
    "ts": 1774222710
-  },
-  {
-   "title": "资本家，打工人，群众",
-   "link": "https://b.smallyu.net/2026/03/23/%E8%B5%84%E6%9C%AC%E5%AE%B6%EF%BC%8C%E6%89%93%E5%B7%A5%E4%BA%BA%EF%BC%8C%E7%BE%A4%E4%BC%97/",
-   "author": "smallyu",
-   "source": "smallyu's Blog (B-side)",
-   "feed": "b-smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2026-03-23",
-   "day": "Mar 23",
-   "ym": "2026-03",
-   "ym_label": "March 2026",
-   "ts": 1774204709
   },
   {
    "title": "How (and why) to take a logarithm of an image",
@@ -9430,19 +9534,6 @@
    "ts": 1772814114
   },
   {
-   "title": "近期思考与结论",
-   "link": "https://b.smallyu.net/2026/03/06/%E8%BF%91%E6%9C%9F%E6%80%9D%E8%80%83%E4%B8%8E%E7%BB%93%E8%AE%BA/",
-   "author": "smallyu",
-   "source": "smallyu's Blog (B-side)",
-   "feed": "b-smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2026-03-06",
-   "day": "Mar 6",
-   "ym": "2026-03",
-   "ym_label": "March 2026",
-   "ts": 1772785607
-  },
-  {
    "title": "Software got weird",
    "link": "https://www.coryzue.com/writing/software-got-weird/",
    "author": "Cory Zue",
@@ -9545,19 +9636,6 @@
    "ym": "2026-02",
    "ym_label": "February 2026",
    "ts": 1772205263
-  },
-  {
-   "title": "很多人以为远程工作是“下限”",
-   "link": "https://b.smallyu.net/2026/02/26/%E5%BE%88%E5%A4%9A%E4%BA%BA%E4%BB%A5%E4%B8%BA%E8%BF%9C%E7%A8%8B%E5%B7%A5%E4%BD%9C%E6%98%AF%E2%80%9C%E4%B8%8B%E9%99%90%E2%80%9D/",
-   "author": "smallyu",
-   "source": "smallyu's Blog (B-side)",
-   "feed": "b-smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2026-02-26",
-   "day": "Feb 26",
-   "ym": "2026-02",
-   "ym_label": "February 2026",
-   "ts": 1772118726
   },
   {
    "title": "“底层人” 对人脉的错误认知",
@@ -9729,19 +9807,6 @@
    "ts": 1770336000
   },
   {
-   "title": "远程 web3 工作溢价的原因",
-   "link": "https://b.smallyu.net/2026/02/04/%E8%BF%9C%E7%A8%8Bweb3%E5%B7%A5%E4%BD%9C%E6%BA%A2%E4%BB%B7%E7%9A%84%E5%8E%9F%E5%9B%A0/",
-   "author": "smallyu",
-   "source": "smallyu's Blog (B-side)",
-   "feed": "b-smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2026-02-04",
-   "day": "Feb 4",
-   "ym": "2026-02",
-   "ym_label": "February 2026",
-   "ts": 1770217452
-  },
-  {
    "title": "默认参数引起的以太坊节点运行错误",
    "link": "https://smallyu.net/2026/02/03/%E9%BB%98%E8%AE%A4%E5%8F%82%E6%95%B0%E5%BC%95%E8%B5%B7%E7%9A%84%E4%BB%A5%E5%A4%AA%E5%9D%8A%E8%8A%82%E7%82%B9%E8%BF%90%E8%A1%8C%E9%94%99%E8%AF%AF/",
    "author": "smallyu",
@@ -9779,19 +9844,6 @@
    "ym": "2026-02",
    "ym_label": "February 2026",
    "ts": 1770076800
-  },
-  {
-   "title": "打工人",
-   "link": "https://b.smallyu.net/2026/02/01/%E6%89%93%E5%B7%A5%E4%BA%BA/",
-   "author": "smallyu",
-   "source": "smallyu's Blog (B-side)",
-   "feed": "b-smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2026-02-01",
-   "day": "Feb 1",
-   "ym": "2026-02",
-   "ym_label": "February 2026",
-   "ts": 1769949161
   },
   {
    "title": "聊聊商业模式——迪士尼",
@@ -9833,19 +9885,6 @@
    "ts": 1769871462
   },
   {
-   "title": "为什么维护人设很难",
-   "link": "https://b.smallyu.net/2026/01/31/%E4%B8%BA%E4%BB%80%E4%B9%88%E7%BB%B4%E6%8A%A4%E4%BA%BA%E8%AE%BE%E5%BE%88%E9%9A%BE/",
-   "author": "smallyu",
-   "source": "smallyu's Blog (B-side)",
-   "feed": "b-smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2026-01-31",
-   "day": "Jan 31",
-   "ym": "2026-01",
-   "ym_label": "January 2026",
-   "ts": 1769792003
-  },
-  {
    "title": "hexo-rs：玩 Vibe Coding",
    "link": "http://catcoding.me/p/hexo-rs/",
    "author": "Yukang",
@@ -9870,19 +9909,6 @@
    "ym": "2026-01",
    "ym_label": "January 2026",
    "ts": 1769781600
-  },
-  {
-   "title": "年终结算的误区",
-   "link": "https://b.smallyu.net/2026/01/29/%E5%B9%B4%E7%BB%88%E7%BB%93%E7%AE%97%E7%9A%84%E8%AF%AF%E5%8C%BA/",
-   "author": "smallyu",
-   "source": "smallyu's Blog (B-side)",
-   "feed": "b-smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2026-01-29",
-   "day": "Jan 29",
-   "ym": "2026-01",
-   "ym_label": "January 2026",
-   "ts": 1769671576
   },
   {
    "title": "不理解为什么有人敢生孩子",
@@ -9924,19 +9950,6 @@
    "ts": 1769490523
   },
   {
-   "title": "硬件钱包与资产安全",
-   "link": "https://b.smallyu.net/2026/01/25/%E7%A1%AC%E4%BB%B6%E9%92%B1%E5%8C%85%E4%B8%8E%E8%B5%84%E4%BA%A7%E5%AE%89%E5%85%A8/",
-   "author": "smallyu",
-   "source": "smallyu's Blog (B-side)",
-   "feed": "b-smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2026-01-25",
-   "day": "Jan 25",
-   "ym": "2026-01",
-   "ym_label": "January 2026",
-   "ts": 1769328280
-  },
-  {
    "title": "The 1% Improvement Myth: Why Customer Conversations Beat Micro-Improvements Every Time",
    "link": "https://thebootstrappedfounder.com/the-1-improvement-myth-why-customer-conversations-beat-micro-improvements-every-time/",
    "author": "Arvid Kahl",
@@ -9948,19 +9961,6 @@
    "ym": "2026-01",
    "ym_label": "January 2026",
    "ts": 1769176800
-  },
-  {
-   "title": "BitDoge",
-   "link": "https://b.smallyu.net/2026/01/20/BitDoge/",
-   "author": "smallyu",
-   "source": "smallyu's Blog (B-side)",
-   "feed": "b-smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2026-01-20",
-   "day": "Jan 20",
-   "ym": "2026-01",
-   "ym_label": "January 2026",
-   "ts": 1768924026
   },
   {
    "title": "The Weird Way Linux Creates Processes",
