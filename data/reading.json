@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 06:54",
+ "updated": "2026-12-24 14:00",
  "languages": [
   {
    "key": "zh",
@@ -533,7 +533,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-veritasium",
@@ -544,7 +544,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ben-eater",
@@ -566,7 +566,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-fireship",
@@ -577,7 +577,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-asianometry",
@@ -599,7 +599,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ai-explained",
@@ -610,7 +610,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-sebastian-lague",
@@ -621,7 +621,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-core-dumped",
@@ -632,7 +632,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-johnny-harris",
@@ -643,7 +643,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-kurzgesagt",
@@ -654,7 +654,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-bankless",
@@ -665,7 +665,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-easy-german",
@@ -676,10 +676,49 @@
    "lang": "de",
    "lang_name": "German",
    "count": 15,
-   "ok": true
+   "ok": false
   }
  ],
  "items": [
+  {
+   "title": "Datasette Edit (Datasette Advent Day 23)",
+   "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798070115
+  },
+  {
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798070012
+  },
+  {
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "link": "https://news.ycombinator.com/item?id=51027707",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798053981
+  },
   {
    "title": "1 Hour of Slow German Conversations for Beginners",
    "link": "https://www.youtube.com/watch?v=N6nCMvY7br0",
@@ -692,6 +731,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798048825
+  },
+  {
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798048010
   },
   {
    "title": "Shellvetica",
@@ -707,6 +759,19 @@
    "ts": 1798046028
   },
   {
+   "title": "Beating optimized CUDA with ordinary Rust",
+   "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798043360
+  },
+  {
    "title": "GLM-5.4 Weights Released",
    "link": "https://huggingface.co/zai-org/GLM-5.4",
    "author": "Hacker News",
@@ -718,6 +783,32 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798036921
+  },
+  {
+   "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+   "link": "https://yle.fi/a/74-20263893",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798034419
+  },
+  {
+   "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+   "link": "https://github.com/erfanzar/inferrex",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798033404
   },
   {
    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
@@ -1045,32 +1136,6 @@
    "ts": 1797970376
   },
   {
-   "title": "Google got Gemini back to the frontier",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797968855
-  },
-  {
-   "title": "Starship Caught",
-   "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797968786
-  },
-  {
    "title": "世界的两半，关于大睡理论",
    "link": "https://innei.in/notes/224",
    "author": "Innei",
@@ -1082,19 +1147,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797968232
-  },
-  {
-   "title": "I do not consent to be governed by AI corporations",
-   "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797967688
   },
   {
    "title": "Things MCP",
@@ -1110,19 +1162,6 @@
    "ts": 1797965974
   },
   {
-   "title": "Ask HN: Are you going to stop using Claude at work?",
-   "link": "https://news.ycombinator.com/item?id=51010756",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797963238
-  },
-  {
    "title": "SpareScope",
    "link": "https://www.producthunt.com/products/sparescope",
    "author": "Product Hunt",
@@ -1134,19 +1173,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797962696
-  },
-  {
-   "title": "Anthropic is speedrunning the \"trust\" problem",
-   "link": "https://news.ycombinator.com/item?id=51010557",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797962400
   },
   {
    "title": "Are the big labs about to eat robotics? – Sergey Levine",
@@ -1186,19 +1212,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797961031
-  },
-  {
-   "title": "Claude Opus 5.6 requires data retention by default",
-   "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797960092
   },
   {
    "title": "Doomsday: What Next, with Marvel Head Kevin Feige",
@@ -1292,19 +1305,6 @@
    "ts": 1797933821
   },
   {
-   "title": "Prohostings",
-   "link": "https://www.producthunt.com/products/prohostings",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797924354
-  },
-  {
    "title": "Playyy",
    "link": "https://www.producthunt.com/products/playyy",
    "author": "Product Hunt",
@@ -1329,6 +1329,32 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797922512
+  },
+  {
+   "title": "String",
+   "link": "https://www.producthunt.com/products/string-3",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-22",
+   "day": "Dec 22",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797912485
+  },
+  {
+   "title": "Shell",
+   "link": "https://www.producthunt.com/products/shopify",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-22",
+   "day": "Dec 22",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797902829
   },
   {
    "title": "The end of an era",
@@ -1409,8 +1435,8 @@
    "ts": 1797883729
   },
   {
-   "title": "Higgsfield Anime Studio",
-   "link": "https://www.producthunt.com/products/higgsfield",
+   "title": "Google Antigravity Mobile",
+   "link": "https://www.producthunt.com/products/google-antigravity",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1419,7 +1445,7 @@
    "day": "Dec 22",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797877863
+   "ts": 1797880122
   },
   {
    "title": "tastelab",
@@ -1448,6 +1474,19 @@
    "ts": 1797874997
   },
   {
+   "title": "ox",
+   "link": "https://www.producthunt.com/products/ox",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-22",
+   "day": "Dec 22",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797871411
+  },
+  {
    "title": "Mistral 5",
    "link": "https://www.producthunt.com/products/mistral-7b",
    "author": "Product Hunt",
@@ -1459,19 +1498,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797868981
-  },
-  {
-   "title": "Matty",
-   "link": "https://www.producthunt.com/products/matty-2",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-21",
-   "day": "Dec 21",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797868612
   },
   {
    "title": "GPT-Ada",
@@ -1513,19 +1539,6 @@
    "ts": 1797859075
   },
   {
-   "title": "Flytrap",
-   "link": "https://www.producthunt.com/products/flytrap-2",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-21",
-   "day": "Dec 21",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797853681
-  },
-  {
    "title": "Could Congress End Anonymous Downloads of Open-Weight Models?",
    "link": "https://www.youtube.com/watch?v=-b3RHD7RGl0",
    "author": "Bankless",
@@ -1539,6 +1552,19 @@
    "ts": 1797852607
   },
   {
+   "title": "Flowhow",
+   "link": "https://www.producthunt.com/products/flowhow",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-21",
+   "day": "Dec 21",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797851619
+  },
+  {
    "title": "人类的未来是 Platonic 主宰的吗？",
    "link": "https://blog.est.im/2026/stdin-26",
    "author": "Est",
@@ -1550,19 +1576,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797843840
-  },
-  {
-   "title": "PitchPop",
-   "link": "https://www.producthunt.com/products/pitchpop",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-21",
-   "day": "Dec 21",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797840563
   },
   {
    "title": "My Year in Sideprojects: 2026",
@@ -2200,19 +2213,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797385913
-  },
-  {
-   "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-   "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797378847
   },
   {
    "title": "The Most Terrifying Virus on Earth",
@@ -4803,10 +4803,10 @@
   },
   {
    "title": "远程工作不要居家",
-   "link": "https://smallyu.net/2026/10/28/%E8%BF%9C%E7%A8%8B%E5%B7%A5%E4%BD%9C%E4%B8%8D%E8%A6%81%E5%B1%85%E5%AE%B6/",
+   "link": "https://b.smallyu.net/2026/10/28/%E8%BF%9C%E7%A8%8B%E5%B7%A5%E4%BD%9C%E4%B8%8D%E8%A6%81%E5%B1%85%E5%AE%B6/",
    "author": "smallyu",
-   "source": "smallyu's Blog",
-   "feed": "smallyu-net-atom-xml",
+   "source": "smallyu's Blog (B-side)",
+   "feed": "b-smallyu-net-atom-xml",
    "lang": "zh",
    "date": "2026-10-28",
    "day": "Oct 28",
@@ -9989,19 +9989,6 @@
    "ts": 1768572000
   },
   {
-   "title": "预测市场比币圈更赌场",
-   "link": "https://b.smallyu.net/2026/01/15/%E9%A2%84%E6%B5%8B%E5%B8%82%E5%9C%BA%E6%AF%94%E5%B8%81%E5%9C%88%E6%9B%B4%E8%B5%8C%E5%9C%BA/",
-   "author": "smallyu",
-   "source": "smallyu's Blog (B-side)",
-   "feed": "b-smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2026-01-15",
-   "day": "Jan 15",
-   "ym": "2026-01",
-   "ym_label": "January 2026",
-   "ts": 1768437823
-  },
-  {
    "title": "周报 #105 - 打破无聊的社会",
    "link": "https://www.pseudoyu.com/posts/weekly_review_105",
    "author": "Pseudoyu",
@@ -10769,19 +10756,6 @@
    "ts": 1760643890
   },
   {
-   "title": "基于 AI 语义执行的 MCP 区块链的设计",
-   "link": "https://smallyu.net/2025/10/13/%E5%9F%BA%E4%BA%8EAI%E8%AF%AD%E4%B9%89%E6%89%A7%E8%A1%8C%E7%9A%84MCP%E5%8C%BA%E5%9D%97%E9%93%BE%E7%9A%84%E8%AE%BE%E8%AE%A1/",
-   "author": "smallyu",
-   "source": "smallyu's Blog",
-   "feed": "smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2025-10-13",
-   "day": "Oct 13",
-   "ym": "2025-10",
-   "ym_label": "October 2025",
-   "ts": 1760347378
-  },
-  {
    "title": "How do aircraft systems communicate?",
    "link": "https://www.youtube.com/watch?v=mhBya3JYteQ",
    "author": "Ben Eater",
@@ -11289,45 +11263,6 @@
    "ts": 1755867600
   },
   {
-   "title": "DeFi 进阶: 闪电贷与套利",
-   "link": "https://smallyu.net/2025/08/21/DeFi%E8%BF%9B%E9%98%B61/",
-   "author": "smallyu",
-   "source": "smallyu's Blog",
-   "feed": "smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2025-08-21",
-   "day": "Aug 21",
-   "ym": "2025-08",
-   "ym_label": "August 2025",
-   "ts": 1755777022
-  },
-  {
-   "title": "DeFi 基础: 借贷与清算",
-   "link": "https://smallyu.net/2025/08/21/DeFi%E5%9F%BA%E7%A1%803/",
-   "author": "smallyu",
-   "source": "smallyu's Blog",
-   "feed": "smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2025-08-21",
-   "day": "Aug 21",
-   "ym": "2025-08",
-   "ym_label": "August 2025",
-   "ts": 1755747858
-  },
-  {
-   "title": "DeFi 基础: 预言机与报价",
-   "link": "https://smallyu.net/2025/08/21/DeFi%E5%9F%BA%E7%A1%802/",
-   "author": "smallyu",
-   "source": "smallyu's Blog",
-   "feed": "smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2025-08-21",
-   "day": "Aug 21",
-   "ym": "2025-08",
-   "ym_label": "August 2025",
-   "ts": 1755746642
-  },
-  {
    "title": "Hotwire Native at Rails World",
    "link": "https://masilotti.com/hotwire-native-at-rails-world/",
    "author": "Joe Masilotti",
@@ -11339,19 +11274,6 @@
    "ym": "2025-08",
    "ym_label": "August 2025",
    "ts": 1755734400
-  },
-  {
-   "title": "DeFi 基础: 理解 AMM 定价机制",
-   "link": "https://smallyu.net/2025/08/20/DeFi%E5%9F%BA%E7%A1%801/",
-   "author": "smallyu",
-   "source": "smallyu's Blog",
-   "feed": "smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2025-08-20",
-   "day": "Aug 20",
-   "ym": "2025-08",
-   "ym_label": "August 2025",
-   "ts": 1755698400
   },
   {
    "title": "You're already in the top 0.1%",
@@ -11497,19 +11419,6 @@
    "ts": 1754137020
   },
   {
-   "title": "对 Psyche Network 项目的分析",
-   "link": "https://smallyu.net/2025/08/01/%E5%AF%B9Psyche-Network%E9%A1%B9%E7%9B%AE%E7%9A%84%E5%88%86%E6%9E%90/",
-   "author": "smallyu",
-   "source": "smallyu's Blog",
-   "feed": "smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2025-08-01",
-   "day": "Aug 1",
-   "ym": "2025-08",
-   "ym_label": "August 2025",
-   "ts": 1754030001
-  },
-  {
    "title": "RailsConf workshop recording and Ruby Friends v1.2",
    "link": "https://masilotti.com/railsconf-workshop-recording/",
    "author": "Joe Masilotti",
@@ -11547,84 +11456,6 @@
    "ym": "2025-07",
    "ym_label": "July 2025",
    "ts": 1753536300
-  },
-  {
-   "title": "continuation教程: 实现抢占式协程调度",
-   "link": "https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B6/",
-   "author": "smallyu",
-   "source": "smallyu's Blog",
-   "feed": "smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2025-07-23",
-   "day": "Jul 23",
-   "ym": "2025-07",
-   "ym_label": "July 2025",
-   "ts": 1753244232
-  },
-  {
-   "title": "continuation 教程: 体验 Racket 语言",
-   "link": "https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B5/",
-   "author": "smallyu",
-   "source": "smallyu's Blog",
-   "feed": "smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2025-07-23",
-   "day": "Jul 23",
-   "ym": "2025-07",
-   "ym_label": "July 2025",
-   "ts": 1753244172
-  },
-  {
-   "title": "continuation 教程: 用 shift/reset 实现协程调度",
-   "link": "https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B4/",
-   "author": "smallyu",
-   "source": "smallyu's Blog",
-   "feed": "smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2025-07-23",
-   "day": "Jul 23",
-   "ym": "2025-07",
-   "ym_label": "July 2025",
-   "ts": 1753244112
-  },
-  {
-   "title": "continuation 教程: 用 call/cc 实现协程调度",
-   "link": "https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B3/",
-   "author": "smallyu",
-   "source": "smallyu's Blog",
-   "feed": "smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2025-07-23",
-   "day": "Jul 23",
-   "ym": "2025-07",
-   "ym_label": "July 2025",
-   "ts": 1753244052
-  },
-  {
-   "title": "continuation 教程: 用 yield 实现协程调度",
-   "link": "https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B2/",
-   "author": "smallyu",
-   "source": "smallyu's Blog",
-   "feed": "smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2025-07-23",
-   "day": "Jul 23",
-   "ym": "2025-07",
-   "ym_label": "July 2025",
-   "ts": 1753243992
-  },
-  {
-   "title": "continuation 教程: 理解 CPS",
-   "link": "https://smallyu.net/2025/07/23/continuation%E6%95%99%E7%A8%8B1/",
-   "author": "smallyu",
-   "source": "smallyu's Blog",
-   "feed": "smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2025-07-23",
-   "day": "Jul 23",
-   "ym": "2025-07",
-   "ym_label": "July 2025",
-   "ts": 1753243932
   },
   {
    "title": "Migrating a ZFS pool from RAIDZ1 to RAIDZ2",
@@ -11913,19 +11744,6 @@
    "ts": 1751068800
   },
   {
-   "title": "Solana 智能合约开发教程 (3)",
-   "link": "https://smallyu.net/2025/06/28/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B3/",
-   "author": "smallyu",
-   "source": "smallyu's Blog",
-   "feed": "smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2025-06-28",
-   "day": "Jun 28",
-   "ym": "2025-06",
-   "ym_label": "June 2025",
-   "ts": 1751040061
-  },
-  {
    "title": "Considerations for New iOS Versions",
    "link": "http://david-smith.org/blog/2025/06/27/requiring-26/",
    "author": "David Smith",
@@ -11952,19 +11770,6 @@
    "ts": 1751000326
   },
   {
-   "title": "Solana 智能合约开发教程 (2)",
-   "link": "https://smallyu.net/2025/06/26/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B2/",
-   "author": "smallyu",
-   "source": "smallyu's Blog",
-   "feed": "smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2025-06-26",
-   "day": "Jun 26",
-   "ym": "2025-06",
-   "ym_label": "June 2025",
-   "ts": 1750917414
-  },
-  {
    "title": "周报 #97 - 日本旅行小记",
    "link": "https://www.pseudoyu.com/posts/weekly_review_97",
    "author": "Pseudoyu",
@@ -11989,19 +11794,6 @@
    "ym": "2025-06",
    "ym_label": "June 2025",
    "ts": 1750809600
-  },
-  {
-   "title": "Solana 智能合约开发教程 (1)",
-   "link": "https://smallyu.net/2025/06/24/Solana%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%85%A5%E9%97%A8%E6%95%99%E7%A8%8B1/",
-   "author": "smallyu",
-   "source": "smallyu's Blog",
-   "feed": "smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2025-06-24",
-   "day": "Jun 24",
-   "ym": "2025-06",
-   "ym_label": "June 2025",
-   "ts": 1750773066
   },
   {
    "title": "富文本框架体验",
@@ -12446,6 +12238,32 @@
    "ts": 1746057600
   },
   {
+   "title": "基于 ZK 的链上身份系统设计",
+   "link": "https://smallyu.net/2025/04/30/%E5%9F%BA%E4%BA%8Ezk-%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E7%9A%84%E9%93%BE%E4%B8%8A%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81%E7%B3%BB%E7%BB%9F%E8%AE%BE%E8%AE%A1/",
+   "author": "smallyu",
+   "source": "smallyu's Blog",
+   "feed": "smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2025-04-30",
+   "day": "Apr 30",
+   "ym": "2025-04",
+   "ym_label": "April 2025",
+   "ts": 1746022734
+  },
+  {
+   "title": "一个 Web3 打赏系统的设计",
+   "link": "https://smallyu.net/2025/04/29/%E5%85%B3%E4%BA%8Eweb3%E6%89%93%E8%B5%8F%E7%B3%BB%E7%BB%9Fgiveme-wtf%E7%9A%84%E8%AE%BE%E8%AE%A1/",
+   "author": "smallyu",
+   "source": "smallyu's Blog",
+   "feed": "smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2025-04-29",
+   "day": "Apr 29",
+   "ym": "2025-04",
+   "ym_label": "April 2025",
+   "ts": 1745926005
+  },
+  {
    "title": "周报 #93 - 婚礼纪录片与失落的电影院",
    "link": "https://www.pseudoyu.com/posts/weekly_review_93",
    "author": "Pseudoyu",
@@ -12550,6 +12368,19 @@
    "ts": 1744465284
   },
   {
+   "title": "鼓吹 Cursor 的人技术能力都差",
+   "link": "https://smallyu.net/2025/04/12/%E9%BC%93%E5%90%B9Cursor%E7%9A%84%E4%BA%BA%E6%8A%80%E6%9C%AF%E8%83%BD%E5%8A%9B%E9%83%BD%E5%B7%AE/",
+   "author": "smallyu",
+   "source": "smallyu's Blog",
+   "feed": "smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2025-04-12",
+   "day": "Apr 12",
+   "ym": "2025-04",
+   "ym_label": "April 2025",
+   "ts": 1744461218
+  },
+  {
    "title": "周报 #90 - OVH 服务器、Coolify 与对 AI Coding 的思考",
    "link": "https://www.pseudoyu.com/posts/weekly_review_90",
    "author": "Pseudoyu",
@@ -12626,6 +12457,19 @@
    "ym": "2025-03",
    "ym_label": "March 2025",
    "ts": 1743206400
+  },
+  {
+   "title": "关于 Code Review 的礼节",
+   "link": "https://smallyu.net/2025/03/25/%E5%85%B3%E4%BA%8E-Code-Review-%E7%9A%84%E7%A4%BC%E8%8A%82/",
+   "author": "smallyu",
+   "source": "smallyu's Blog",
+   "feed": "smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2025-03-25",
+   "day": "Mar 25",
+   "ym": "2025-03",
+   "ym_label": "March 2025",
+   "ts": 1742910343
   },
   {
    "title": "周报 #88 - 方大同、《回留》与人生清单",
@@ -12914,6 +12758,19 @@
    "ts": 1736870459
   },
   {
+   "title": "发行加密货币的最好方式",
+   "link": "https://smallyu.net/2025/01/10/%E5%8F%91%E8%A1%8C%E5%8A%A0%E5%AF%86%E8%B4%A7%E5%B8%81%E7%9A%84%E6%9C%80%E5%A5%BD%E6%96%B9%E5%BC%8F/",
+   "author": "smallyu",
+   "source": "smallyu's Blog",
+   "feed": "smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2025-01-10",
+   "day": "Jan 10",
+   "ym": "2025-01",
+   "ym_label": "January 2025",
+   "ts": 1736440752
+  },
+  {
    "title": "if got, want: A Simple Way to Write Better Go Tests",
    "link": "https://mtlynch.io/if-got-want-improve-go-tests/",
    "author": "Michael Lynch",
@@ -12925,6 +12782,19 @@
    "ym": "2025-01",
    "ym_label": "January 2025",
    "ts": 1736294400
+  },
+  {
+   "title": "所有 BFT 共识的区块链都是中心化的",
+   "link": "https://smallyu.net/2025/01/05/%E6%89%80%E6%9C%89-BFT-%E5%85%B1%E8%AF%86%E7%9A%84%E5%8C%BA%E5%9D%97%E9%93%BE%E9%83%BD%E6%98%AF%E4%B8%AD%E5%BF%83%E5%8C%96%E7%9A%84/",
+   "author": "smallyu",
+   "source": "smallyu's Blog",
+   "feed": "smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2025-01-05",
+   "day": "Jan 5",
+   "ym": "2025-01",
+   "ym_label": "January 2025",
+   "ts": 1736049479
   },
   {
    "title": "My 2024 Year in Review",
@@ -13083,6 +12953,19 @@
    "ts": 1732250156
   },
   {
+   "title": "Restaking 项目的经济难题",
+   "link": "https://smallyu.net/2024/11/18/Restaking%E9%A1%B9%E7%9B%AE%E7%9A%84%E7%BB%8F%E6%B5%8E%E9%9A%BE%E9%A2%98/",
+   "author": "smallyu",
+   "source": "smallyu's Blog",
+   "feed": "smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2024-11-18",
+   "day": "Nov 18",
+   "ym": "2024-11",
+   "ym_label": "November 2024",
+   "ts": 1731942795
+  },
+  {
    "title": "Lessons from my First Exit",
    "link": "https://mtlynch.io/lessons-from-my-first-exit/",
    "author": "Michael Lynch",
@@ -13161,6 +13044,19 @@
    "ts": 1729641600
   },
   {
+   "title": "如何看懂任意区块链项目的技术架构",
+   "link": "https://smallyu.net/2024/10/15/%E7%9C%8B%E6%87%82%E4%BB%BB%E6%84%8F%E5%8C%BA%E5%9D%97%E9%93%BE%E9%A1%B9%E7%9B%AE%E7%9A%84%E6%8A%80%E6%9C%AF%E6%9E%B6%E6%9E%84/",
+   "author": "smallyu",
+   "source": "smallyu's Blog",
+   "feed": "smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2024-10-15",
+   "day": "Oct 15",
+   "ym": "2024-10",
+   "ym_label": "October 2024",
+   "ts": 1729007016
+  },
+  {
    "title": "Ditch your subscription",
    "link": "https://marclou.beehiiv.com/p/ditch-your-subscription",
    "author": "Marc Lou",
@@ -13198,6 +13094,45 @@
    "ym": "2024-09",
    "ym_label": "September 2024",
    "ts": 1726322422
+  },
+  {
+   "title": "为什么不要做以太坊的二次开发",
+   "link": "https://smallyu.net/2024/09/12/%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E8%A6%81%E5%81%9A%E4%BB%A5%E5%A4%AA%E5%9D%8A%E7%9A%84%E4%BA%8C%E6%AC%A1%E5%BC%80%E5%8F%91/",
+   "author": "smallyu",
+   "source": "smallyu's Blog",
+   "feed": "smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2024-09-12",
+   "day": "Sep 12",
+   "ym": "2024-09",
+   "ym_label": "September 2024",
+   "ts": 1726126145
+  },
+  {
+   "title": "为什么不要做智能合约开发和 DeFi 开发",
+   "link": "https://smallyu.net/2024/09/11/%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E8%A6%81%E5%81%9A%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%92%8CDeFi%E5%BC%80%E5%8F%91/",
+   "author": "smallyu",
+   "source": "smallyu's Blog",
+   "feed": "smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2024-09-11",
+   "day": "Sep 11",
+   "ym": "2024-09",
+   "ym_label": "September 2024",
+   "ts": 1726059095
+  },
+  {
+   "title": "PoS 类型的区块链如何处理分叉",
+   "link": "https://smallyu.net/2024/08/22/PoS%E7%B1%BB%E5%9E%8B%E7%9A%84%E5%8C%BA%E5%9D%97%E9%93%BE%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86%E5%88%86%E5%8F%89/",
+   "author": "smallyu",
+   "source": "smallyu's Blog",
+   "feed": "smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2024-08-22",
+   "day": "Aug 22",
+   "ym": "2024-08",
+   "ym_label": "August 2024",
+   "ts": 1724319661
   },
   {
    "title": "Coding Adventure: Sound (and the Fourier Transform)",
@@ -13252,6 +13187,32 @@
    "ts": 1719364382
   },
   {
+   "title": "Ethereum Casper 为什么需要 EIP-7251",
+   "link": "https://smallyu.net/2024/06/09/Ethereum-Casper-%E4%B8%BA%E4%BB%80%E4%B9%88%E9%9C%80%E8%A6%81-EIP-7251/",
+   "author": "smallyu",
+   "source": "smallyu's Blog",
+   "feed": "smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2024-06-09",
+   "day": "Jun 9",
+   "ym": "2024-06",
+   "ym_label": "June 2024",
+   "ts": 1717948637
+  },
+  {
+   "title": "区块链中的 PBFT 不需要第二次投票",
+   "link": "https://smallyu.net/2024/06/03/%E5%8C%BA%E5%9D%97%E9%93%BE%E4%B8%AD%E7%9A%84PBFT%E4%B8%8D%E9%9C%80%E8%A6%81%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%8A%95%E7%A5%A8/",
+   "author": "smallyu",
+   "source": "smallyu's Blog",
+   "feed": "smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2024-06-03",
+   "day": "Jun 3",
+   "ym": "2024-06",
+   "ym_label": "June 2024",
+   "ts": 1717384161
+  },
+  {
    "title": "I Sold TinyPilot, My First Successful Business",
    "link": "https://mtlynch.io/i-sold-tinypilot/",
    "author": "Michael Lynch",
@@ -13276,6 +13237,19 @@
    "ym": "2024-05",
    "ym_label": "May 2024",
    "ts": 1716182760
+  },
+  {
+   "title": "为什么说 PoW 比 PoS 更加去中心化",
+   "link": "https://smallyu.net/2024/04/14/%E4%B8%BA%E4%BB%80%E4%B9%88%E8%AF%B4PoW%E6%AF%94PoS%E6%9B%B4%E5%8A%A0%E5%8E%BB%E4%B8%AD%E5%BF%83%E5%8C%96/",
+   "author": "smallyu",
+   "source": "smallyu's Blog",
+   "feed": "smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2024-04-14",
+   "day": "Apr 14",
+   "ym": "2024-04",
+   "ym_label": "April 2024",
+   "ts": 1713027000
   },
   {
    "title": "Diffusion Models for Video Generation",
@@ -13499,6 +13473,19 @@
    "ts": 1698192000
   },
   {
+   "title": "为什么比特币不用概率加密函数",
+   "link": "https://smallyu.net/2023/10/04/%E4%B8%BA%E4%BB%80%E4%B9%88%E6%AF%94%E7%89%B9%E5%B8%81%E4%B8%8D%E7%94%A8%E6%A6%82%E7%8E%87%E5%8A%A0%E5%AF%86%E5%87%BD%E6%95%B0/",
+   "author": "smallyu",
+   "source": "smallyu's Blog",
+   "feed": "smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2023-10-04",
+   "day": "Oct 4",
+   "ym": "2023-10",
+   "ym_label": "October 2023",
+   "ts": 1696430178
+  },
+  {
    "title": "My solopreneur story: zero to $45K/mo in 2 years",
    "link": "https://news.tonydinh.com/p/my-solopreneur-story-zero-to-45kmo",
    "author": "Tony Dinh",
@@ -13549,6 +13536,19 @@
    "ym": "2023-07",
    "ym_label": "July 2023",
    "ts": 1690805400
+  },
+  {
+   "title": "程序员的 “服从权威” 心理",
+   "link": "https://smallyu.net/2023/07/30/%E7%A8%8B%E5%BA%8F%E5%91%98%E7%9A%84%E2%80%9C%E6%9C%8D%E4%BB%8E%E6%9D%83%E5%A8%81%E2%80%9D%E5%BF%83%E7%90%86/",
+   "author": "smallyu",
+   "source": "smallyu's Blog",
+   "feed": "smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2023-07-30",
+   "day": "Jul 30",
+   "ym": "2023-07",
+   "ym_label": "July 2023",
+   "ts": 1690727734
   },
   {
    "title": "新的里程碑 🎉 独立开发的作品简单简历月收入达到3000元",
