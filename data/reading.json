@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 21:43",
+ "updated": "2026-12-26 06:51",
  "languages": [
   {
    "key": "zh",
@@ -681,6 +681,97 @@
  ],
  "items": [
   {
+   "title": "Sang Baichuan: High-Standard Opening Up Calls for More Transparent Decision-Making",
+   "link": "https://www.pekingnology.com/p/sang-baichuan-high-standard-opening",
+   "author": "Zichen Wang",
+   "source": "Zichen Wang · Pekingnology",
+   "feed": "www-pekingnology-com-feed",
+   "lang": "en",
+   "date": "2026-12-26",
+   "day": "Dec 26",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798237230
+  },
+  {
+   "title": "Freenet 1.0",
+   "link": "https://freenet.org/about/news/freenet-1-0/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-26",
+   "day": "Dec 26",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798221716
+  },
+  {
+   "title": "Pelican brass band Christmas carols",
+   "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798213533
+  },
+  {
+   "title": "Found a backdoor on my NixOS laptop",
+   "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798210750
+  },
+  {
+   "title": "The Grug Brained Developer (2022)",
+   "link": "https://grugbrain.dev/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798205744
+  },
+  {
+   "title": "Opus disagreed with my decisions changed my project and lied about it",
+   "link": "https://twitter.com/ky__zo/status/2136193907243286847",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798202718
+  },
+  {
+   "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+   "link": "https://yle.fi/a/74-20264001",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798199044
+  },
+  {
    "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
    "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
    "author": "Simon Willison",
@@ -785,7 +876,7 @@
    "ts": 1798148551
   },
   {
-   "title": "Hey Mint",
+   "title": "HeyMint",
    "link": "https://www.producthunt.com/products/hey-mint",
    "author": "Product Hunt",
    "source": "Product Hunt",
@@ -1110,45 +1201,6 @@
    "ts": 1798070012
   },
   {
-   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-   "link": "https://devin.ai/blog/neon-vs-opus",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798069867
-  },
-  {
-   "title": "Paged Out Issue #10 [pdf]",
-   "link": "https://pagedout.institute/download/PagedOut_010.pdf",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798059450
-  },
-  {
-   "title": "Ask HN: Books where one page holds what took you years to learn?",
-   "link": "https://news.ycombinator.com/item?id=51028704",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798058958
-  },
-  {
    "title": "Fastdive",
    "link": "https://www.producthunt.com/products/fastdive",
    "author": "Product Hunt",
@@ -1173,32 +1225,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798056160
-  },
-  {
-   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-   "link": "https://news.ycombinator.com/item?id=51027707",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798053981
-  },
-  {
-   "title": "Open-source AI backers are organizing for a Washington fight",
-   "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798053465
   },
   {
    "title": "n8n Werk",
@@ -1357,19 +1383,6 @@
    "ts": 1798009080
   },
   {
-   "title": "Lelu",
-   "link": "https://www.producthunt.com/products/lelu-ai",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798007015
-  },
-  {
    "title": "ChatGPT Dot for Meetings",
    "link": "https://www.producthunt.com/products/chatgpt",
    "author": "Product Hunt",
@@ -1487,6 +1500,19 @@
    "ts": 1797976697
   },
   {
+   "title": "Devin for iPhone and iPad",
+   "link": "https://www.producthunt.com/products/devin-by-cognition",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797976692
+  },
+  {
    "title": "Anthropic's best model now comes with a very long naughty list...",
    "link": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
    "author": "Fireship",
@@ -1524,19 +1550,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797965974
-  },
-  {
-   "title": "SpareScope",
-   "link": "https://www.producthunt.com/products/sparescope",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797962696
   },
   {
    "title": "Are the big labs about to eat robotics? – Sergey Levine",
@@ -1591,19 +1604,6 @@
    "ts": 1797948982
   },
   {
-   "title": "Cherrypick",
-   "link": "https://www.producthunt.com/products/cherrypick-2",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797946196
-  },
-  {
    "title": "HNPeek",
    "link": "https://www.producthunt.com/products/hnpeek",
    "author": "Product Hunt",
@@ -1615,6 +1615,32 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797944228
+  },
+  {
+   "title": "Starship Tracker",
+   "link": "https://www.producthunt.com/products/starship-tracker",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-22",
+   "day": "Dec 22",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797940596
+  },
+  {
+   "title": "MusicXML Singer",
+   "link": "https://www.producthunt.com/products/musicxml-singer",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-22",
+   "day": "Dec 22",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797933821
   },
   {
    "title": "The end of an era",
@@ -2226,19 +2252,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797460660
-  },
-  {
-   "title": "xkcd 3338: Internet Friends",
-   "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797459460
   },
   {
    "title": "Jensen's worst month just got even worse...",
@@ -3409,19 +3422,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1795824000
-  },
-  {
-   "title": "The sins of the parents",
-   "link": "https://www.pekingnology.com/p/the-sins-of-the-parents",
-   "author": "Zichen Wang",
-   "source": "Zichen Wang · Pekingnology",
-   "feed": "www-pekingnology-com-feed",
-   "lang": "en",
-   "date": "2026-11-28",
-   "day": "Nov 28",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795820576
   },
   {
    "title": "An honest conversation about what's happening in AI",
