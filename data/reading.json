@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 06:51",
+ "updated": "2026-12-25 13:57",
  "languages": [
   {
    "key": "zh",
@@ -533,7 +533,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-veritasium",
@@ -544,7 +544,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ben-eater",
@@ -555,7 +555,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-3blue1brown",
@@ -566,7 +566,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-fireship",
@@ -577,7 +577,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-asianometry",
@@ -588,7 +588,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-dwarkesh-patel",
@@ -599,7 +599,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ai-explained",
@@ -610,7 +610,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-sebastian-lague",
@@ -621,7 +621,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-core-dumped",
@@ -632,7 +632,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-johnny-harris",
@@ -643,7 +643,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-kurzgesagt",
@@ -654,7 +654,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-bankless",
@@ -665,7 +665,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-easy-german",
@@ -676,10 +676,36 @@
    "lang": "de",
    "lang_name": "German",
    "count": 15,
-   "ok": true
+   "ok": false
   }
  ],
  "items": [
+  {
+   "title": "科技爱好者周刊（第 425 期）：数学末日",
+   "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
+   "author": "Ruan Yifeng",
+   "source": "Ruan Yifeng's Weblog",
+   "feed": "www-ruanyifeng-com-blog-atom-xml",
+   "lang": "zh",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798158106
+  },
+  {
+   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798153095
+  },
   {
    "title": "What If ASML Needed Beijing’s Permission to Sell Lithography Machines?",
    "link": "https://www.pekingnology.com/p/what-if-asml-needed-beijings-permission",
@@ -705,6 +731,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798142533
+  },
+  {
+   "title": "Backdoor in upstream anacron since Dec 2025",
+   "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798141685
   },
   {
    "title": "Tell HN: Merry Christmas",
@@ -861,6 +900,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798078428
+  },
+  {
+   "title": "你讨厌AI味的文章吗？为什么？",
+   "link": "http://weiwuhui.com/11144.html",
+   "author": "Wei Wuhui",
+   "source": "Wei Wuhui",
+   "feed": "weiwuhui-com-feed",
+   "lang": "zh",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798077120
   },
   {
    "title": "PlainReq",
@@ -1121,19 +1173,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798043360
-  },
-  {
-   "title": "GLM-5.4 Weights Released",
-   "link": "https://huggingface.co/zai-org/GLM-5.4",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798036921
   },
   {
    "title": "OpenSurgery",
@@ -1604,8 +1643,8 @@
    "ts": 1797883966
   },
   {
-   "title": "Suno Studio 2.1",
-   "link": "https://www.producthunt.com/products/suno",
+   "title": "git.gp",
+   "link": "https://www.producthunt.com/products/git-gp",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1614,7 +1653,7 @@
    "day": "Dec 22",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797883181
+   "ts": 1797876949
   },
   {
    "title": "The U.S.-China Joint Communiqués Were Not Written in English Alone",
@@ -2226,19 +2265,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797415225
-  },
-  {
-   "title": "datasette 1.0a49",
-   "link": "https://simonwillison.net/2026/Dec/16/datasette/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-16",
-   "day": "Dec 16",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797399037
   },
   {
    "title": "聊聊 AI 时代里创作型职业的变革",
@@ -2941,19 +2967,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796358913
-  },
-  {
-   "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
-   "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
-   "author": "Ruan Yifeng",
-   "source": "Ruan Yifeng's Weblog",
-   "feed": "www-ruanyifeng-com-blog-atom-xml",
-   "lang": "zh",
-   "date": "2026-12-04",
-   "day": "Dec 4",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796342885
   },
   {
    "title": "2026 年我买到的 36 件好东西",
@@ -5931,19 +5944,6 @@
    "ym": "2026-09",
    "ym_label": "September 2026",
    "ts": 1789363980
-  },
-  {
-   "title": "达里奥 A社与它那份报告",
-   "link": "http://weiwuhui.com/11103.html",
-   "author": "Wei Wuhui",
-   "source": "Wei Wuhui",
-   "feed": "weiwuhui-com-feed",
-   "lang": "zh",
-   "date": "2026-09-14",
-   "day": "Sep 14",
-   "ym": "2026-09",
-   "ym_label": "September 2026",
-   "ts": 1789351200
   },
   {
    "title": "深入理解 AI Infra：量化分析与系统设计",
