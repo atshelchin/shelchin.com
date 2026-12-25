@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 13:57",
+ "updated": "2026-12-25 21:43",
  "languages": [
   {
    "key": "zh",
@@ -533,7 +533,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-veritasium",
@@ -544,7 +544,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-ben-eater",
@@ -555,7 +555,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-3blue1brown",
@@ -566,7 +566,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-fireship",
@@ -577,7 +577,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-asianometry",
@@ -588,7 +588,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-dwarkesh-patel",
@@ -599,7 +599,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-ai-explained",
@@ -610,7 +610,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-sebastian-lague",
@@ -621,7 +621,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-core-dumped",
@@ -632,7 +632,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-johnny-harris",
@@ -643,7 +643,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-kurzgesagt",
@@ -654,7 +654,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-bankless",
@@ -665,7 +665,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-easy-german",
@@ -676,10 +676,62 @@
    "lang": "de",
    "lang_name": "German",
    "count": 15,
-   "ok": false
+   "ok": true
   }
  ],
  "items": [
+  {
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798198314
+  },
+  {
+   "title": "The 6 Biggest Crypto Predictions for 2027",
+   "link": "https://www.youtube.com/watch?v=ftfKShZgCIo",
+   "author": "Bankless",
+   "source": "Bankless",
+   "feed": "youtube-bankless",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798198218
+  },
+  {
+   "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+   "link": "https://twitter.com/wufang40615703/status/2136311263143874671",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798176878
+  },
+  {
+   "title": "Neutrino-2",
+   "link": "https://www.producthunt.com/products/neutrino-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798169106
+  },
   {
    "title": "科技爱好者周刊（第 425 期）：数学末日",
    "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
@@ -705,6 +757,45 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798153095
+  },
+  {
+   "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+   "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798149526
+  },
+  {
+   "title": "A full 0-click AirDrop chain from a TLS bug",
+   "link": "https://calif.io/research/airdrop",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798148551
+  },
+  {
+   "title": "Hey Mint",
+   "link": "https://www.producthunt.com/products/hey-mint",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798146994
   },
   {
    "title": "What If ASML Needed Beijing’s Permission to Sell Lithography Machines?",
@@ -746,6 +837,45 @@
    "ts": 1798141685
   },
   {
+   "title": "Bun 1.5",
+   "link": "https://www.producthunt.com/products/bun-4",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798131598
+  },
+  {
+   "title": "Comilla",
+   "link": "https://www.producthunt.com/products/comilla",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798131354
+  },
+  {
+   "title": "Vercel Drives",
+   "link": "https://www.producthunt.com/products/vercel",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798129367
+  },
+  {
    "title": "Tell HN: Merry Christmas",
    "link": "https://news.ycombinator.com/item?id=51039205",
    "author": "Hacker News",
@@ -770,6 +900,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798126971
+  },
+  {
+   "title": "Apps in ElevenCreative",
+   "link": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798120365
   },
   {
    "title": "OpenAI has banned composing music in Codex",
@@ -835,6 +978,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798111402
+  },
+  {
+   "title": "Sound Generation in ChatGPT and Codex",
+   "link": "https://www.producthunt.com/products/chatgpt",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798108354
   },
   {
    "title": "不完美的改變，勝過「不完美就不對」的偏執",
@@ -1085,7 +1241,7 @@
   },
   {
    "title": "Flights by The Weather Channel",
-   "link": "https://www.producthunt.com/products/flights-by-the-weather-channel",
+   "link": "https://www.producthunt.com/products/the-weather-channel",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1108,19 +1264,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798048825
-  },
-  {
-   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-   "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798048010
   },
   {
    "title": "Roblox Build",
@@ -1149,32 +1292,6 @@
    "ts": 1798047561
   },
   {
-   "title": "Shellvetica",
-   "link": "https://eieio.games/shellvetica/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798046028
-  },
-  {
-   "title": "Beating optimized CUDA with ordinary Rust",
-   "link": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798043360
-  },
-  {
    "title": "OpenSurgery",
    "link": "https://www.producthunt.com/products/opensurgery",
    "author": "Product Hunt",
@@ -1186,6 +1303,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798031999
+  },
+  {
+   "title": "Airgen",
+   "link": "https://www.producthunt.com/products/airgen",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798022978
   },
   {
    "title": "Quoting Boris Cherny",
@@ -1241,7 +1371,7 @@
   },
   {
    "title": "ChatGPT Dot for Meetings",
-   "link": "https://www.producthunt.com/products/openai",
+   "link": "https://www.producthunt.com/products/chatgpt",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1357,19 +1487,6 @@
    "ts": 1797976697
   },
   {
-   "title": "Devin for iPhone and iPad",
-   "link": "https://www.producthunt.com/products/devin-by-cognition",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797976692
-  },
-  {
    "title": "Anthropic's best model now comes with a very long naughty list...",
    "link": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
    "author": "Fireship",
@@ -1474,19 +1591,6 @@
    "ts": 1797948982
   },
   {
-   "title": "Speechless",
-   "link": "https://www.producthunt.com/products/speechless-2",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797947116
-  },
-  {
    "title": "Cherrypick",
    "link": "https://www.producthunt.com/products/cherrypick-2",
    "author": "Product Hunt",
@@ -1511,71 +1615,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797944228
-  },
-  {
-   "title": "Perplexity Search API",
-   "link": "https://www.producthunt.com/products/perplexity-ai",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797943221
-  },
-  {
-   "title": "Starship Tracker",
-   "link": "https://www.producthunt.com/products/starship-tracker",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797940596
-  },
-  {
-   "title": "MusicXML Singer",
-   "link": "https://www.producthunt.com/products/musicxml-singer",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797933821
-  },
-  {
-   "title": "Playyy",
-   "link": "https://www.producthunt.com/products/playyy",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797922896
-  },
-  {
-   "title": "Claude 3D Builds",
-   "link": "https://www.producthunt.com/products/claude",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797922512
   },
   {
    "title": "The end of an era",
@@ -1641,19 +1680,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797883966
-  },
-  {
-   "title": "git.gp",
-   "link": "https://www.producthunt.com/products/git-gp",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797876949
   },
   {
    "title": "The U.S.-China Joint Communiqués Were Not Written in English Alone",
@@ -2226,19 +2252,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797455700
-  },
-  {
-   "title": "California Brown Pelican",
-   "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797438900
   },
   {
    "title": "让AI写代码，有时候还得拦着它",
@@ -4189,19 +4202,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1794595025
-  },
-  {
-   "title": "Crypto Just Failed a Critical Bull Market Test! What's Next?",
-   "link": "https://www.youtube.com/watch?v=h4JhXQoW6kE",
-   "author": "Bankless",
-   "source": "Bankless",
-   "feed": "youtube-bankless",
-   "lang": "en",
-   "date": "2026-11-13",
-   "day": "Nov 13",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1794569401
   },
   {
    "title": "Indonesia’s Mega Rice Failure",
