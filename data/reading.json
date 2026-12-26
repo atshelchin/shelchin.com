@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 13:50",
+ "updated": "2026-12-26 20:58",
  "languages": [
   {
    "key": "zh",
@@ -148,7 +148,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "www-pseudoyu-com-feed-xml",
@@ -236,7 +236,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "www-ixiqin-com-feed",
@@ -533,7 +533,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-veritasium",
@@ -544,7 +544,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-ben-eater",
@@ -555,7 +555,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-3blue1brown",
@@ -577,7 +577,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-asianometry",
@@ -588,7 +588,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-dwarkesh-patel",
@@ -599,7 +599,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-ai-explained",
@@ -610,7 +610,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-sebastian-lague",
@@ -621,7 +621,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-core-dumped",
@@ -632,7 +632,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-johnny-harris",
@@ -643,7 +643,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-kurzgesagt",
@@ -654,7 +654,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-bankless",
@@ -665,7 +665,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-easy-german",
@@ -676,10 +676,23 @@
    "lang": "de",
    "lang_name": "German",
    "count": 15,
-   "ok": false
+   "ok": true
   }
  ],
  "items": [
+  {
+   "title": "Attention is all you need 新解",
+   "link": "https://www.ixiqin.com/2026/12/26/attention-is-all-you-need/",
+   "author": "Bai Huancheng",
+   "source": "Bai Huancheng",
+   "feed": "www-ixiqin-com-feed",
+   "lang": "zh",
+   "date": "2026-12-26",
+   "day": "Dec 26",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798272053
+  },
   {
    "title": "Quoting Sholto Douglas, Anthropic",
    "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
@@ -705,6 +718,58 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798237230
+  },
+  {
+   "title": "End of an Era",
+   "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-26",
+   "day": "Dec 26",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798234197
+  },
+  {
+   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+   "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-26",
+   "day": "Dec 26",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798228711
+  },
+  {
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "link": "https://news.ycombinator.com/item?id=51053147",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-26",
+   "day": "Dec 26",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798228400
+  },
+  {
+   "title": "Google Stitch Skills",
+   "link": "https://www.producthunt.com/products/stitch-by-google",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-26",
+   "day": "Dec 26",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798228132
   },
   {
    "title": "Freenet 1.0",
@@ -746,6 +811,19 @@
    "ts": 1798213533
   },
   {
+   "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+   "link": "https://news.ycombinator.com/item?id=51050528",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798212861
+  },
+  {
    "title": "Found a backdoor on my NixOS laptop",
    "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
    "author": "Hacker News",
@@ -783,6 +861,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798202718
+  },
+  {
+   "title": "Google Flow Agent",
+   "link": "https://www.producthunt.com/products/google-flow",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798202399
   },
   {
    "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
@@ -848,6 +939,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798176878
+  },
+  {
+   "title": "SolidCraft",
+   "link": "https://www.producthunt.com/products/solidcraft",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798172319
   },
   {
    "title": "Neutrino-2",
@@ -1084,32 +1188,6 @@
    "ts": 1798112141
   },
   {
-   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-   "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798111989
-  },
-  {
-   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-   "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798111402
-  },
-  {
    "title": "Sound Generation in ChatGPT and Codex",
    "link": "https://www.producthunt.com/products/chatgpt",
    "author": "Product Hunt",
@@ -1149,19 +1227,6 @@
    "ts": 1798104466
   },
   {
-   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-   "link": "https://www.fermionresearch.com/research/neutrino-2/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798092118
-  },
-  {
    "title": "Skylight",
    "link": "https://www.producthunt.com/products/skylight-5",
    "author": "Product Hunt",
@@ -1173,19 +1238,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798081834
-  },
-  {
-   "title": "A sonnet for another machine",
-   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798078428
   },
   {
    "title": "你讨厌AI味的文章吗？为什么？",
@@ -1251,6 +1303,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798056160
+  },
+  {
+   "title": "Vercel Racing Club",
+   "link": "https://www.producthunt.com/products/vercel",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798054932
   },
   {
    "title": "n8n Werk",
@@ -1342,6 +1407,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798047561
+  },
+  {
+   "title": "Loglane",
+   "link": "https://www.producthunt.com/products/polylane",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798044635
   },
   {
    "title": "OpenSurgery",
@@ -1448,6 +1526,19 @@
    "ts": 1798003200
   },
   {
+   "title": "Second Brain for AI 4.2",
+   "link": "https://www.producthunt.com/products/second-brain-cloudflare",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797999972
+  },
+  {
    "title": "Osaurus for iPhone and iPad",
    "link": "https://www.producthunt.com/products/osaurus",
    "author": "Product Hunt",
@@ -1459,19 +1550,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797996363
-  },
-  {
-   "title": "Snugward",
-   "link": "https://www.producthunt.com/products/snugward",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797993666
   },
   {
    "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
@@ -1539,19 +1617,6 @@
    "ts": 1797976697
   },
   {
-   "title": "Devin for iPhone and iPad",
-   "link": "https://www.producthunt.com/products/devin-by-cognition",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797976692
-  },
-  {
    "title": "Anthropic's best model now comes with a very long naughty list...",
    "link": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
    "author": "Fireship",
@@ -1578,19 +1643,6 @@
    "ts": 1797968232
   },
   {
-   "title": "Things MCP",
-   "link": "https://www.producthunt.com/products/things",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797965974
-  },
-  {
    "title": "Are the big labs about to eat robotics? – Sergey Levine",
    "link": "https://www.youtube.com/watch?v=ZEheHVY89Iw",
    "author": "Dwarkesh Patel",
@@ -1602,19 +1654,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797961541
-  },
-  {
-   "title": "Ideogram 4.6 Layerize",
-   "link": "https://www.producthunt.com/products/ideogram",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797961122
   },
   {
    "title": "Shanghai’s War on Cheap Rides",
@@ -1641,32 +1680,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797948982
-  },
-  {
-   "title": "HNPeek",
-   "link": "https://www.producthunt.com/products/hnpeek",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797944228
-  },
-  {
-   "title": "Starship Tracker",
-   "link": "https://www.producthunt.com/products/starship-tracker",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797940596
   },
   {
    "title": "The end of an era",
@@ -5892,19 +5905,6 @@
    "ym": "2026-09",
    "ym_label": "September 2026",
    "ts": 1789660704
-  },
-  {
-   "title": "四年前梦想的生活与现实的生活之书房篇（2026版）",
-   "link": "https://www.ixiqin.com/2026/09/17/dream-life-and-real-life-in-the-study-2026-edition/",
-   "author": "Bai Huancheng",
-   "source": "Bai Huancheng",
-   "feed": "www-ixiqin-com-feed",
-   "lang": "zh",
-   "date": "2026-09-17",
-   "day": "Sep 17",
-   "ym": "2026-09",
-   "ym_label": "September 2026",
-   "ts": 1789658062
   },
   {
    "title": "What AI Researchers Saw, Before Their Demand to ‘Pace’ AI",
