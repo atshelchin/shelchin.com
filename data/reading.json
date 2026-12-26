@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 06:51",
+ "updated": "2026-12-26 13:50",
  "languages": [
   {
    "key": "zh",
@@ -148,7 +148,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "www-pseudoyu-com-feed-xml",
@@ -236,7 +236,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "www-ixiqin-com-feed",
@@ -533,7 +533,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-veritasium",
@@ -544,7 +544,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ben-eater",
@@ -555,7 +555,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-3blue1brown",
@@ -577,7 +577,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-asianometry",
@@ -588,7 +588,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-dwarkesh-patel",
@@ -599,7 +599,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ai-explained",
@@ -610,7 +610,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-sebastian-lague",
@@ -621,7 +621,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-core-dumped",
@@ -632,7 +632,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-johnny-harris",
@@ -643,7 +643,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-kurzgesagt",
@@ -654,7 +654,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-bankless",
@@ -665,7 +665,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-easy-german",
@@ -676,10 +676,23 @@
    "lang": "de",
    "lang_name": "German",
    "count": 15,
-   "ok": true
+   "ok": false
   }
  ],
  "items": [
+  {
+   "title": "Quoting Sholto Douglas, Anthropic",
+   "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-26",
+   "day": "Dec 26",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798261847
+  },
   {
    "title": "Sang Baichuan: High-Standard Opening Up Calls for More Transparent Decision-Making",
    "link": "https://www.pekingnology.com/p/sang-baichuan-high-standard-opening",
@@ -705,6 +718,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798221716
+  },
+  {
+   "title": "Inference Cooperative",
+   "link": "https://docs.inference.coop/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798213794
   },
   {
    "title": "Pelican brass band Christmas carols",
@@ -796,6 +822,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798198218
+  },
+  {
+   "title": "2026 年度书单",
+   "link": "https://freemind.pluskid.org/books/2026-annual-book-list/",
+   "author": "Chiyuan Zhang",
+   "source": "Chiyuan Zhang · Free Mind",
+   "feed": "freemind-pluskid-org-rss-xml",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798185600
   },
   {
    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
@@ -1188,19 +1227,6 @@
    "ts": 1798070115
   },
   {
-   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-   "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798070012
-  },
-  {
    "title": "Fastdive",
    "link": "https://www.producthunt.com/products/fastdive",
    "author": "Product Hunt",
@@ -1381,6 +1407,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798009080
+  },
+  {
+   "title": "Lelu",
+   "link": "https://www.producthunt.com/products/lelu-ai",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798007015
   },
   {
    "title": "ChatGPT Dot for Meetings",
@@ -1628,19 +1667,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797940596
-  },
-  {
-   "title": "MusicXML Singer",
-   "link": "https://www.producthunt.com/products/musicxml-singer",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-22",
-   "day": "Dec 22",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797933821
   },
   {
    "title": "The end of an era",
@@ -2239,19 +2265,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797461515
-  },
-  {
-   "title": "datasette-enrichments 0.7a0",
-   "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797460660
   },
   {
    "title": "Jensen's worst month just got even worse...",
@@ -6493,7 +6506,7 @@
   },
   {
    "title": "How to not Simulate an Ink Brush",
-   "link": "http://freemind.pluskid.org/technology/how-to-not-simulate-an-ink-brush",
+   "link": "https://freemind.pluskid.org/technology/how-to-not-simulate-an-ink-brush/",
    "author": "Chiyuan Zhang",
    "source": "Chiyuan Zhang · Free Mind",
    "feed": "freemind-pluskid-org-rss-xml",
@@ -6502,7 +6515,7 @@
    "day": "Aug 23",
    "ym": "2026-08",
    "ym_label": "August 2026",
-   "ts": 1787443200
+   "ts": 1787468400
   },
   {
    "title": "Making a square wave square: Breadboard clock part 2",
@@ -6805,7 +6818,7 @@
   },
   {
    "title": "Self-hosting in 2026",
-   "link": "http://freemind.pluskid.org/technology/self-hosting-in-2026",
+   "link": "https://freemind.pluskid.org/technology/self-hosting-in-2026/",
    "author": "Chiyuan Zhang",
    "source": "Chiyuan Zhang · Free Mind",
    "feed": "freemind-pluskid-org-rss-xml",
@@ -6814,7 +6827,7 @@
    "day": "Aug 7",
    "ym": "2026-08",
    "ym_label": "August 2026",
-   "ts": 1786060800
+   "ts": 1786086000
   },
   {
    "title": "OpenTelemetry Tracing for Your FastAPI Application",
@@ -9145,7 +9158,7 @@
   },
   {
    "title": "Hall effect switches & keyboard catch up",
-   "link": "http://freemind.pluskid.org/electronics/hall-effect-switches-keyboard-catch-up",
+   "link": "https://freemind.pluskid.org/electronics/hall-effect-switches-keyboard-catch-up/",
    "author": "Chiyuan Zhang",
    "source": "Chiyuan Zhang · Free Mind",
    "feed": "freemind-pluskid-org-rss-xml",
@@ -9154,7 +9167,7 @@
    "day": "Apr 11",
    "ym": "2026-04",
    "ym_label": "April 2026",
-   "ts": 1775865600
+   "ts": 1775890800
   },
   {
    "title": "使用 GitHub Action 自动更新 SSL 证书",
@@ -9613,7 +9626,7 @@
   },
   {
    "title": "关闭 Disqus 留言系统",
-   "link": "http://freemind.pluskid.org/technology/replace-disqus-with-emoji-reactions",
+   "link": "https://freemind.pluskid.org/technology/replace-disqus-with-emoji-reactions/",
    "author": "Chiyuan Zhang",
    "source": "Chiyuan Zhang · Free Mind",
    "feed": "freemind-pluskid-org-rss-xml",
@@ -9622,7 +9635,7 @@
    "day": "Mar 1",
    "ym": "2026-03",
    "ym_label": "March 2026",
-   "ts": 1772323200
+   "ts": 1772352000
   },
   {
    "title": "The most beautiful formula not enough people understand",
@@ -10106,25 +10119,25 @@
    "ts": 1767186217
   },
   {
+   "title": "2025 日落",
+   "link": "https://freemind.pluskid.org/misc/2025-summary/",
+   "author": "Chiyuan Zhang",
+   "source": "Chiyuan Zhang · Free Mind",
+   "feed": "freemind-pluskid-org-rss-xml",
+   "lang": "en",
+   "date": "2025-12-31",
+   "day": "Dec 31",
+   "ym": "2025-12",
+   "ym_label": "December 2025",
+   "ts": 1767168000
+  },
+  {
    "title": "自由职业第六年 - 2025 年度总结",
    "link": "https://vikingz.me/6-years/",
    "author": "Viking",
    "source": "Viking",
    "feed": "vikingz-me-rss-xml",
    "lang": "zh",
-   "date": "2025-12-31",
-   "day": "Dec 31",
-   "ym": "2025-12",
-   "ym_label": "December 2025",
-   "ts": 1767139200
-  },
-  {
-   "title": "2025 日落",
-   "link": "http://freemind.pluskid.org/misc/2025-summary",
-   "author": "Chiyuan Zhang",
-   "source": "Chiyuan Zhang · Free Mind",
-   "feed": "freemind-pluskid-org-rss-xml",
-   "lang": "en",
    "date": "2025-12-31",
    "day": "Dec 31",
    "ym": "2025-12",
@@ -10185,7 +10198,7 @@
   },
   {
    "title": "2025 年度书单",
-   "link": "http://freemind.pluskid.org/books/2025-annual-book-list",
+   "link": "https://freemind.pluskid.org/books/2025-annual-book-list/",
    "author": "Chiyuan Zhang",
    "source": "Chiyuan Zhang · Free Mind",
    "feed": "freemind-pluskid-org-rss-xml",
@@ -10194,7 +10207,7 @@
    "day": "Dec 25",
    "ym": "2025-12",
    "ym_label": "December 2025",
-   "ts": 1766620800
+   "ts": 1766649600
   },
   {
    "title": "From SimCity 2000 to Ruby on Rails: How Games Sparked My Love of Orchestration",
@@ -12824,7 +12837,7 @@
   },
   {
    "title": "2024 山丘",
-   "link": "http://freemind.pluskid.org/misc/2024-summary",
+   "link": "https://freemind.pluskid.org/misc/2024-summary/",
    "author": "Chiyuan Zhang",
    "source": "Chiyuan Zhang · Free Mind",
    "feed": "freemind-pluskid-org-rss-xml",
@@ -12833,11 +12846,11 @@
    "day": "Dec 30",
    "ym": "2024-12",
    "ym_label": "December 2024",
-   "ts": 1735516800
+   "ts": 1735545600
   },
   {
    "title": "2024 年度游戏总结",
-   "link": "http://freemind.pluskid.org/misc/2024-games",
+   "link": "https://freemind.pluskid.org/misc/2024-games/",
    "author": "Chiyuan Zhang",
    "source": "Chiyuan Zhang · Free Mind",
    "feed": "freemind-pluskid-org-rss-xml",
@@ -12846,11 +12859,11 @@
    "day": "Dec 23",
    "ym": "2024-12",
    "ym_label": "December 2024",
-   "ts": 1734912000
+   "ts": 1734940800
   },
   {
    "title": "2024 年度书单",
-   "link": "http://freemind.pluskid.org/books/2024-annual-book-list",
+   "link": "https://freemind.pluskid.org/books/2024-annual-book-list/",
    "author": "Chiyuan Zhang",
    "source": "Chiyuan Zhang · Free Mind",
    "feed": "freemind-pluskid-org-rss-xml",
@@ -12859,7 +12872,7 @@
    "day": "Dec 20",
    "ym": "2024-12",
    "ym_label": "December 2024",
-   "ts": 1734652800
+   "ts": 1734681600
   },
   {
    "title": "Coding Adventure: Rendering Fluids",
@@ -13380,19 +13393,6 @@
    "ym": "2024-01",
    "ym_label": "January 2024",
    "ts": 1705423501
-  },
-  {
-   "title": "2023 父亲写的散文诗",
-   "link": "http://freemind.pluskid.org/misc/2023-summary",
-   "author": "Chiyuan Zhang",
-   "source": "Chiyuan Zhang · Free Mind",
-   "feed": "freemind-pluskid-org-rss-xml",
-   "lang": "en",
-   "date": "2023-12-31",
-   "day": "Dec 31",
-   "ym": "2023-12",
-   "ym_label": "December 2023",
-   "ts": 1703980800
   },
   {
    "title": "2023 Recap",
