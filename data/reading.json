@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 20:58",
+ "updated": "2026-12-27 05:47",
  "languages": [
   {
    "key": "zh",
@@ -681,6 +681,45 @@
  ],
  "items": [
   {
+   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-27",
+   "day": "Dec 27",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798301959
+  },
+  {
+   "title": "If using Opus 5.6, check your projects and skills with a different provider",
+   "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-26",
+   "day": "Dec 26",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798299182
+  },
+  {
+   "title": "Tell HN: Everyone is building something and no one is using anything",
+   "link": "https://news.ycombinator.com/item?id=51061881",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-26",
+   "day": "Dec 26",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798297846
+  },
+  {
    "title": "Attention is all you need 新解",
    "link": "https://www.ixiqin.com/2026/12/26/attention-is-all-you-need/",
    "author": "Bai Huancheng",
@@ -837,6 +876,19 @@
    "ts": 1798210750
   },
   {
+   "title": "Coinbase Hack – $80M+ Stolen",
+   "link": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798208683
+  },
+  {
    "title": "The Grug Brained Developer (2022)",
    "link": "https://grugbrain.dev/",
    "author": "Hacker News",
@@ -915,6 +967,19 @@
    "ts": 1798198218
   },
   {
+   "title": "datasette-sparklines 0.1",
+   "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798189047
+  },
+  {
    "title": "2026 年度书单",
    "link": "https://freemind.pluskid.org/books/2026-annual-book-list/",
    "author": "Chiyuan Zhang",
@@ -939,6 +1004,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798176878
+  },
+  {
+   "title": "A proposal for a new KDE design system",
+   "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-25",
+   "day": "Dec 25",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798173501
   },
   {
    "title": "SolidCraft",
@@ -1019,7 +1097,7 @@
    "ts": 1798148551
   },
   {
-   "title": "HeyMint",
+   "title": "Hey Mint",
    "link": "https://www.producthunt.com/products/hey-mint",
    "author": "Product Hunt",
    "source": "Product Hunt",
@@ -1110,32 +1188,6 @@
    "ts": 1798129367
   },
   {
-   "title": "Tell HN: Merry Christmas",
-   "link": "https://news.ycombinator.com/item?id=51039205",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798127906
-  },
-  {
-   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-   "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798126971
-  },
-  {
    "title": "Apps in ElevenCreative",
    "link": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
    "author": "Product Hunt",
@@ -1147,45 +1199,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798120365
-  },
-  {
-   "title": "OpenAI has banned composing music in Codex",
-   "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798116471
-  },
-  {
-   "title": "Meta Glasses Banned in the Netherlands",
-   "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798112746
-  },
-  {
-   "title": "Judge bans Meta glasses in the Netherlands",
-   "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798112141
   },
   {
    "title": "Sound Generation in ChatGPT and Codex",
@@ -1487,19 +1500,6 @@
    "ts": 1798009080
   },
   {
-   "title": "Lelu",
-   "link": "https://www.producthunt.com/products/lelu-ai",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798007015
-  },
-  {
    "title": "ChatGPT Dot for Meetings",
    "link": "https://www.producthunt.com/products/chatgpt",
    "author": "Product Hunt",
@@ -1539,8 +1539,8 @@
    "ts": 1797999972
   },
   {
-   "title": "Osaurus for iPhone and iPad",
-   "link": "https://www.producthunt.com/products/osaurus",
+   "title": "Snugward",
+   "link": "https://www.producthunt.com/products/snugward",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1549,7 +1549,7 @@
    "day": "Dec 23",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1797996363
+   "ts": 1797993666
   },
   {
    "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
@@ -1604,19 +1604,6 @@
    "ts": 1797983366
   },
   {
-   "title": "Bob",
-   "link": "https://www.producthunt.com/products/bob-6",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-23",
-   "day": "Dec 23",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797976697
-  },
-  {
    "title": "Anthropic's best model now comes with a very long naughty list...",
    "link": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
    "author": "Fireship",
@@ -1641,6 +1628,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797968232
+  },
+  {
+   "title": "SpareScope",
+   "link": "https://www.producthunt.com/products/sparescope",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-23",
+   "day": "Dec 23",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797962696
   },
   {
    "title": "Are the big labs about to eat robotics? – Sergey Levine",
@@ -1680,6 +1680,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797948982
+  },
+  {
+   "title": "Speechless",
+   "link": "https://www.producthunt.com/products/speechless-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-22",
+   "day": "Dec 22",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1797947116
   },
   {
    "title": "The end of an era",
@@ -2252,19 +2265,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797468162
-  },
-  {
-   "title": "Datasette Enrichments (Datasette Advent Day 16)",
-   "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-17",
-   "day": "Dec 17",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797465255
   },
   {
    "title": "This solution defies* expectations",
