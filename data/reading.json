@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 14:23",
+ "updated": "2026-12-29 06:25",
  "languages": [
   {
    "key": "zh",
@@ -533,7 +533,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-veritasium",
@@ -544,7 +544,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-ben-eater",
@@ -555,7 +555,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-3blue1brown",
@@ -566,7 +566,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-fireship",
@@ -577,7 +577,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-asianometry",
@@ -588,7 +588,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-dwarkesh-patel",
@@ -599,7 +599,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-ai-explained",
@@ -610,7 +610,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-sebastian-lague",
@@ -621,7 +621,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-core-dumped",
@@ -632,7 +632,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-johnny-harris",
@@ -643,7 +643,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-kurzgesagt",
@@ -654,7 +654,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-bankless",
@@ -665,7 +665,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-easy-german",
@@ -676,10 +676,75 @@
    "lang": "de",
    "lang_name": "German",
    "count": 15,
-   "ok": false
+   "ok": true
   }
  ],
  "items": [
+  {
+   "title": "The Shipwreck No One Could Find",
+   "link": "https://www.youtube.com/watch?v=mcLOZrgNmsw",
+   "author": "Cleo Abram",
+   "source": "Cleo Abram",
+   "feed": "youtube-cleo-abram",
+   "lang": "en",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798461914
+  },
+  {
+   "title": "为什么大家不喜欢定投",
+   "link": "https://b.smallyu.net/2026/12/28/%E4%B8%BA%E4%BB%80%E4%B9%88%E5%A4%A7%E5%AE%B6%E4%B8%8D%E5%96%9C%E6%AC%A2%E5%AE%9A%E6%8A%95/",
+   "author": "smallyu",
+   "source": "smallyu's Blog (B-side)",
+   "feed": "b-smallyu-net-atom-xml",
+   "lang": "zh",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798459178
+  },
+  {
+   "title": "Can Ethereum Survive AI and Quantum Computers?",
+   "link": "https://www.youtube.com/watch?v=5kErRoWt6G0",
+   "author": "Bankless",
+   "source": "Bankless",
+   "feed": "youtube-bankless",
+   "lang": "en",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798457408
+  },
+  {
+   "title": "Willow Notetaker for iOS",
+   "link": "https://www.producthunt.com/products/willow-voice",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798440573
+  },
+  {
+   "title": "ZigZag",
+   "link": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798438797
+  },
   {
    "title": "2026 节点：稀缺性迁移",
    "link": "http://www.phodal.com/blog/node-2026/",
@@ -694,7 +759,59 @@
    "ts": 1798428960
   },
   {
-   "title": "Learn German in 2027: 7 Tips from the Easy German Team",
+   "title": "前线部署工程师",
+   "link": "https://wogong.net/books/%E5%89%8D%E7%BA%BF%E9%83%A8%E7%BD%B2%E5%B7%A5%E7%A8%8B%E5%B8%88/",
+   "author": "wogong",
+   "source": "wogong",
+   "feed": "wogong-net-index-xml",
+   "lang": "zh",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798416000
+  },
+  {
+   "title": "Looking Back at 2026",
+   "link": "https://www.youtube.com/watch?v=so5AeaU7srU",
+   "author": "Asianometry",
+   "source": "Asianometry",
+   "feed": "youtube-asianometry",
+   "lang": "en",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798412431
+  },
+  {
+   "title": "Grind",
+   "link": "https://www.producthunt.com/products/grind-4",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798411327
+  },
+  {
+   "title": "Claude Cross-Project Messaging",
+   "link": "https://www.producthunt.com/products/claude",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798396908
+  },
+  {
+   "title": "7 Tips to Learn German in 2027",
    "link": "https://www.youtube.com/watch?v=35ZuF9uAorg",
    "author": "Easy German",
    "source": "Easy German",
@@ -744,6 +861,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798378164
+  },
+  {
+   "title": "visiongrep",
+   "link": "https://www.producthunt.com/products/visiongrep",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-27",
+   "day": "Dec 27",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798375886
   },
   {
    "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
@@ -1487,19 +1617,6 @@
    "ts": 1798077120
   },
   {
-   "title": "PlainReq",
-   "link": "https://www.producthunt.com/products/plainreq",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798076641
-  },
-  {
    "title": "Datasette Edit (Datasette Advent Day 23)",
    "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
    "author": "Simon Willison",
@@ -1513,32 +1630,6 @@
    "ts": 1798070115
   },
   {
-   "title": "Fastdive",
-   "link": "https://www.producthunt.com/products/fastdive",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798057012
-  },
-  {
-   "title": "Clips Collect",
-   "link": "https://www.producthunt.com/products/clips-collect",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798056160
-  },
-  {
    "title": "Vercel Racing Club",
    "link": "https://www.producthunt.com/products/vercel",
    "author": "Product Hunt",
@@ -1550,45 +1641,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798054932
-  },
-  {
-   "title": "n8n Werk",
-   "link": "https://www.producthunt.com/products/n8n-io",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798050105
-  },
-  {
-   "title": "Railway Express",
-   "link": "https://www.producthunt.com/products/railway-2",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798050009
-  },
-  {
-   "title": "Stream My Drone",
-   "link": "https://www.producthunt.com/products/dji-live-bridge",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798049777
   },
   {
    "title": "Flights by The Weather Channel",
@@ -1617,8 +1669,8 @@
    "ts": 1798048825
   },
   {
-   "title": "Roblox Build",
-   "link": "https://www.producthunt.com/products/roblox",
+   "title": "21st",
+   "link": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1627,7 +1679,20 @@
    "day": "Dec 24",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1798047863
+   "ts": 1798047561
+  },
+  {
+   "title": "Loglane",
+   "link": "https://www.producthunt.com/products/polylane",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798044635
   },
   {
    "title": "Quoting Boris Cherny",
@@ -4139,19 +4204,6 @@
    "ts": 1794852503
   },
   {
-   "title": "Elizabeth Warren Gets Another Shot at Crypto",
-   "link": "https://www.youtube.com/watch?v=Vu0XZSz-aj4",
-   "author": "Bankless",
-   "source": "Bankless",
-   "feed": "youtube-bankless",
-   "lang": "en",
-   "date": "2026-11-16",
-   "day": "Nov 16",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1794828607
-  },
-  {
    "title": "黄仁勋事件中 遥遥领先的纽约时报",
    "link": "http://weiwuhui.com/11119.html",
    "author": "Wei Wuhui",
@@ -4995,19 +5047,6 @@
    "ym": "2026-10",
    "ym_label": "October 2026",
    "ts": 1792972800
-  },
-  {
-   "title": "The Lintel Conquest of UNIX",
-   "link": "https://www.youtube.com/watch?v=ksx5g5WvAIw",
-   "author": "Asianometry",
-   "source": "Asianometry",
-   "feed": "youtube-asianometry",
-   "lang": "en",
-   "date": "2026-10-26",
-   "day": "Oct 26",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1792969215
   },
   {
    "title": "去哭下一家丨一周语文（2643）",
@@ -7753,19 +7792,6 @@
    "ts": 1782803352
   },
   {
-   "title": "数字生活 2026Q2",
-   "link": "https://wogong.net/blog/elife2026q2/",
-   "author": "wogong",
-   "source": "wogong",
-   "feed": "wogong-net-index-xml",
-   "lang": "zh",
-   "date": "2026-06-30",
-   "day": "Jun 30",
-   "ym": "2026-06",
-   "ym_label": "June 2026",
-   "ts": 1782777600
-  },
-  {
    "title": "为什么 DM KOL 的 GTM 策略一定是 “对” 的",
    "link": "https://smallyu.net/2026/06/29/%E4%B8%BA%E4%BB%80%E4%B9%88DM-KOL%E7%9A%84GTM%E7%AD%96%E7%95%A5%E4%B8%80%E5%AE%9A%E6%98%AF%E2%80%9C%E5%AF%B9%E2%80%9D%E7%9A%84/",
    "author": "smallyu",
@@ -8271,19 +8297,6 @@
    "ym": "2026-05",
    "ym_label": "May 2026",
    "ts": 1780046191
-  },
-  {
-   "title": "最近大半年的工作",
-   "link": "https://b.smallyu.net/2026/05/27/%E6%9C%80%E8%BF%91%E5%A4%A7%E5%8D%8A%E5%B9%B4%E7%9A%84%E5%B7%A5%E4%BD%9C/",
-   "author": "smallyu",
-   "source": "smallyu's Blog (B-side)",
-   "feed": "b-smallyu-net-atom-xml",
-   "lang": "zh",
-   "date": "2026-05-27",
-   "day": "May 27",
-   "ym": "2026-05",
-   "ym_label": "May 2026",
-   "ts": 1779872416
   },
   {
    "title": "Why Earth Sucks Compared to the Planet Hestia",
@@ -9207,19 +9220,6 @@
    "ym": "2026-04",
    "ym_label": "April 2026",
    "ts": 1775572222
-  },
-  {
-   "title": "The Hardest Problem AI Ever Solved, with Google DeepMind CEO",
-   "link": "https://www.youtube.com/watch?v=C0gErQtnNFE",
-   "author": "Cleo Abram",
-   "source": "Cleo Abram",
-   "feed": "youtube-cleo-abram",
-   "lang": "en",
-   "date": "2026-04-07",
-   "day": "Apr 7",
-   "ym": "2026-04",
-   "ym_label": "April 2026",
-   "ts": 1775567342
   },
   {
    "title": "The Increasing Risk of Building in Public",
