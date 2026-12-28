@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 06:14",
+ "updated": "2026-12-28 14:23",
  "languages": [
   {
    "key": "zh",
@@ -511,7 +511,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 20,
-   "ok": true
+   "ok": false
   },
   {
    "id": "www-producthunt-com-feed",
@@ -533,7 +533,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-veritasium",
@@ -544,7 +544,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ben-eater",
@@ -555,7 +555,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-3blue1brown",
@@ -566,7 +566,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-fireship",
@@ -577,7 +577,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-asianometry",
@@ -588,7 +588,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-dwarkesh-patel",
@@ -599,7 +599,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ai-explained",
@@ -610,7 +610,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-sebastian-lague",
@@ -621,7 +621,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-core-dumped",
@@ -632,7 +632,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-johnny-harris",
@@ -643,7 +643,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-kurzgesagt",
@@ -654,7 +654,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-bankless",
@@ -665,7 +665,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-easy-german",
@@ -676,10 +676,23 @@
    "lang": "de",
    "lang_name": "German",
    "count": 15,
-   "ok": true
+   "ok": false
   }
  ],
  "items": [
+  {
+   "title": "2026 节点：稀缺性迁移",
+   "link": "http://www.phodal.com/blog/node-2026/",
+   "author": "Phodal",
+   "source": "Phodal",
+   "feed": "www-phodal-com-blog-feeds-rss",
+   "lang": "zh",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798428960
+  },
   {
    "title": "Learn German in 2027: 7 Tips from the Easy German Team",
    "link": "https://www.youtube.com/watch?v=35ZuF9uAorg",
@@ -9168,19 +9181,6 @@
    "ym": "2026-04",
    "ym_label": "April 2026",
    "ts": 1775795681
-  },
-  {
-   "title": "Gate First：为你的 Agent Team 构建 Harness 防御体系",
-   "link": "http://www.phodal.com/blog/harness-engineering-gate-first/",
-   "author": "Phodal",
-   "source": "Phodal",
-   "feed": "www-phodal-com-blog-feeds-rss",
-   "lang": "zh",
-   "date": "2026-04-09",
-   "day": "Apr 9",
-   "ym": "2026-04",
-   "ym_label": "April 2026",
-   "ts": 1775727660
   },
   {
    "title": "X 第二次封我的账号",
