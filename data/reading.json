@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 06:25",
+ "updated": "2026-12-29 15:02",
  "languages": [
   {
    "key": "zh",
@@ -511,7 +511,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 20,
-   "ok": false
+   "ok": true
   },
   {
    "id": "www-producthunt-com-feed",
@@ -533,7 +533,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-veritasium",
@@ -544,7 +544,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ben-eater",
@@ -555,7 +555,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-3blue1brown",
@@ -566,7 +566,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-fireship",
@@ -577,7 +577,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-asianometry",
@@ -588,7 +588,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-dwarkesh-patel",
@@ -599,7 +599,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ai-explained",
@@ -610,7 +610,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-sebastian-lague",
@@ -621,7 +621,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-core-dumped",
@@ -632,7 +632,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-johnny-harris",
@@ -643,7 +643,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-kurzgesagt",
@@ -665,7 +665,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-easy-german",
@@ -676,10 +676,153 @@
    "lang": "de",
    "lang_name": "German",
    "count": 15,
-   "ok": true
+   "ok": false
   }
  ],
  "items": [
+  {
+   "title": "Removing a fraud prevention test from Claude",
+   "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-29",
+   "day": "Dec 29",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798507133
+  },
+  {
+   "title": "Fraude – Anthropic Wall of Shame",
+   "link": "https://edison-land.github.io/fraude/?lang=en",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-29",
+   "day": "Dec 29",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798490397
+  },
+  {
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "link": "https://github.com/LayoutXML/Umber-Finch-check",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-29",
+   "day": "Dec 29",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798490216
+  },
+  {
+   "title": "Time to DeClaude",
+   "link": "https://de-claude.net/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-29",
+   "day": "Dec 29",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798490167
+  },
+  {
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-29",
+   "day": "Dec 29",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798488985
+  },
+  {
+   "title": "The Mind of a DeepSeek Engineer",
+   "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-29",
+   "day": "Dec 29",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798487519
+  },
+  {
+   "title": "What will enter the public domain in 2027?",
+   "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-29",
+   "day": "Dec 29",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798486772
+  },
+  {
+   "title": "Major breach of Ansible's official registry",
+   "link": "https://lava.security/blog/ansible-galaxy-compromise",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-29",
+   "day": "Dec 29",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798477254
+  },
+  {
+   "title": "Claymation with Three.js",
+   "link": "https://github.com/fournarin/claymation",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-29",
+   "day": "Dec 29",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798476769
+  },
+  {
+   "title": "OpenSSH 10.7",
+   "link": "https://www.openssh.org/releasenotes.html",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798465303
+  },
+  {
+   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+   "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798463220
+  },
   {
    "title": "The Shipwreck No One Could Find",
    "link": "https://www.youtube.com/watch?v=mcLOZrgNmsw",
@@ -692,6 +835,32 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798461914
+  },
+  {
+   "title": "SomebodyGPT – Humans Replace AI",
+   "link": "https://somebodygpt.com/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798461581
+  },
+  {
+   "title": "Anthropic is stealing researchers' work and banning their accounts?",
+   "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798461377
   },
   {
    "title": "为什么大家不喜欢定投",
@@ -718,6 +887,71 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798457408
+  },
+  {
+   "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798456177
+  },
+  {
+   "title": "I Give Up on Games",
+   "link": "https://ivysly.com/blog/i-give-up-on-games",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798454997
+  },
+  {
+   "title": "U.S. has launched military strike on Cuba",
+   "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798448945
+  },
+  {
+   "title": "US launches airstrikes on Cuba",
+   "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798443571
+  },
+  {
+   "title": "I'm Exhausted",
+   "link": "https://news.ycombinator.com/item?id=51083345",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798443527
   },
   {
    "title": "Willow Notetaker for iOS",
@@ -757,6 +991,45 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798428960
+  },
+  {
+   "title": "Writing Leads to Thinking",
+   "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798426746
+  },
+  {
+   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "link": "https://news.ycombinator.com/item?id=51080871",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798425429
+  },
+  {
+   "title": "我从来没看完过罗振宇的跨年演讲",
+   "link": "http://weiwuhui.com/11149.html",
+   "author": "Wei Wuhui",
+   "source": "Wei Wuhui",
+   "feed": "weiwuhui-com-feed",
+   "lang": "zh",
+   "date": "2026-12-28",
+   "day": "Dec 28",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798424100
   },
   {
    "title": "前线部署工程师",
@@ -824,45 +1097,6 @@
    "ts": 1798394408
   },
   {
-   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-   "link": "http://chunkofcoal.com/posts/gpu-json/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-28",
-   "day": "Dec 28",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798390260
-  },
-  {
-   "title": "Pulling Up the Ladder, Locking Down the Future",
-   "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-27",
-   "day": "Dec 27",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798383758
-  },
-  {
-   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-   "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-27",
-   "day": "Dec 27",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798378164
-  },
-  {
    "title": "visiongrep",
    "link": "https://www.producthunt.com/products/visiongrep",
    "author": "Product Hunt",
@@ -874,19 +1108,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798375886
-  },
-  {
-   "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-   "link": "https://news.ycombinator.com/item?id=51073273",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-27",
-   "day": "Dec 27",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798375719
   },
   {
    "title": "Publishing Git repos with a static site generator",
@@ -915,32 +1136,6 @@
    "ts": 1798372444
   },
   {
-   "title": "New Collision Attacks on SHA-512",
-   "link": "https://eprint.iacr.org/2026/3595",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-27",
-   "day": "Dec 27",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798369856
-  },
-  {
-   "title": "Asahi Linux Progress Linux 7.4",
-   "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-27",
-   "day": "Dec 27",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798366434
-  },
-  {
    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
    "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
    "author": "Simon Willison",
@@ -952,19 +1147,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798365956
-  },
-  {
-   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-   "link": "https://www.nippon.com/en/articles/-/58275",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-27",
-   "day": "Dec 27",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798362999
   },
   {
    "title": "Tower of HN",
@@ -1006,19 +1188,6 @@
    "ts": 1798338039
   },
   {
-   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-   "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-27",
-   "day": "Dec 27",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798315282
-  },
-  {
    "title": "Learning Loop Lab",
    "link": "https://www.producthunt.com/products/learning-loop-lab",
    "author": "Product Hunt",
@@ -1045,19 +1214,6 @@
    "ts": 1798303588
   },
   {
-   "title": "Ask HN: What is with the whole stop reading code posts?",
-   "link": "https://news.ycombinator.com/item?id=51063238",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-27",
-   "day": "Dec 27",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798303337
-  },
-  {
    "title": "Traversal: Remote Desktop",
    "link": "https://www.producthunt.com/products/traversal-remote-desktop",
    "author": "Product Hunt",
@@ -1069,84 +1225,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798303143
-  },
-  {
-   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-27",
-   "day": "Dec 27",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798301959
-  },
-  {
-   "title": "If using Opus 5.6, check your projects and skills with a different provider",
-   "link": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-26",
-   "day": "Dec 26",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798299182
-  },
-  {
-   "title": "Tell HN: Everyone is building something and no one is using anything",
-   "link": "https://news.ycombinator.com/item?id=51061881",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-26",
-   "day": "Dec 26",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798297846
-  },
-  {
-   "title": "The bitter lesson of biology: Compute doesn’t always win",
-   "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-26",
-   "day": "Dec 26",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798296699
-  },
-  {
-   "title": "Simpler, Faster, Alternative to Nix",
-   "link": "https://namios.dev/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-26",
-   "day": "Dec 26",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798290490
-  },
-  {
-   "title": "Lost our home in Georgia to eminent domain for a data center",
-   "link": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-26",
-   "day": "Dec 26",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798290359
   },
   {
    "title": "Reverse API Engineer",
@@ -1227,19 +1305,6 @@
    "ts": 1798261847
   },
   {
-   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-   "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-26",
-   "day": "Dec 26",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798245097
-  },
-  {
    "title": "Sang Baichuan: High-Standard Opening Up Calls for More Transparent Decision-Making",
    "link": "https://www.pekingnology.com/p/sang-baichuan-high-standard-opening",
    "author": "Zichen Wang",
@@ -1251,58 +1316,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798237230
-  },
-  {
-   "title": "End of an Era",
-   "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-26",
-   "day": "Dec 26",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798234197
-  },
-  {
-   "title": "Roughly Here: Finds where you are from network delay alone",
-   "link": "https://roughlyhere.com/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-26",
-   "day": "Dec 26",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798232143
-  },
-  {
-   "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-   "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-26",
-   "day": "Dec 26",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798228711
-  },
-  {
-   "title": "Ask HN: What fiction books have you been reading in 2026?",
-   "link": "https://news.ycombinator.com/item?id=51053147",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-26",
-   "day": "Dec 26",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798228400
   },
   {
    "title": "Google Stitch Skills",
@@ -1591,19 +1604,6 @@
    "ts": 1798089421
   },
   {
-   "title": "Skylight",
-   "link": "https://www.producthunt.com/products/skylight-5",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-24",
-   "day": "Dec 24",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798081834
-  },
-  {
    "title": "你讨厌AI味的文章吗？为什么？",
    "link": "http://weiwuhui.com/11144.html",
    "author": "Wei Wuhui",
@@ -1630,6 +1630,19 @@
    "ts": 1798070115
   },
   {
+   "title": "Fastdive",
+   "link": "https://www.producthunt.com/products/fastdive",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-24",
+   "day": "Dec 24",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798057012
+  },
+  {
    "title": "Vercel Racing Club",
    "link": "https://www.producthunt.com/products/vercel",
    "author": "Product Hunt",
@@ -1643,8 +1656,8 @@
    "ts": 1798054932
   },
   {
-   "title": "Flights by The Weather Channel",
-   "link": "https://www.producthunt.com/products/the-weather-channel",
+   "title": "Stream My Drone",
+   "link": "https://www.producthunt.com/products/dji-live-bridge",
    "author": "Product Hunt",
    "source": "Product Hunt",
    "feed": "www-producthunt-com-feed",
@@ -1653,7 +1666,7 @@
    "day": "Dec 24",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1798049722
+   "ts": 1798049777
   },
   {
    "title": "1 Hour of Slow German Conversations for Beginners",
@@ -4943,19 +4956,6 @@
    "ym": "2026-10",
    "ym_label": "October 2026",
    "ts": 1793232000
-  },
-  {
-   "title": "美国最近火了一个AI，一条全新的反AGI的技术路线",
-   "link": "http://weiwuhui.com/11107.html",
-   "author": "Wei Wuhui",
-   "source": "Wei Wuhui",
-   "feed": "weiwuhui-com-feed",
-   "lang": "zh",
-   "date": "2026-10-28",
-   "day": "Oct 28",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1793196232
   },
   {
    "title": "远程工作不要居家",
