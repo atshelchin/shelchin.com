@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 03:56",
+ "updated": "2026-12-30 14:19",
  "languages": [
   {
    "key": "zh",
@@ -533,7 +533,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-veritasium",
@@ -544,7 +544,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ben-eater",
@@ -555,7 +555,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-3blue1brown",
@@ -566,7 +566,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-fireship",
@@ -577,7 +577,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-asianometry",
@@ -588,7 +588,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-dwarkesh-patel",
@@ -599,7 +599,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ai-explained",
@@ -610,7 +610,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-sebastian-lague",
@@ -621,7 +621,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-core-dumped",
@@ -632,7 +632,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-johnny-harris",
@@ -643,7 +643,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-kurzgesagt",
@@ -654,7 +654,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-bankless",
@@ -665,7 +665,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-easy-german",
@@ -676,10 +676,101 @@
    "lang": "de",
    "lang_name": "German",
    "count": 15,
-   "ok": true
+   "ok": false
   }
  ],
  "items": [
+  {
+   "title": "Jarvis",
+   "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-30",
+   "day": "Dec 30",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798594091
+  },
+  {
+   "title": "Quoting Amos Wenger",
+   "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-30",
+   "day": "Dec 30",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798593563
+  },
+  {
+   "title": "Why is everyone making the same game?",
+   "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-30",
+   "day": "Dec 30",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798582148
+  },
+  {
+   "title": "Ask HN: Best short but information dense books?",
+   "link": "https://news.ycombinator.com/item?id=51109767",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-30",
+   "day": "Dec 30",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798577458
+  },
+  {
+   "title": "Datasette video advent calendar retrospective",
+   "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2026-12-30",
+   "day": "Dec 30",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798575875
+  },
+  {
+   "title": "A 26-year-old glibc bug that gives you root without a password",
+   "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-30",
+   "day": "Dec 30",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798574490
+  },
+  {
+   "title": "Why Anthropic is a bad company",
+   "link": "https://osano.ai/words/anthropic-is-evil",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-30",
+   "day": "Dec 30",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798569308
+  },
   {
    "title": "Poisoned by the cure",
    "link": "https://www.pekingnology.com/p/poisoned-by-the-cure",
@@ -692,6 +783,45 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798567449
+  },
+  {
+   "title": "Europe's Electricity, Live",
+   "link": "https://380kv.eu/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-30",
+   "day": "Dec 30",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798563377
+  },
+  {
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "link": "https://github.com/simeronAI/marlin",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-29",
+   "day": "Dec 29",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798559109
+  },
+  {
+   "title": "1700 rave tapes uploaded to the Internet Archive",
+   "link": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-29",
+   "day": "Dec 29",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798554890
   },
   {
    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
@@ -720,6 +850,19 @@
    "ts": 1798553795
   },
   {
+   "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+   "link": "https://github.com/constantterm/gln",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-29",
+   "day": "Dec 29",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798545502
+  },
+  {
    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
    "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
    "author": "Hacker News",
@@ -744,6 +887,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798542773
+  },
+  {
+   "title": "Times the US military tried to shoot down the planet Venus",
+   "link": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-29",
+   "day": "Dec 29",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798541659
   },
   {
    "title": "先秦键政大成——《道德经》三、四章句",
@@ -928,32 +1084,6 @@
    "ts": 1798490216
   },
   {
-   "title": "Time to DeClaude",
-   "link": "https://de-claude.net/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-29",
-   "day": "Dec 29",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798490167
-  },
-  {
-   "title": "Linux man-pages are no longer maintained due to lack of funding",
-   "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-29",
-   "day": "Dec 29",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798488985
-  },
-  {
    "title": "Stint Browser",
    "link": "https://www.producthunt.com/products/stint",
    "author": "Product Hunt",
@@ -967,19 +1097,6 @@
    "ts": 1798487563
   },
   {
-   "title": "The Mind of a DeepSeek Engineer",
-   "link": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-29",
-   "day": "Dec 29",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798487519
-  },
-  {
    "title": "Geulsoe",
    "link": "https://www.producthunt.com/products/geulsoe",
    "author": "Product Hunt",
@@ -991,58 +1108,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798487209
-  },
-  {
-   "title": "What will enter the public domain in 2027?",
-   "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-29",
-   "day": "Dec 29",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798486772
-  },
-  {
-   "title": "Major breach of Ansible's official registry",
-   "link": "https://lava.security/blog/ansible-galaxy-compromise",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-29",
-   "day": "Dec 29",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798477254
-  },
-  {
-   "title": "Claymation with Three.js",
-   "link": "https://github.com/fournarin/claymation",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-29",
-   "day": "Dec 29",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798476769
-  },
-  {
-   "title": "Geoffrey Hinton wants open weights banned",
-   "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-29",
-   "day": "Dec 29",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798476461
   },
   {
    "title": "SwapCap",
@@ -1095,32 +1160,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798468229
-  },
-  {
-   "title": "OpenSSH 10.7",
-   "link": "https://www.openssh.org/releasenotes.html",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-28",
-   "day": "Dec 28",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798465303
-  },
-  {
-   "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-   "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-28",
-   "day": "Dec 28",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798463220
   },
   {
    "title": "The Shipwreck No One Could Find",
@@ -2345,32 +2384,6 @@
    "ts": 1797579540
   },
   {
-   "title": "llm-openai-via-codex 0.1a1",
-   "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797577813
-  },
-  {
-   "title": "Quoting Gilad Edelman",
-   "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797553647
-  },
-  {
    "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
    "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
    "author": "Ruan Yifeng",
@@ -2395,19 +2408,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797548421
-  },
-  {
-   "title": "UK mountains in the Grand Canyon",
-   "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797546739
   },
   {
    "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
