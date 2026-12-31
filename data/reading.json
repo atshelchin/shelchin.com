@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 14:17",
+ "updated": "2026-12-31 22:38",
  "languages": [
   {
    "key": "zh",
@@ -225,7 +225,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "weiwuhui-com-feed",
@@ -357,7 +357,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": false
+   "ok": true
   },
   {
    "id": "masilotti-com-feed-xml",
@@ -533,7 +533,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-veritasium",
@@ -544,7 +544,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-ben-eater",
@@ -555,7 +555,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-3blue1brown",
@@ -566,7 +566,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-fireship",
@@ -577,7 +577,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-asianometry",
@@ -588,7 +588,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-dwarkesh-patel",
@@ -599,7 +599,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-ai-explained",
@@ -610,7 +610,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-sebastian-lague",
@@ -621,7 +621,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-core-dumped",
@@ -632,7 +632,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-johnny-harris",
@@ -643,7 +643,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-kurzgesagt",
@@ -654,7 +654,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-bankless",
@@ -665,7 +665,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-easy-german",
@@ -676,10 +676,127 @@
    "lang": "de",
    "lang_name": "German",
    "count": 15,
-   "ok": false
+   "ok": true
   }
  ],
  "items": [
+  {
+   "title": "How Chinese citizens see the world in 2026",
+   "link": "https://www.pekingnology.com/p/how-chinese-citizens-see-the-world",
+   "author": "Zichen Wang",
+   "source": "Zichen Wang · Pekingnology",
+   "feed": "www-pekingnology-com-feed",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798722730
+  },
+  {
+   "title": "內容愈來愈漂亮，信任卻愈來愈稀缺：AI 時代的信任危機",
+   "link": "https://taiwan.chtsai.org/2026/12/31/ai_shidai_de_xinren_weiji/",
+   "author": "Chih-Hao Tsai",
+   "source": "Chih-Hao Tsai",
+   "feed": "taiwan-chtsai-org-feed",
+   "lang": "zh",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798720207
+  },
+  {
+   "title": "Tell HN: Happy New Year",
+   "link": "https://news.ycombinator.com/item?id=51130763",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798711884
+  },
+  {
+   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798708593
+  },
+  {
+   "title": "2026 观影总结",
+   "link": "https://blog.douchi.space/2026-watched/?utm_source=rss",
+   "author": "Jiaoyan Douchi",
+   "source": "Jiaoyan Douchi",
+   "feed": "blog-douchi-space-index-xml",
+   "lang": "zh",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798708320
+  },
+  {
+   "title": "Claude Sift Beacon Evidence",
+   "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798707046
+  },
+  {
+   "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+   "link": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798697135
+  },
+  {
+   "title": "Unsloth Creative Studio",
+   "link": "https://www.producthunt.com/products/unsloth",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798689722
+  },
+  {
+   "title": "The Deadliest Radiation Problem No One Knows About",
+   "link": "https://www.youtube.com/watch?v=_lvztttSpS8",
+   "author": "Veritasium",
+   "source": "Veritasium",
+   "feed": "youtube-veritasium",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798683794
+  },
   {
    "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
    "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
@@ -707,7 +824,7 @@
    "ts": 1798676429
   },
   {
-   "title": "NIST – Cryptographic Algorithm Transitions",
+   "title": "Cryptographic Algorithm Transitions",
    "link": "https://csrc.nist.gov/projects/crypto-transitions",
    "author": "Hacker News",
    "source": "Hacker News 300+",
@@ -785,6 +902,19 @@
    "ts": 1798651288
   },
   {
+   "title": "0security",
+   "link": "https://www.producthunt.com/products/0security",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798650110
+  },
+  {
    "title": "Ladybird is now available for Windows",
    "link": "https://ladybird.org/posts/windows-alpha/",
    "author": "Hacker News",
@@ -798,7 +928,7 @@
    "ts": 1798649414
   },
   {
-   "title": "Vegetables are now half as nutritious than 60 years ago",
+   "title": "Vegetables are now half as nutritious than 60 years ago?",
    "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
    "author": "Hacker News",
    "source": "Hacker News 300+",
@@ -850,6 +980,19 @@
    "ts": 1798640109
   },
   {
+   "title": "blood-dav",
+   "link": "https://www.producthunt.com/products/blood-dav",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-30",
+   "day": "Dec 30",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798637927
+  },
+  {
    "title": "Zhou Qiren slams Shanghai’s new ride-hailing regulations",
    "link": "https://www.pekingnology.com/p/zhou-qiren-slams-shanghais-new-ride",
    "author": "Zichen Wang",
@@ -874,6 +1017,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798634662
+  },
+  {
+   "title": "Stem Fission by Meta",
+   "link": "https://www.producthunt.com/products/meta",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-30",
+   "day": "Dec 30",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798632875
   },
   {
    "title": "A list of websites that are closed for the holidays",
@@ -1071,19 +1227,6 @@
    "ts": 1798580114
   },
   {
-   "title": "Ask HN: Best short but information dense books?",
-   "link": "https://news.ycombinator.com/item?id=51109767",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-30",
-   "day": "Dec 30",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798577458
-  },
-  {
    "title": "Datasette video advent calendar retrospective",
    "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
    "author": "Simon Willison",
@@ -1095,32 +1238,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798575875
-  },
-  {
-   "title": "A 26-year-old glibc bug that gives you root without a password",
-   "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-30",
-   "day": "Dec 30",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798574490
-  },
-  {
-   "title": "Why Anthropic is a bad company",
-   "link": "https://osano.ai/words/anthropic-is-evil",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-30",
-   "day": "Dec 30",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798569308
   },
   {
    "title": "Poisoned by the cure",
@@ -1136,17 +1253,17 @@
    "ts": 1798567449
   },
   {
-   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-   "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
+   "title": "Firecrawl People Search",
+   "link": "https://www.producthunt.com/products/extract-by-firecrawl",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
    "lang": "en",
    "date": "2026-12-30",
    "day": "Dec 30",
    "ym": "2026-12",
    "ym_label": "December 2026",
-   "ts": 1798563992
+   "ts": 1798567413
   },
   {
    "title": "Left on README",
@@ -1160,6 +1277,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798561056
+  },
+  {
+   "title": "ActionMeshV2 by Meta",
+   "link": "https://www.producthunt.com/products/meta",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-29",
+   "day": "Dec 29",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798546343
   },
   {
    "title": "Ideogram Canvas",
@@ -1214,19 +1344,6 @@
    "ts": 1798529314
   },
   {
-   "title": "Andromedus",
-   "link": "https://www.producthunt.com/products/andromedus",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-29",
-   "day": "Dec 29",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798529245
-  },
-  {
    "title": "GitHub Copilot Automations for JetBrains",
    "link": "https://www.producthunt.com/products/github-copilot",
    "author": "Product Hunt",
@@ -1264,32 +1381,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798525407
-  },
-  {
-   "title": "NVIDIA Open Computer Agent (NOCA)",
-   "link": "https://www.producthunt.com/products/nvidia",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-29",
-   "day": "Dec 29",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798518780
-  },
-  {
-   "title": "Step Code",
-   "link": "https://www.producthunt.com/products/step-3-5-flash",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-29",
-   "day": "Dec 29",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798513567
   },
   {
    "title": "Rimlet",
@@ -1383,19 +1474,6 @@
    "ts": 1798468367
   },
   {
-   "title": "Cloudy",
-   "link": "https://www.producthunt.com/products/cloudy-7",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-28",
-   "day": "Dec 28",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798468229
-  },
-  {
    "title": "Tencent Hy Hypa",
    "link": "https://www.producthunt.com/products/hunyuan-a13b",
    "author": "Product Hunt",
@@ -1459,32 +1537,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798457408
-  },
-  {
-   "title": "ClipStyles",
-   "link": "https://www.producthunt.com/products/clipstyles",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-28",
-   "day": "Dec 28",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798456944
-  },
-  {
-   "title": "Jife for Google TV",
-   "link": "https://www.producthunt.com/products/jife",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-28",
-   "day": "Dec 28",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798450253
   },
   {
    "title": "先秦键政大成——《道德经》一、二章句",
@@ -3073,19 +3125,6 @@
    "ts": 1796545200
   },
   {
-   "title": "A Spring Borrowed from the Future",
-   "link": "https://www.pekingnology.com/p/a-spring-borrowed-from-the-future",
-   "author": "Zichen Wang",
-   "source": "Zichen Wang · Pekingnology",
-   "feed": "www-pekingnology-com-feed",
-   "lang": "en",
-   "date": "2026-12-06",
-   "day": "Dec 6",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796533466
-  },
-  {
    "title": "黄仁勋：我从不搞末位淘汰",
    "link": "https://blog.est.im/2026/stdin-24",
    "author": "Est",
@@ -4217,19 +4256,6 @@
    "ts": 1794933796
   },
   {
-   "title": "台南，是一座適合一起走路的城市",
-   "link": "https://taiwan.chtsai.org/2026/11/17/tainan_yiqi_zoulu/",
-   "author": "Chih-Hao Tsai",
-   "source": "Chih-Hao Tsai",
-   "feed": "taiwan-chtsai-org-feed",
-   "lang": "zh",
-   "date": "2026-11-17",
-   "day": "Nov 17",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1794907157
-  },
-  {
    "title": "AIs might overthrow the government within a year – Paul Christiano",
    "link": "https://www.youtube.com/watch?v=SyHM5hNPAEo",
    "author": "Dwarkesh Patel",
@@ -4943,19 +4969,6 @@
    "ym": "2026-10",
    "ym_label": "October 2026",
    "ts": 1793286671
-  },
-  {
-   "title": "一些近期改善睡眠质量的尝试",
-   "link": "https://blog.douchi.space/sleep-env-improvement/?utm_source=rss",
-   "author": "Jiaoyan Douchi",
-   "source": "Jiaoyan Douchi",
-   "feed": "blog-douchi-space-index-xml",
-   "lang": "zh",
-   "date": "2026-10-29",
-   "day": "Oct 29",
-   "ym": "2026-10",
-   "ym_label": "October 2026",
-   "ts": 1793254740
   },
   {
    "title": "2026 年，我的 21 条 AI Coding 最佳实践",
@@ -8141,19 +8154,6 @@
    "ym": "2026-06",
    "ym_label": "June 2026",
    "ts": 1780704000
-  },
-  {
-   "title": "Something is jamming GPS over Europe. Here's what we found",
-   "link": "https://www.youtube.com/watch?v=tz23G_UXCGA",
-   "author": "Veritasium",
-   "source": "Veritasium",
-   "feed": "youtube-veritasium",
-   "lang": "en",
-   "date": "2026-06-05",
-   "day": "Jun 5",
-   "ym": "2026-06",
-   "ym_label": "June 2026",
-   "ts": 1780643357
   },
   {
    "title": "被 AI 工具裹挟的程序员",
