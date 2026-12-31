@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 03:29",
+ "updated": "2026-12-31 14:17",
  "languages": [
   {
    "key": "zh",
@@ -225,7 +225,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "weiwuhui-com-feed",
@@ -357,7 +357,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "masilotti-com-feed-xml",
@@ -533,7 +533,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-veritasium",
@@ -544,7 +544,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ben-eater",
@@ -555,7 +555,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-3blue1brown",
@@ -566,7 +566,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-fireship",
@@ -577,7 +577,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-asianometry",
@@ -588,7 +588,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-dwarkesh-patel",
@@ -599,7 +599,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ai-explained",
@@ -610,7 +610,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-sebastian-lague",
@@ -621,7 +621,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-core-dumped",
@@ -632,7 +632,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-johnny-harris",
@@ -643,7 +643,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-kurzgesagt",
@@ -654,7 +654,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-bankless",
@@ -665,7 +665,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-easy-german",
@@ -676,10 +676,114 @@
    "lang": "de",
    "lang_name": "German",
    "count": 15,
-   "ok": true
+   "ok": false
   }
  ],
  "items": [
+  {
+   "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+   "link": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798679672
+  },
+  {
+   "title": "China’s new food delivery rules: an early warning revisited",
+   "link": "https://www.pekingnology.com/p/chinas-new-food-delivery-rules-an",
+   "author": "Zichen Wang",
+   "source": "Zichen Wang · Pekingnology",
+   "feed": "www-pekingnology-com-feed",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798676429
+  },
+  {
+   "title": "NIST – Cryptographic Algorithm Transitions",
+   "link": "https://csrc.nist.gov/projects/crypto-transitions",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798670852
+  },
+  {
+   "title": "《第一序列》书评",
+   "link": "https://yanlinlin.cn/2026/12/31/di-yi-xu-lie-review/",
+   "author": "Yan Linlin",
+   "source": "Yan Linlin",
+   "feed": "yanlinlin-cn-index-xml",
+   "lang": "zh",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798668600
+  },
+  {
+   "title": "RSS is the modern web at a more sensible pace",
+   "link": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798661543
+  },
+  {
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798654174
+  },
+  {
+   "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+   "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798653153
+  },
+  {
+   "title": "Down the USB-C rabbit hole",
+   "link": "https://chuck.is/usb-c/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798651288
+  },
   {
    "title": "Ladybird is now available for Windows",
    "link": "https://ladybird.org/posts/windows-alpha/",
@@ -694,6 +798,19 @@
    "ts": 1798649414
   },
   {
+   "title": "Vegetables are now half as nutritious than 60 years ago",
+   "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798648722
+  },
+  {
    "title": "How LLMs work, an intuitive and visual guide",
    "link": "https://www.jonathanlhuang.com/llms/",
    "author": "Hacker News",
@@ -705,6 +822,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798648709
+  },
+  {
+   "title": "Shrooms.md – recreational drugs for your agent",
+   "link": "https://github.com/xraymemory/shrooms.md",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798648475
   },
   {
    "title": "'I'd like to speak to a human.' In California, that will soon be a right",
@@ -746,7 +876,7 @@
    "ts": 1798634662
   },
   {
-   "title": "Show HN: Websites that closed for the holidays for security reasons",
+   "title": "A list of websites that are closed for the holidays",
    "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
    "author": "Hacker News",
    "source": "Hacker News 300+",
@@ -770,6 +900,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798615560
+  },
+  {
+   "title": "Beating Neural Nets with Code",
+   "link": "https://trinkle23897.github.io/beating-neural-nets/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-30",
+   "day": "Dec 30",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798612519
   },
   {
    "title": "AI USB Hub",
@@ -1006,19 +1149,6 @@
    "ts": 1798563992
   },
   {
-   "title": "Europe's Electricity, Live",
-   "link": "https://380kv.eu/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-30",
-   "day": "Dec 30",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798563377
-  },
-  {
    "title": "Left on README",
    "link": "https://www.producthunt.com/products/left-on-readme",
    "author": "Product Hunt",
@@ -1030,110 +1160,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798561056
-  },
-  {
-   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-   "link": "https://github.com/simeronAI/marlin",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-29",
-   "day": "Dec 29",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798559109
-  },
-  {
-   "title": "The next wave of software innovation will come from removing layers",
-   "link": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-29",
-   "day": "Dec 29",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798558436
-  },
-  {
-   "title": "1700 rave tapes uploaded to the Internet Archive",
-   "link": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-29",
-   "day": "Dec 29",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798554890
-  },
-  {
-   "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
-   "link": "https://twitter.com/dennisivy11/status/2137618379943084101",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-29",
-   "day": "Dec 29",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798554414
-  },
-  {
-   "title": "Unauthorized exfiltration from a testing environment",
-   "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-29",
-   "day": "Dec 29",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798553795
-  },
-  {
-   "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-   "link": "https://github.com/constantterm/gln",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-29",
-   "day": "Dec 29",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798545502
-  },
-  {
-   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-   "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-29",
-   "day": "Dec 29",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798544266
-  },
-  {
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-29",
-   "day": "Dec 29",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798542773
   },
   {
    "title": "Ideogram Canvas",
@@ -3175,19 +3201,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796383833
-  },
-  {
-   "title": "How Chinese Commentators View the U.S. Congressional Grilling of Jensen Huang",
-   "link": "https://www.pekingnology.com/p/how-chinese-commentators-view-the",
-   "author": "Zichen Wang",
-   "source": "Zichen Wang · Pekingnology",
-   "feed": "www-pekingnology-com-feed",
-   "lang": "en",
-   "date": "2026-12-04",
-   "day": "Dec 4",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796381162
   },
   {
    "title": "深度思考的框架",
@@ -7634,19 +7647,6 @@
    "ym": "2026-07",
    "ym_label": "July 2026",
    "ts": 1783296000
-  },
-  {
-   "title": "地铁站的马赛克墙，究竟是随机还是有序？",
-   "link": "https://yanlinlin.cn/2026/07/05/is-the-pattern-random/",
-   "author": "Yan Linlin",
-   "source": "Yan Linlin",
-   "feed": "yanlinlin-cn-index-xml",
-   "lang": "zh",
-   "date": "2026-07-05",
-   "day": "Jul 5",
-   "ym": "2026-07",
-   "ym_label": "July 2026",
-   "ts": 1783215000
   },
   {
    "title": "分享一个 Polymarket 的 BTC 5分钟策略",
