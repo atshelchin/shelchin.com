@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 07:34",
+ "updated": "2027-01-01 14:50",
  "languages": [
   {
    "key": "zh",
@@ -280,7 +280,7 @@
    "lang": "zh",
    "lang_name": "Chinese",
    "count": 10,
-   "ok": true
+   "ok": false
   },
   {
    "id": "yanlinlin-cn-index-xml",
@@ -533,7 +533,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-veritasium",
@@ -544,7 +544,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ben-eater",
@@ -555,7 +555,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-3blue1brown",
@@ -566,7 +566,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-fireship",
@@ -577,7 +577,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-asianometry",
@@ -588,7 +588,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-dwarkesh-patel",
@@ -599,7 +599,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ai-explained",
@@ -610,7 +610,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-sebastian-lague",
@@ -621,7 +621,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-core-dumped",
@@ -632,7 +632,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-johnny-harris",
@@ -643,7 +643,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-kurzgesagt",
@@ -654,7 +654,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-bankless",
@@ -665,7 +665,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-easy-german",
@@ -676,10 +676,75 @@
    "lang": "de",
    "lang_name": "German",
    "count": 15,
-   "ok": true
+   "ok": false
   }
  ],
  "items": [
+  {
+   "title": "2027 开年就折腾",
+   "link": "https://blog.est.im/2027/stdout01",
+   "author": "Est",
+   "source": "Est's Blog",
+   "feed": "feeds-feedburner-com-initiative",
+   "lang": "zh",
+   "date": "2027-01-01",
+   "day": "Jan 1",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798774500
+  },
+  {
+   "title": "Quoting Ben Collins",
+   "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2027-01-01",
+   "day": "Jan 1",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798767552
+  },
+  {
+   "title": "unkernel",
+   "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2027-01-01",
+   "day": "Jan 1",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798760859
+  },
+  {
+   "title": "What do people do all day?",
+   "link": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2027-01-01",
+   "day": "Jan 1",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798760718
+  },
+  {
+   "title": "Grok 5 and River-1-Base",
+   "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2027-01-01",
+   "day": "Jan 1",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798760016
+  },
   {
    "title": "My 2026 Year in Review",
    "link": "https://adamfortuna.com/my-2026-year-in-review",
@@ -694,6 +759,32 @@
    "ts": 1798759025
   },
   {
+   "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "link": "https://news.ycombinator.com/item?id=51139671",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2027-01-01",
+   "day": "Jan 1",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798756382
+  },
+  {
+   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+   "link": "https://twitter.com/thdxr/status/2138493207973376212",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2027-01-01",
+   "day": "Jan 1",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798751555
+  },
+  {
    "title": "Grok 5",
    "link": "https://spacexsi.com/news/grok-5",
    "author": "Hacker News",
@@ -705,6 +796,19 @@
    "ym": "2027-01",
    "ym_label": "January 2027",
    "ts": 1798749819
+  },
+  {
+   "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+   "link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2027-01-01",
+   "day": "Jan 1",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798743634
   },
   {
    "title": "River-1-Base: 2.66T-parameter open-weight model",
@@ -824,6 +928,19 @@
    "ts": 1798720207
   },
   {
+   "title": "Performance Prompts",
+   "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798719339
+  },
+  {
    "title": "Tell HN: Happy New Year",
    "link": "https://news.ycombinator.com/item?id=51130763",
    "author": "Hacker News",
@@ -876,6 +993,19 @@
    "ts": 1798707046
   },
   {
+   "title": "2026 山海不说话",
+   "link": "https://freemind.pluskid.org/misc/2026-summary/",
+   "author": "Chiyuan Zhang",
+   "source": "Chiyuan Zhang · Free Mind",
+   "feed": "freemind-pluskid-org-rss-xml",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798704000
+  },
+  {
    "title": "WhatsApp's metadata collection undermines end-to-end encryption",
    "link": "https://symbolic.software/blog/2026-12-30-whatsapp/",
    "author": "Hacker News",
@@ -913,6 +1043,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798683794
+  },
+  {
+   "title": "不要让AI替你干活 而是和它一起干活",
+   "link": "http://weiwuhui.com/11151.html",
+   "author": "Wei Wuhui",
+   "source": "Wei Wuhui",
+   "feed": "weiwuhui-com-feed",
+   "lang": "zh",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798682400
   },
   {
    "title": "Computer, Please",
@@ -993,45 +1136,6 @@
    "ts": 1798661543
   },
   {
-   "title": "SpaceX used Anthropic AI to train Grok",
-   "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-31",
-   "day": "Dec 31",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798654174
-  },
-  {
-   "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-   "link": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-31",
-   "day": "Dec 31",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798653153
-  },
-  {
-   "title": "Down the USB-C rabbit hole",
-   "link": "https://chuck.is/usb-c/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-31",
-   "day": "Dec 31",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798651288
-  },
-  {
    "title": "0security",
    "link": "https://www.producthunt.com/products/0security",
    "author": "Product Hunt",
@@ -1043,32 +1147,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798650110
-  },
-  {
-   "title": "Ladybird is now available for Windows",
-   "link": "https://ladybird.org/posts/windows-alpha/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-31",
-   "day": "Dec 31",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798649414
-  },
-  {
-   "title": "Vegetables are now half as nutritious than 60 years ago?",
-   "link": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-31",
-   "day": "Dec 31",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798648722
   },
   {
    "title": "blood-dav",
@@ -1422,6 +1500,32 @@
    "ts": 1798518780
   },
   {
+   "title": "Step Code",
+   "link": "https://www.producthunt.com/products/step-3-5-flash",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-29",
+   "day": "Dec 29",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798513567
+  },
+  {
+   "title": "Rimlet",
+   "link": "https://www.producthunt.com/products/rimlet",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-29",
+   "day": "Dec 29",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798490431
+  },
+  {
    "title": "Stint Browser",
    "link": "https://www.producthunt.com/products/stint",
    "author": "Product Hunt",
@@ -1435,19 +1539,6 @@
    "ts": 1798487563
   },
   {
-   "title": "Geulsoe",
-   "link": "https://www.producthunt.com/products/geulsoe",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-29",
-   "day": "Dec 29",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798487209
-  },
-  {
    "title": "git-jukebox",
    "link": "https://www.producthunt.com/products/git-jukebox",
    "author": "Product Hunt",
@@ -1459,6 +1550,19 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798484754
+  },
+  {
+   "title": "SwapCap",
+   "link": "https://www.producthunt.com/products/swapcap",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-29",
+   "day": "Dec 29",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798474274
   },
   {
    "title": "Latte",
@@ -1500,19 +1604,6 @@
    "ts": 1798468229
   },
   {
-   "title": "Tencent Hy Hypa",
-   "link": "https://www.producthunt.com/products/hunyuan-a13b",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-28",
-   "day": "Dec 28",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798464305
-  },
-  {
    "title": "The Shipwreck No One Could Find",
    "link": "https://www.youtube.com/watch?v=mcLOZrgNmsw",
    "author": "Cleo Abram",
@@ -1524,19 +1615,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798461914
-  },
-  {
-   "title": "TinyASR by Telegram",
-   "link": "https://www.producthunt.com/products/telegram-messenger",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-28",
-   "day": "Dec 28",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798460307
   },
   {
    "title": "为什么大家不喜欢定投",
@@ -2410,32 +2488,6 @@
    "ts": 1797623911
   },
   {
-   "title": "datasette-open-data-search 0.1a0",
-   "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-19",
-   "day": "Dec 19",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797623686
-  },
-  {
-   "title": "ijson-pyodide 3.6.0.post1",
-   "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-19",
-   "day": "Dec 19",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797615039
-  },
-  {
    "title": "Computers have 11 years left to learn how to count...",
    "link": "https://www.youtube.com/watch?v=I0wufgGa6VI",
    "author": "Fireship",
@@ -2460,19 +2512,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797613121
-  },
-  {
-   "title": "datasette-unsafe-root-for-all 0.1a0",
-   "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-18",
-   "day": "Dec 18",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797608017
   },
   {
    "title": "Even Bitcoin Believers Are Losing Faith",
@@ -3944,19 +3983,6 @@
    "ts": 1795447920
   },
   {
-   "title": "2025 PISA 和 科举",
-   "link": "https://blog.est.im/2026/stderr-31",
-   "author": "Est",
-   "source": "Est's Blog",
-   "feed": "feeds-feedburner-com-initiative",
-   "lang": "zh",
-   "date": "2026-11-23",
-   "day": "Nov 23",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1795443600
-  },
-  {
    "title": "The Crypto Market Could Stay Flat While These Coins Win",
    "link": "https://www.youtube.com/watch?v=cFTQp3y1qyw",
    "author": "Bankless",
@@ -4787,19 +4813,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1793556023
-  },
-  {
-   "title": "周末 叽歪几句本号的写作",
-   "link": "http://weiwuhui.com/11109.html",
-   "author": "Wei Wuhui",
-   "source": "Wei Wuhui",
-   "feed": "weiwuhui-com-feed",
-   "lang": "zh",
-   "date": "2026-11-01",
-   "day": "Nov 1",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1793533331
   },
   {
    "title": "读《信号与噪声》",
@@ -12821,19 +12834,6 @@
    "ym": "2024-12",
    "ym_label": "December 2024",
    "ts": 1734940800
-  },
-  {
-   "title": "2024 年度书单",
-   "link": "https://freemind.pluskid.org/books/2024-annual-book-list/",
-   "author": "Chiyuan Zhang",
-   "source": "Chiyuan Zhang · Free Mind",
-   "feed": "freemind-pluskid-org-rss-xml",
-   "lang": "en",
-   "date": "2024-12-20",
-   "day": "Dec 20",
-   "ym": "2024-12",
-   "ym_label": "December 2024",
-   "ts": 1734681600
   },
   {
    "title": "Coding Adventure: Rendering Fluids",
