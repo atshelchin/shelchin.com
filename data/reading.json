@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 14:06",
+ "updated": "2027-01-02 21:39",
  "languages": [
   {
    "key": "zh",
@@ -533,7 +533,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-veritasium",
@@ -544,7 +544,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-ben-eater",
@@ -555,7 +555,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-3blue1brown",
@@ -566,7 +566,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-fireship",
@@ -577,7 +577,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-asianometry",
@@ -588,7 +588,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-dwarkesh-patel",
@@ -599,7 +599,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-ai-explained",
@@ -610,7 +610,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-sebastian-lague",
@@ -621,7 +621,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-core-dumped",
@@ -632,7 +632,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-johnny-harris",
@@ -643,7 +643,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-kurzgesagt",
@@ -654,7 +654,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-bankless",
@@ -665,7 +665,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": false
+   "ok": true
   },
   {
    "id": "youtube-easy-german",
@@ -676,10 +676,101 @@
    "lang": "de",
    "lang_name": "German",
    "count": 15,
-   "ok": false
+   "ok": true
   }
  ],
  "items": [
+  {
+   "title": "No more trivial problems",
+   "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2027-01-02",
+   "day": "Jan 2",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798880512
+  },
+  {
+   "title": "关我辟事 Vol.60：Rest hard, Workout harder",
+   "link": "https://blog.douchi.space/spark-joy-digest-2026-12/?utm_source=rss",
+   "author": "Jiaoyan Douchi",
+   "source": "Jiaoyan Douchi",
+   "feed": "blog-douchi-space-index-xml",
+   "lang": "zh",
+   "date": "2027-01-02",
+   "day": "Jan 2",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798880280
+  },
+  {
+   "title": "Blood language: More sweat and tears than proper benchmarking",
+   "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2027-01-02",
+   "day": "Jan 2",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798868961
+  },
+  {
+   "title": "iClare Mail",
+   "link": "https://www.producthunt.com/products/iclare-mail",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2027-01-02",
+   "day": "Jan 2",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798859507
+  },
+  {
+   "title": "Stewart Brand has died",
+   "link": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2027-01-02",
+   "day": "Jan 2",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798857753
+  },
+  {
+   "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+   "link": "https://www.petervijeh.com/projects/iran-strike",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2027-01-02",
+   "day": "Jan 2",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798855166
+  },
+  {
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2027-01-02",
+   "day": "Jan 2",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798852487
+  },
   {
    "title": "Mapping the world’s $23 trillion public development finance landscape",
    "link": "https://www.pekingnology.com/p/mapping-the-worlds-23-trillion-public",
@@ -707,6 +798,32 @@
    "ts": 1798847898
   },
   {
+   "title": "Fluid",
+   "link": "https://www.producthunt.com/products/fluid-8",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2027-01-02",
+   "day": "Jan 2",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798842706
+  },
+  {
+   "title": "Lusor",
+   "link": "https://www.producthunt.com/products/lusor",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2027-01-02",
+   "day": "Jan 2",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798841917
+  },
+  {
    "title": "Tell HN: Travis CI shutting down by July 2027",
    "link": "https://news.ycombinator.com/item?id=51150413",
    "author": "Hacker News",
@@ -720,6 +837,19 @@
    "ts": 1798829315
   },
   {
+   "title": "SpaceX takes ownership of all inputs to Grok",
+   "link": "https://twitter.com/Senerman/status/2138786177440219534",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2027-01-02",
+   "day": "Jan 2",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798825061
+  },
+  {
    "title": "TRELLIS.3",
    "link": "https://microsoft.github.io/TRELLIS.3/",
    "author": "Hacker News",
@@ -731,6 +861,45 @@
    "ym": "2027-01",
    "ym_label": "January 2027",
    "ts": 1798823218
+  },
+  {
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2027-01-02",
+   "day": "Jan 2",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798821510
+  },
+  {
+   "title": "Timbrel",
+   "link": "https://www.producthunt.com/products/timbrel",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2027-01-02",
+   "day": "Jan 2",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798819906
+  },
+  {
+   "title": "TypeKite",
+   "link": "https://www.producthunt.com/products/typekite",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2027-01-02",
+   "day": "Jan 2",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798819485
   },
   {
    "title": "What if the bottleneck is software demand, not supply?",
@@ -1006,6 +1175,19 @@
    "ts": 1798759025
   },
   {
+   "title": "Memo",
+   "link": "https://www.producthunt.com/products/memo-20",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2027-01-01",
+   "day": "Jan 1",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798758787
+  },
+  {
    "title": "VM Bridge",
    "link": "https://www.producthunt.com/products/vm-bridge",
    "author": "Product Hunt",
@@ -1045,45 +1227,6 @@
    "ts": 1798756382
   },
   {
-   "title": "Ask HN: Good alternatives to Claude?",
-   "link": "https://news.ycombinator.com/item?id=51139409",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2027-01-01",
-   "day": "Jan 1",
-   "ym": "2027-01",
-   "ym_label": "January 2027",
-   "ts": 1798754700
-  },
-  {
-   "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-   "link": "https://twitter.com/thdxr/status/2138493207973376212",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2027-01-01",
-   "day": "Jan 1",
-   "ym": "2027-01",
-   "ym_label": "January 2027",
-   "ts": 1798751555
-  },
-  {
-   "title": "Grok 5",
-   "link": "https://spacexsi.com/news/grok-5",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2027-01-01",
-   "day": "Jan 1",
-   "ym": "2027-01",
-   "ym_label": "January 2027",
-   "ts": 1798749819
-  },
-  {
    "title": "Xiaomi-Robotics-2",
    "link": "https://www.producthunt.com/products/xiaomi",
    "author": "Product Hunt",
@@ -1095,19 +1238,6 @@
    "ym": "2027-01",
    "ym_label": "January 2027",
    "ts": 1798749538
-  },
-  {
-   "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-   "link": "https://thelastshelf.org/",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2027-01-01",
-   "day": "Jan 1",
-   "ym": "2027-01",
-   "ym_label": "January 2027",
-   "ts": 1798744742
   },
   {
    "title": "Spotyum",
@@ -1123,19 +1253,6 @@
    "ts": 1798743948
   },
   {
-   "title": "Every new Democrat in the House has campaign money from people at Anthropic",
-   "link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2027-01-01",
-   "day": "Jan 1",
-   "ym": "2027-01",
-   "ym_label": "January 2027",
-   "ts": 1798743634
-  },
-  {
    "title": "mindmirror",
    "link": "https://www.producthunt.com/products/mindmirror-4",
    "author": "Product Hunt",
@@ -1149,17 +1266,17 @@
    "ts": 1798742942
   },
   {
-   "title": "River-1-Base: 2.66T-parameter open-weight model",
-   "link": "https://river.ai/river-1-base",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
+   "title": "Spotter",
+   "link": "https://www.producthunt.com/products/spotter-7",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
    "lang": "en",
    "date": "2027-01-01",
    "day": "Jan 1",
    "ym": "2027-01",
    "ym_label": "January 2027",
-   "ts": 1798742142
+   "ts": 1798742552
   },
   {
    "title": "Grumbo",
@@ -1344,6 +1461,19 @@
    "ts": 1798704000
   },
   {
+   "title": "Pastry",
+   "link": "https://www.producthunt.com/products/pastry-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798701417
+  },
+  {
    "title": "Kelvin",
    "link": "https://www.producthunt.com/products/kelvin-2",
    "author": "Product Hunt",
@@ -1435,6 +1565,19 @@
    "ts": 1798665753
   },
   {
+   "title": "Repertoire",
+   "link": "https://www.producthunt.com/products/repertoire-2",
+   "author": "Product Hunt",
+   "source": "Product Hunt",
+   "feed": "www-producthunt-com-feed",
+   "lang": "en",
+   "date": "2026-12-31",
+   "day": "Dec 31",
+   "ym": "2026-12",
+   "ym_label": "December 2026",
+   "ts": 1798657943
+  },
+  {
    "title": "0security",
    "link": "https://www.producthunt.com/products/0security",
    "author": "Product Hunt",
@@ -1446,19 +1589,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798650110
-  },
-  {
-   "title": "blood-dav",
-   "link": "https://www.producthunt.com/products/blood-dav",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-30",
-   "day": "Dec 30",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798637927
   },
   {
    "title": "Zhou Qiren slams Shanghai’s new ride-hailing regulations",
@@ -1487,19 +1617,6 @@
    "ts": 1798634662
   },
   {
-   "title": "Stem Fission by Meta",
-   "link": "https://www.producthunt.com/products/meta",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-30",
-   "day": "Dec 30",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798632875
-  },
-  {
    "title": "转笔转出来的宿命论",
    "link": "https://blog.est.im/2026/stderr-42",
    "author": "Est",
@@ -1511,58 +1628,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798615560
-  },
-  {
-   "title": "AI USB Hub",
-   "link": "https://www.producthunt.com/products/ai-usb-hub",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-30",
-   "day": "Dec 30",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798609456
-  },
-  {
-   "title": "Outpost",
-   "link": "https://www.producthunt.com/products/outpost-7",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-30",
-   "day": "Dec 30",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798601073
-  },
-  {
-   "title": "CPM-o Desktop",
-   "link": "https://www.producthunt.com/products/minicpm-4-0",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-30",
-   "day": "Dec 30",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798599365
-  },
-  {
-   "title": "Wislet",
-   "link": "https://www.producthunt.com/products/wislet",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-30",
-   "day": "Dec 30",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798597783
   },
   {
    "title": "Jarvis",
@@ -1589,45 +1654,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798593563
-  },
-  {
-   "title": "workflou",
-   "link": "https://www.producthunt.com/products/workflou",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-30",
-   "day": "Dec 30",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798581323
-  },
-  {
-   "title": "Tesser",
-   "link": "https://www.producthunt.com/products/tesser-2",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-30",
-   "day": "Dec 30",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798580296
-  },
-  {
-   "title": "Bloodmotion",
-   "link": "https://www.producthunt.com/products/bloodmotion",
-   "author": "Product Hunt",
-   "source": "Product Hunt",
-   "feed": "www-producthunt-com-feed",
-   "lang": "en",
-   "date": "2026-12-30",
-   "day": "Dec 30",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798580114
   },
   {
    "title": "Datasette video advent calendar retrospective",
@@ -2512,19 +2538,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1797642840
-  },
-  {
-   "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-   "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-19",
-   "day": "Dec 19",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797629460
   },
   {
    "title": "Computers have 11 years left to learn how to count...",
@@ -4878,19 +4891,6 @@
    "ym": "2026-11",
    "ym_label": "November 2026",
    "ts": 1793494800
-  },
-  {
-   "title": "[时空] Green Lake 的秋天, Seattle",
-   "link": "https://blog.douchi.space/time-capsule/20261101-green-lake-fall/?utm_source=rss",
-   "author": "Jiaoyan Douchi",
-   "source": "Jiaoyan Douchi",
-   "feed": "blog-douchi-space-index-xml",
-   "lang": "zh",
-   "date": "2026-11-01",
-   "day": "Nov 1",
-   "ym": "2026-11",
-   "ym_label": "November 2026",
-   "ts": 1793491200
   },
   {
    "title": "AI 开始让我们忘记什么是软件工程",
