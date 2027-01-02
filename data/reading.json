@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02 03:50",
+ "updated": "2027-01-02 14:06",
  "languages": [
   {
    "key": "zh",
@@ -533,7 +533,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-veritasium",
@@ -544,7 +544,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ben-eater",
@@ -555,7 +555,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-3blue1brown",
@@ -566,7 +566,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-fireship",
@@ -577,7 +577,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-asianometry",
@@ -588,7 +588,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-dwarkesh-patel",
@@ -599,7 +599,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-ai-explained",
@@ -610,7 +610,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-sebastian-lague",
@@ -621,7 +621,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-core-dumped",
@@ -632,7 +632,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-johnny-harris",
@@ -643,7 +643,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-kurzgesagt",
@@ -654,7 +654,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-bankless",
@@ -665,7 +665,7 @@
    "lang": "en",
    "lang_name": "English",
    "count": 15,
-   "ok": true
+   "ok": false
   },
   {
    "id": "youtube-easy-german",
@@ -676,10 +676,88 @@
    "lang": "de",
    "lang_name": "German",
    "count": 15,
-   "ok": true
+   "ok": false
   }
  ],
  "items": [
+  {
+   "title": "Mapping the world’s $23 trillion public development finance landscape",
+   "link": "https://www.pekingnology.com/p/mapping-the-worlds-23-trillion-public",
+   "author": "Zichen Wang",
+   "source": "Zichen Wang · Pekingnology",
+   "feed": "www-pekingnology-com-feed",
+   "lang": "en",
+   "date": "2027-01-02",
+   "day": "Jan 2",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798852024
+  },
+  {
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "author": "Simon Willison",
+   "source": "Simon Willison’s Weblog",
+   "feed": "simonwillison-net-atom-everything",
+   "lang": "en",
+   "date": "2027-01-02",
+   "day": "Jan 2",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798847898
+  },
+  {
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "link": "https://news.ycombinator.com/item?id=51150413",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2027-01-02",
+   "day": "Jan 2",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798829315
+  },
+  {
+   "title": "TRELLIS.3",
+   "link": "https://microsoft.github.io/TRELLIS.3/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2027-01-02",
+   "day": "Jan 2",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798823218
+  },
+  {
+   "title": "What if the bottleneck is software demand, not supply?",
+   "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2027-01-01",
+   "day": "Jan 1",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798818182
+  },
+  {
+   "title": "The frustrations of Show HN in the AI age",
+   "link": "https://timjansen.id/p/feed/post/21",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2027-01-01",
+   "day": "Jan 1",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798818140
+  },
   {
    "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
    "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
@@ -692,6 +770,32 @@
    "ym": "2027-01",
    "ym_label": "January 2027",
    "ts": 1798815889
+  },
+  {
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "link": "https://news.ycombinator.com/item?id=51147014",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2027-01-01",
+   "day": "Jan 1",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798812739
+  },
+  {
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "link": "https://news.ycombinator.com/item?id=51146328",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2027-01-01",
+   "day": "Jan 1",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798808689
   },
   {
    "title": "localhost has automatic subdomains",
@@ -731,6 +835,19 @@
    "ym": "2027-01",
    "ym_label": "January 2027",
    "ts": 1798803031
+  },
+  {
+   "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+   "link": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+   "author": "Hacker News",
+   "source": "Hacker News 300+",
+   "feed": "hnrss-org-newest",
+   "lang": "en",
+   "date": "2027-01-01",
+   "day": "Jan 1",
+   "ym": "2027-01",
+   "ym_label": "January 2027",
+   "ts": 1798791198
   },
   {
    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
@@ -1058,19 +1175,6 @@
    "ts": 1798739061
   },
   {
-   "title": "Most frontier labs are tracking you, and you cannot stop them",
-   "link": "https://awfulaitools.com/blog",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2027-01-01",
-   "day": "Jan 1",
-   "ym": "2027-01",
-   "ym_label": "January 2027",
-   "ts": 1798737725
-  },
-  {
    "title": "Lucebox",
    "link": "https://www.producthunt.com/products/lucebox",
    "author": "Product Hunt",
@@ -1097,19 +1201,6 @@
    "ts": 1798735249
   },
   {
-   "title": "Claude Sift Beacon Evidence",
-   "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2027-01-01",
-   "day": "Jan 1",
-   "ym": "2027-01",
-   "ym_label": "January 2027",
-   "ts": 1798734144
-  },
-  {
    "title": "Audial Audio to MIDI",
    "link": "https://www.producthunt.com/products/audialmusic-ai",
    "author": "Product Hunt",
@@ -1121,32 +1212,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798731465
-  },
-  {
-   "title": "ChatGPT Desktop uploads local code with training and analytics off",
-   "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-31",
-   "day": "Dec 31",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798729285
-  },
-  {
-   "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
-   "link": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-31",
-   "day": "Dec 31",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798728493
   },
   {
    "title": "Omi TeamUp",
@@ -1214,19 +1279,6 @@
    "ts": 1798722210
   },
   {
-   "title": "4chan has now banned real pornography site-wide",
-   "link": "https://news.ycombinator.com/item?id=51131916",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-31",
-   "day": "Dec 31",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798720299
-  },
-  {
    "title": "內容愈來愈漂亮，信任卻愈來愈稀缺：AI 時代的信任危機",
    "link": "https://taiwan.chtsai.org/2026/12/31/ai_shidai_de_xinren_weiji/",
    "author": "Chih-Hao Tsai",
@@ -1240,19 +1292,6 @@
    "ts": 1798720207
   },
   {
-   "title": "Performance Prompts",
-   "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-31",
-   "day": "Dec 31",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798719339
-  },
-  {
    "title": "meadow",
    "link": "https://www.producthunt.com/products/meadow-4",
    "author": "Product Hunt",
@@ -1264,19 +1303,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1798713609
-  },
-  {
-   "title": "Tell HN: Happy New Year",
-   "link": "https://news.ycombinator.com/item?id=51130763",
-   "author": "Hacker News",
-   "source": "Hacker News 300+",
-   "feed": "hnrss-org-newest",
-   "lang": "en",
-   "date": "2026-12-31",
-   "day": "Dec 31",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1798711884
   },
   {
    "title": "2026 观影总结",
@@ -2501,19 +2527,6 @@
    "ts": 1797629460
   },
   {
-   "title": "datasette-import-from-url 0.1a1",
-   "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-   "author": "Simon Willison",
-   "source": "Simon Willison’s Weblog",
-   "feed": "simonwillison-net-atom-everything",
-   "lang": "en",
-   "date": "2026-12-19",
-   "day": "Dec 19",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1797623911
-  },
-  {
    "title": "Computers have 11 years left to learn how to count...",
    "link": "https://www.youtube.com/watch?v=I0wufgGa6VI",
    "author": "Fireship",
@@ -3175,19 +3188,6 @@
    "ym": "2026-12",
    "ym_label": "December 2026",
    "ts": 1796580029
-  },
-  {
-   "title": "ByteDance’s AGI bet: No shortcuts, no illusions, and no shortage of ambition",
-   "link": "https://www.pekingnology.com/p/bytedances-agi-bet-no-shortcuts-no",
-   "author": "Zichen Wang",
-   "source": "Zichen Wang · Pekingnology",
-   "feed": "www-pekingnology-com-feed",
-   "lang": "en",
-   "date": "2026-12-07",
-   "day": "Dec 7",
-   "ym": "2026-12",
-   "ym_label": "December 2026",
-   "ts": 1796579941
   },
   {
    "title": "秋天",
